@@ -1,0 +1,361 @@
+import { SITE, WEEKS, findWeek, weekWord, ALL_READINGS } from './config.js';
+import { renderMarkdown } from './markdown.js';
+
+const $ = (sel, root = document) => root.querySelector(sel);
+const h = (tag, attrs = {}, ...kids) => {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === 'class') el.className = v;
+    else if (k === 'html') el.innerHTML = v;
+    else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v);
+  }
+  for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid);
+  return el;
+};
+const icon = (name) => h('span', { class: `icon icon--${name}`, 'aria-hidden': 'true' });
+
+// ------------------------------------------------------------------ data
+
+const mdCache = new Map();
+async function loadMd(reading) {
+  if (!mdCache.has(reading.file)) {
+    mdCache.set(reading.file, fetch(reading.file).then((r) => {
+      if (!r.ok) throw new Error(`Could not load ${reading.file}`);
+      return r.text();
+    }));
+  }
+  return mdCache.get(reading.file);
+}
+const words = (s) => (s.match(/\S+/g) || []).length;
+const minutes = (md) => Math.max(1, Math.round(words(md) / 220));
+
+// ------------------------------------------------------------------ chrome
+
+function buildTabs(active) {
+  const nav = $('[data-slot="tabs"]');
+  nav.replaceChildren(
+    h('a', { class: `tab${active === 'home' ? ' is-active' : ''}`, href: '#/' }, 'Overview'),
+    ...WEEKS.map((w) => h('a', {
+      class: `tab${active === w.n ? ' is-active' : ''}`, href: `#/week/${w.n}`, 'data-accent': w.accent,
+    }, h('span', { class: 'tab__dot' }), `Week ${weekWord(w.n)}`)),
+  );
+  const cur = nav.querySelector('.is-active');
+  if (cur) cur.scrollIntoView({ block: 'nearest', inline: 'center' });
+}
+
+function setupTheme() {
+  const btn = $('.theme-toggle');
+  const sync = () => {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    btn.replaceChildren(icon(dark ? 'sun' : 'moon'));
+    btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  };
+  btn.addEventListener('click', () => {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    if (dark) delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = 'dark';
+    try { localStorage.setItem('ob-theme', dark ? 'light' : 'dark'); } catch (e) { /* storage blocked */ }
+    sync();
+  });
+  sync();
+}
+
+function setupSearchBox() {
+  const input = $('#site-search');
+  let timer;
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      const q = input.value.trim();
+      if (q) location.hash = `#/search?q=${encodeURIComponent(q)}`;
+    }, 220);
+  });
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { const q = input.value.trim(); if (q) location.hash = `#/search?q=${encodeURIComponent(q)}`; }
+    if (e.key === 'Escape') input.blur();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && !/input|textarea/i.test(document.activeElement.tagName)) { e.preventDefault(); input.focus(); input.select(); }
+  });
+}
+
+function setupProgress() {
+  const bar = $('.progress span');
+  const top = $('.to-top');
+  const onScroll = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = `scaleX(${max > 0 ? Math.min(1, scrollY / max) : 0})`;
+    top.classList.toggle('is-visible', scrollY > 900);
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  top.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
+  onScroll();
+}
+
+// ------------------------------------------------------------------ views
+
+function homeView() {
+  const total = ALL_READINGS.length;
+  const main = h('div', { class: 'page page--home' },
+    h('section', { class: 'hero' },
+      h('p', { class: 'eyebrow' }, `${SITE.code} · Trinity Business School`),
+      h('h1', { class: 'hero__title' }, SITE.name),
+      h('p', { class: 'hero__lede' }, 'Every set of notes, one tab per week. Each week page holds the full notes for that week, nothing cut, with a contents list that follows you as you read.'),
+      h('div', { class: 'hero__stats' },
+        stat(WEEKS.length, 'weeks'), stat(total, 'readings'), stat('Bratton', '4th edn textbook')),
+    ),
+    h('section', { class: 'weeks-grid', 'aria-label': 'Weeks' },
+      WEEKS.map((w) => h('a', { class: 'week-card', href: `#/week/${w.n}`, 'data-accent': w.accent },
+        h('div', { class: 'week-card__top' },
+          h('span', { class: 'week-card__num' }, String(w.n).padStart(2, '0')),
+          h('span', { class: 'week-card__label' }, `Week ${weekWord(w.n)}`),
+          h('span', { class: 'week-card__count' }, `${w.readings.length} ${w.readings.length === 1 ? 'reading' : 'readings'}`)),
+        h('h2', { class: 'week-card__title' }, w.title),
+        h('p', { class: 'week-card__blurb' }, w.blurb),
+        h('ul', { class: 'week-card__list' }, w.readings.map((r) => h('li', {}, h('span', { class: 'ref' }, r.ref), r.title))),
+      )),
+    ),
+    h('section', { class: 'legend' },
+      h('h2', { class: 'legend__title' }, 'How to read the notes'),
+      h('div', { class: 'legend__grid' },
+        legendItem('warn', 'Source problem', 'A gap, typo or cut-off in the original reading, so you know what to double-check.'),
+        legendItem('extra', 'Additional context', 'Something added to help you understand that is not in the reading itself.'),
+        legendItem('box', 'Boxes and case studies', 'The textbook’s globalisation boxes, “reality of work” boxes, OB decisions and case studies.'),
+        legendItem('fig', 'Diagrams', 'Key figures redrawn from the descriptions, with the full transcription kept underneath.'),
+      ),
+      h('p', { class: 'legend__tip' }, 'Tip: press ', h('kbd', {}, '/'), ' anywhere to search all weeks.'),
+    ),
+  );
+  return main;
+}
+const stat = (n, label) => h('div', { class: 'stat' }, h('span', { class: 'stat__n' }, String(n)), h('span', { class: 'stat__l' }, label));
+const legendItem = (kind, title, text) => h('div', { class: `legend-item legend-item--${kind}` },
+  h('span', { class: 'legend-item__swatch' }), h('div', {}, h('p', { class: 'legend-item__t' }, title), h('p', { class: 'legend-item__d' }, text)));
+
+let spy;
+async function weekView(n, anchor) {
+  const w = findWeek(n);
+  if (!w) return notFound();
+  const page = h('div', { class: 'page page--week', 'data-accent': w.accent });
+  const toc = h('nav', { class: 'toc', 'aria-label': 'On this page' });
+  const body = h('div', { class: 'week-body' });
+  const idx = WEEKS.indexOf(w);
+  const prev = WEEKS[idx - 1], next = WEEKS[idx + 1];
+
+  const header = h('header', { class: 'week-head' },
+    h('p', { class: 'eyebrow' }, h('span', { class: 'eyebrow__dot' }), `Week ${weekWord(w.n)}`),
+    h('h1', { class: 'week-head__title' }, w.title),
+    h('p', { class: 'week-head__blurb' }, w.blurb),
+    h('ol', { class: 'reading-chips' }, w.readings.map((r, i) => h('li', {},
+      h('a', { href: `#/week/${w.n}/${r.id}`, class: 'reading-chip' },
+        h('span', { class: 'reading-chip__n' }, String(i + 1)),
+        h('span', {}, h('span', { class: 'reading-chip__ref' }, r.ref), h('span', { class: 'reading-chip__t' }, r.title)))))),
+  );
+
+  page.append(header, h('div', { class: 'week-layout' }, body, h('aside', { class: 'toc-col' }, toc)));
+  const tocBtn = h('button', { class: 'btn toc-fab', type: 'button', 'aria-label': 'Open contents', onclick: () => document.body.classList.toggle('toc-open') }, icon('list'), 'Contents');
+  page.append(tocBtn);
+  mount(page);
+
+  const tocList = h('ol', { class: 'toc__list' });
+  toc.append(h('p', { class: 'toc__title' }, 'On this page'), tocList);
+
+  const texts = await Promise.all(w.readings.map(loadMd));
+  w.readings.forEach((r, i) => {
+    const md = texts[i];
+    const frag = renderMarkdown(md, r.id);
+    const sourceEl = frag.querySelector('.reading-source');
+    const section = h('article', { class: 'reading', id: r.id },
+      h('header', { class: 'reading-head' },
+        h('div', { class: 'reading-head__meta' },
+          h('span', { class: 'reading-head__n' }, `Reading ${i + 1} of ${w.readings.length}`),
+          h('span', { class: 'pill' }, r.kind),
+          h('span', { class: 'reading-head__time' }, icon('clock'), `${minutes(md)} min read`)),
+        h('h2', { class: 'reading-head__title' }, r.title),
+        h('p', { class: 'reading-head__ref' }, r.ref),
+        sourceEl ? h('p', { class: 'reading-head__source', html: sourceEl.innerHTML }) : null),
+      h('div', { class: 'prose' }, frag));
+    if (sourceEl) section.querySelector('.prose .reading-source')?.remove();
+    body.append(section);
+
+    // contents entry
+    const sub = h('ol', { class: 'toc__sub' });
+    section.querySelectorAll('.prose h1, .prose h2, .prose > aside.box[data-box-title]').forEach((el) => {
+      if (el.matches('aside') && !/box--(case|decision|globalisation|reality|box)\b/.test(el.className)) return;
+      if (!el.id) el.id = `${r.id}--box-${sub.children.length}`;
+      const label = el.matches('aside') ? `${el.querySelector('.box__label')?.textContent}: ${el.dataset.boxTitle}` : el.textContent;
+      sub.append(h('li', { class: el.tagName === 'H1' ? 'is-part' : el.matches('aside') ? 'is-box' : '' },
+        h('a', { href: `#/week/${w.n}/${el.id}`, 'data-target': el.id }, label)));
+    });
+    tocList.append(h('li', { class: 'toc__reading' },
+      h('a', { href: `#/week/${w.n}/${r.id}`, 'data-target': r.id, class: 'toc__reading-link' },
+        h('span', { class: 'toc__num' }, String(i + 1)), r.title), sub));
+  });
+
+  body.append(h('nav', { class: 'week-pager', 'aria-label': 'Other weeks' },
+    prev ? h('a', { href: `#/week/${prev.n}`, class: 'pager pager--prev' }, h('span', { class: 'pager__k' }, '← Previous'), h('span', { class: 'pager__t' }, `Week ${weekWord(prev.n)} · ${prev.title}`)) : h('span'),
+    next ? h('a', { href: `#/week/${next.n}`, class: 'pager pager--next' }, h('span', { class: 'pager__k' }, 'Next →'), h('span', { class: 'pager__t' }, `Week ${weekWord(next.n)} · ${next.title}`)) : h('span')));
+
+  toc.addEventListener('click', (e) => { if (e.target.closest('a')) document.body.classList.remove('toc-open'); });
+  setupScrollSpy(toc, body);
+  if (anchor) requestAnimationFrame(() => scrollToId(anchor, false));
+}
+
+function setupScrollSpy(toc, body) {
+  if (spy) spy.disconnect();
+  const links = new Map([...toc.querySelectorAll('a[data-target]')].map((a) => [a.dataset.target, a]));
+  const targets = [...links.keys()].map((id) => document.getElementById(id)).filter(Boolean);
+  let current = null;
+  const pick = () => {
+    const y = 140;
+    let best = targets[0];
+    for (const el of targets) { if (el.getBoundingClientRect().top - y <= 0) best = el; else break; }
+    if (!best || best === current) return;
+    current = best;
+    toc.querySelectorAll('.is-current').forEach((a) => a.classList.remove('is-current'));
+    toc.querySelectorAll('.toc__reading.is-open').forEach((li) => li.classList.remove('is-open'));
+    const a = links.get(best.id);
+    a.classList.add('is-current');
+    const reading = a.closest('.toc__reading');
+    reading.classList.add('is-open');
+    reading.querySelector('.toc__reading-link').classList.add('is-current-reading');
+    toc.querySelectorAll('.is-current-reading').forEach((x) => { if (!reading.contains(x)) x.classList.remove('is-current-reading'); });
+    const box = toc.getBoundingClientRect(), ar = a.getBoundingClientRect();
+    if (ar.top < box.top + 60 || ar.bottom > box.bottom - 40) toc.scrollTop += ar.top - box.top - box.height / 3;
+  };
+  let ticking = false;
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; pick(); }); } };
+  addEventListener('scroll', onScroll, { passive: true });
+  spy = { disconnect: () => removeEventListener('scroll', onScroll) };
+  pick();
+}
+
+function scrollToId(id, smooth = true) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const y = el.getBoundingClientRect().top + scrollY - 128;
+  scrollTo({ top: y, behavior: smooth ? 'smooth' : 'auto' });
+  el.classList.add('flash');
+  setTimeout(() => el.classList.remove('flash'), 1600);
+}
+
+// ------------------------------------------------------------------ search
+
+let index;
+async function buildIndex() {
+  if (index) return index;
+  const texts = await Promise.all(ALL_READINGS.map(loadMd));
+  index = [];
+  ALL_READINGS.forEach((r, i) => {
+    const frag = renderMarkdown(texts[i], r.id);
+    const holder = h('div');
+    holder.append(frag);
+    let section = { id: r.id, title: r.title, text: '' };
+    const push = () => { if (section.text.trim()) index.push({ reading: r, ...section }); };
+    [...holder.children].forEach((el) => {
+      if (/^H[1-4]$/.test(el.tagName)) {
+        push();
+        section = { id: el.id, title: el.textContent, text: '' };
+      } else {
+        section.text += ' ' + el.textContent.replace(/\s+/g, ' ');
+      }
+    });
+    push();
+  });
+  return index;
+}
+
+async function searchView(q) {
+  const input = $('#site-search');
+  if (input.value !== q) input.value = q;
+  const page = h('div', { class: 'page page--search' },
+    h('p', { class: 'eyebrow' }, 'Search'),
+    h('h1', { class: 'search-title' }, q ? `Results for “${q}”` : 'Search the notes'));
+  const list = h('ol', { class: 'results' });
+  page.append(list);
+  mount(page);
+  if (!q) return;
+  const idx = await buildIndex();
+  const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const hits = [];
+  for (const s of idx) {
+    const hay = (s.title + ' ' + s.text).toLowerCase();
+    if (!terms.every((t) => hay.includes(t))) continue;
+    let score = 0;
+    for (const t of terms) {
+      if (s.title.toLowerCase().includes(t)) score += 10;
+      score += Math.min(8, hay.split(t).length - 1);
+    }
+    hits.push({ s, score });
+  }
+  hits.sort((a, b) => b.score - a.score);
+  page.querySelector('.search-title').after(h('p', { class: 'search-count' }, `${hits.length} ${hits.length === 1 ? 'section' : 'sections'} across all weeks`));
+  const re = new RegExp(`(${terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'gi');
+  const mark = (s) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c])).replace(re, '<mark>$1</mark>');
+  hits.slice(0, 80).forEach(({ s }) => {
+    const text = s.text;
+    const at = Math.max(0, text.toLowerCase().indexOf(terms[0]) - 90);
+    const snippet = (at > 0 ? '… ' : '') + text.slice(at, at + 260).trim() + '…';
+    const w = findWeek(s.reading.week);
+    list.append(h('li', { class: 'result', 'data-accent': w.accent },
+      h('a', { href: `#/week/${s.reading.week}/${s.id}` },
+        h('span', { class: 'result__where' }, `Week ${weekWord(s.reading.week)} · ${s.reading.title}`),
+        h('span', { class: 'result__title', html: mark(s.title) }),
+        h('span', { class: 'result__snip', html: mark(snippet) }))));
+  });
+  if (!hits.length) list.append(h('li', { class: 'result result--none' }, 'Nothing matched. Try fewer or different words.'));
+}
+
+function notFound() {
+  mount(h('div', { class: 'page' }, h('h1', {}, 'Page not found'), h('p', {}, h('a', { href: '#/' }, 'Back to the overview'))));
+}
+
+function mount(node) {
+  const main = $('#main');
+  main.replaceChildren(node);
+}
+
+// ------------------------------------------------------------------ router
+
+let lastWeek = null;
+async function route() {
+  const hash = decodeURIComponent(location.hash.slice(1) || '/');
+  const [path, query = ''] = hash.split('?');
+  const parts = path.split('/').filter(Boolean);
+  document.body.classList.remove('toc-open');
+  if (parts[0] === 'week') {
+    const n = Number(parts[1]);
+    buildTabs(n);
+    document.title = `Week ${weekWord(n)} · ${SITE.short} Study Notes`;
+    if (lastWeek === n && $('.page--week')) { if (parts[2]) scrollToId(parts[2]); else scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    lastWeek = n;
+    scrollTo(0, 0);
+    await weekView(n, parts[2]);
+    return;
+  }
+  lastWeek = null;
+  if (spy) { spy.disconnect(); spy = null; }
+  scrollTo(0, 0);
+  if (parts[0] === 'search') {
+    buildTabs(null);
+    document.title = `Search · ${SITE.short} Study Notes`;
+    const q = new URLSearchParams(query).get('q') || '';
+    await searchView(q);
+    return;
+  }
+  buildTabs('home');
+  document.title = `${SITE.short} Study Notes · ${SITE.name}`;
+  if (parts.length) return notFound();
+  mount(homeView());
+}
+
+setupTheme();
+setupSearchBox();
+setupProgress();
+addEventListener('hashchange', route);
+route().catch((err) => {
+  console.error(err);
+  mount(h('div', { class: 'page' }, h('h1', {}, 'Could not load the notes'),
+    h('p', {}, 'Open the site through a web server (GitHub Pages, or "npm run dev" locally) rather than as a file.')));
+});

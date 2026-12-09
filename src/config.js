@@ -1,0 +1,108 @@
+// Site configuration: every week tab and the notes inside it.
+// To move a reading to a different week, move its entry (and, if you like,
+// its file in notes/). Week numbers only drive the tab labels and URLs.
+
+export const SITE = {
+  code: 'BUU22510',
+  name: 'Organisational Behaviour',
+  short: 'OB',
+  tagline: 'Study notes, week by week',
+  textbook: 'Bratton, J. (2020) Work and Organizational Behaviour, 4th edn, Bloomsbury',
+};
+
+const NUMBER_WORDS = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine',
+  'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen'];
+export const weekWord = (n) => NUMBER_WORDS[n] || String(n);
+
+export const WEEKS = [
+  {
+    n: 1,
+    accent: 'production',
+    title: 'Foundations: work, organisations and how we study them',
+    blurb: 'What OB is and why context matters, how gender shaped work, how we research organisations, Selznick on formal vs informal structure, and the Job Demands-Resources model.',
+    readings: [
+      { id: 'bratton-ch1', file: 'notes/week-01/01-bratton-ch1.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 1', title: 'Introducing Contemporary Organizational Behaviour' },
+      { id: 'bratton-ch2', file: 'notes/week-01/02-bratton-ch2.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 2 (pp. 49–54)', title: 'Gender, Work–Life Balance, Summary and Case' },
+      { id: 'bratton-ch3', file: 'notes/week-01/03-bratton-ch3.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 3', title: 'Studying Work and Organizations' },
+      { id: 'selznick-1948', file: 'notes/week-01/04-selznick-1948.md', kind: 'Journal article', ref: 'Selznick (1948)', title: 'Foundations of the Theory of Organization' },
+      { id: 'bakker-demerouti-2007', file: 'notes/week-01/05-bakker-demerouti-2007.md', kind: 'Journal article', ref: 'Bakker & Demerouti (2007)', title: 'The Job Demands-Resources Model: State of the Art' },
+    ],
+  },
+  {
+    n: 2,
+    accent: 'oligopoly',
+    title: 'Personality and self-identity',
+    blurb: 'What personality is, trait theories (Eysenck, the Big Five, MBTI), the Dark Triad, trait activation theory and the start of the psychodynamic approach.',
+    readings: [
+      { id: 'bratton-ch5', file: 'notes/week-02/01-bratton-ch5-personality.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 5 (pp. 114–123)', title: 'Personality and Self-Identity' },
+    ],
+  },
+  {
+    n: 3,
+    accent: 'consumer',
+    title: 'Perception, emotions and motivation',
+    blurb: 'How we select, organise and interpret information, perceptual biases and attribution, emotions and emotional intelligence, then the content, process and sociological theories of motivation.',
+    readings: [
+      { id: 'bratton-ch6', file: 'notes/week-03/01-bratton-ch6-perception-emotions.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 6', title: 'Perception and Emotions' },
+      { id: 'bratton-ch7', file: 'notes/week-03/02-bratton-ch7-motivation.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 7', title: 'Motivation' },
+    ],
+  },
+  {
+    n: 4,
+    accent: 'welfare',
+    title: 'Organisational culture',
+    blurb: 'National vs organisational culture, Hofstede and his critics, Schein’s three levels, managerialist vs critical perspectives, subcultures, gender and changing culture.',
+    readings: [
+      { id: 'bratton-ch13', file: 'notes/week-04/01-bratton-ch13-culture.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 13', title: 'Organizational Culture' },
+    ],
+  },
+  {
+    n: 6,
+    accent: 'monopoly',
+    title: 'Leadership',
+    blurb: 'Leadership vs management, Goleman’s six styles, trait, behavioural and contingency theories (Fiedler, Hersey-Blanchard, Path-Goal), LMX and transformational leadership.',
+    readings: [
+      { id: 'lecture-4-leadership', file: 'notes/week-06/01-lecture-4-leadership.md', kind: 'Lecture slides', ref: 'Lecture 4 · Bratton Ch. 12', title: 'Leadership' },
+    ],
+  },
+  {
+    n: 8,
+    accent: 'competition',
+    title: 'Teams and communication',
+    blurb: 'Groups vs teams, group dynamics, Tuckman, norms, cohesiveness and groupthink, the paradoxes of teamwork; then perspectives on communication, rhetoric, dialogue, culture and gender.',
+    readings: [
+      { id: 'bratton-ch9', file: 'notes/week-08/01-bratton-ch9-teams.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 9', title: 'Group and Team Dynamics' },
+      { id: 'bratton-ch10', file: 'notes/week-08/02-bratton-ch10-communication.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 10', title: 'Communication' },
+    ],
+  },
+  {
+    n: 9,
+    accent: 'games',
+    title: 'Organisational change',
+    blurb: 'Types and drivers of change, innovation, resistance, and five change strategies: Lewin, Kotter, action learning, organisational development and engagement models.',
+    readings: [
+      { id: 'bratton-ch18', file: 'notes/week-09/01-bratton-ch18-change.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 18', title: 'Organisational Change' },
+    ],
+  },
+  {
+    n: 10,
+    accent: 'costs',
+    title: 'Decision making, ethics, CSR and power',
+    blurb: 'The rational model and its limits, biases and escalation of commitment, power and gender, three ethical theories, CSR and its critics, and five group decision techniques.',
+    readings: [
+      { id: 'bratton-ch16', file: 'notes/week-10/01-bratton-ch16-ethics-csr-power.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 16', title: 'Ethics, CSR and Power' },
+    ],
+  },
+  {
+    n: 11,
+    accent: 'general',
+    title: 'Class, gender, race and equality',
+    blurb: 'Equality vs equity, organisational justice, class and income inequality, intersectionality, the glass ceiling and sticky floor, race and ethnicity, disability, age and LGBTQ+.',
+    readings: [
+      { id: 'bratton-ch4', file: 'notes/week-11/01-bratton-ch4-class-gender-race.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 4', title: 'Class, Gender, Race and Equality' },
+    ],
+  },
+];
+
+export const findWeek = (n) => WEEKS.find((w) => w.n === Number(n));
+export const ALL_READINGS = WEEKS.flatMap((w) => w.readings.map((r) => ({ ...r, week: w.n })));

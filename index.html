@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OB Study Notes · Organisational Behaviour</title>
+  <meta name="description" content="BUU22510 Organisational Behaviour study notes, organised week by week.">
+  <meta name="theme-color" content="#e8e7e4">
+  <script>
+    // Apply the saved theme before first paint (no flash). Light is the default.
+    try { if (localStorage.getItem('ob-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) {}
+  </script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="topbar">
+    <div class="topbar__row">
+      <a class="brand" href="#/">
+        <span class="brand__mark">OB</span>
+        <span class="brand__text"><strong>Organisational Behaviour</strong><small>BUU22510 · Study notes</small></span>
+      </a>
+      <div class="topbar__tools">
+        <label class="search">
+          <span class="icon icon--search" aria-hidden="true"></span>
+          <input id="site-search" type="search" placeholder="Search all weeks" autocomplete="off" aria-label="Search all weeks">
+          <kbd>/</kbd>
+        </label>
+        <button class="btn btn--icon theme-toggle" type="button" aria-label="Switch to dark mode"></button>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Weeks" data-slot="tabs"></nav>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <span>OB Study Notes · BUU22510 Organisational Behaviour · personal revision resource</span>
+    <span>Textbook: Bratton (2020) <em>Work and Organizational Behaviour</em>, 4th edn</span>
+  </footer>
+
+  <button class="btn btn--icon to-top" type="button" aria-label="Back to top"><span class="icon icon--up" aria-hidden="true"></span></button>
+  <div class="toc-scrim" aria-hidden="true" onclick="document.body.classList.remove('toc-open')"></div>
+
+  <noscript>
+    <p style="padding:2rem;font-family:sans-serif">This site needs JavaScript to display the notes.</p>
+  </noscript>
+</body>
+</html>

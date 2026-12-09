@@ -1,0 +1,49 @@
+# OB Study Notes
+
+BUU22510 Organisational Behaviour (Trinity Business School) study notes, organised week by week. It is a static site with no build step, hosted on GitHub Pages.
+
+## What's inside
+
+| Tab | Notes |
+| --- | --- |
+| Week One | Bratton Ch. 1, Ch. 2 (pp. 49–54), Ch. 3 · Selznick (1948) · Bakker & Demerouti (2007) |
+| Week Two | Bratton Ch. 5: Personality and self-identity |
+| Week Three | Bratton Ch. 6: Perception and emotions · Ch. 7: Motivation |
+| Week Four | Bratton Ch. 13: Organisational culture |
+| Week Six | Lecture 4: Leadership (Bratton Ch. 12) |
+| Week Eight | Bratton Ch. 9: Group and team dynamics · Ch. 10: Communication |
+| Week Nine | Bratton Ch. 18: Organisational change |
+| Week Ten | Bratton Ch. 16: Decision making, ethics, CSR and power |
+| Week Eleven | Bratton Ch. 4: Class, gender, race and equality |
+
+Each week page has:
+
+- the full notes for that week;
+- a contents list that follows your place as you scroll;
+- redrawn diagrams for the key figures;
+- boxed case studies;
+- warnings for gaps or errors in the source;
+- "Additional context" tags.
+
+Search covers every week. Press `/` to start searching.
+
+## Editing
+
+- The notes are plain Markdown files in `notes/week-XX/`. Edit them and refresh the page.
+- The tabs and the order of readings are set in `src/config.js`. To move a reading to another week, move its entry there.
+- House extensions to Markdown:
+  - `:::case Case study|Title` … `:::` makes a boxed block. The other box types are `globalisation`, `reality`, `box`, `decision`, `bigpicture`, `outcomes`, `concepts` and `definition`.
+  - `:::figure id|Caption` … `:::` inserts a diagram from `src/figures.js`.
+- `npm run check` checks that:
+  - every file exists;
+  - every box is closed;
+  - every figure exists;
+  - every table row has the right number of cells.
+
+## Run locally
+
+```
+npm run dev
+```
+
+Then open http://localhost:5173. The site must be served over HTTP; opening `index.html` directly as a file won't work.
