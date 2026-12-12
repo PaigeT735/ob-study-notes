@@ -80,6 +80,28 @@ function setupSearchBox() {
   });
 }
 
+// Full page view: hides the header and week tabs; the floating button, Esc or F brings them back
+function setupFocus() {
+  const bar = $('.topbar');
+  const measure = () => document.documentElement.style.setProperty('--tb-h', `${bar.offsetHeight}px`);
+  const set = (on) => {
+    measure();
+    document.body.classList.toggle('is-focus', on);
+    try { localStorage.setItem('ob-focus', on ? '1' : '0'); } catch (e) { /* storage blocked */ }
+  };
+  $('.focus-toggle').addEventListener('click', () => set(true));
+  $('.focus-exit').addEventListener('click', () => set(false));
+  document.addEventListener('keydown', (e) => {
+    if (/input|textarea|select/i.test(document.activeElement.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === 'f' || e.key === 'F') set(!document.body.classList.contains('is-focus'));
+    if (e.key === 'Escape' && document.body.classList.contains('is-focus')) set(false);
+  });
+  addEventListener('resize', measure, { passive: true });
+  let saved = false;
+  try { saved = localStorage.getItem('ob-focus') === '1'; } catch (e) { /* storage blocked */ }
+  if (saved) set(true);
+}
+
 function setupProgress() {
   const bar = $('.progress span');
   const top = $('.to-top');
@@ -328,6 +350,7 @@ async function route() {
 setupTheme();
 setupSearchBox();
 setupProgress();
+setupFocus();
 addEventListener('hashchange', route);
 route().catch((err) => {
   console.error(err);

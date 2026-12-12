@@ -20,6 +20,7 @@ Each week page has:
 
 - the full notes for that week;
 - a reading-progress line under the week tabs;
+- a full page button (or press F) that hides the header and tabs; Esc or the floating button brings them back;
 - redrawn diagrams for the key figures;
 - boxed case studies;
 - warnings for gaps or errors in the source;
