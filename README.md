@@ -11,7 +11,7 @@ BUU22510 Organisational Behaviour (Trinity Business School) study notes, organis
 | Week Three | Bratton Ch. 6: Perception and emotions · Ch. 7: Motivation |
 | Week Four | Bratton Ch. 13: Organisational culture |
 | Week Six | Lecture 4: Leadership (Bratton Ch. 12) |
-| Week Eight | Bratton Ch. 9: Group and team dynamics · Ch. 10: Communication |
+| Week Seven | Bratton Ch. 9: Group and team dynamics · Ch. 10: Communication |
 | Week Nine | Bratton Ch. 18: Organisational change |
 | Week Ten | Bratton Ch. 16: Decision making, ethics, CSR and power |
 | Week Eleven | Bratton Ch. 4: Class, gender, race and equality |
@@ -19,7 +19,7 @@ BUU22510 Organisational Behaviour (Trinity Business School) study notes, organis
 Each week page has:
 
 - the full notes for that week;
-- a contents list that follows your place as you scroll;
+- a reading-progress line under the week tabs;
 - redrawn diagrams for the key figures;
 - boxed case studies;
 - warnings for gaps or errors in the source;

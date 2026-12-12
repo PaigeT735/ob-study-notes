@@ -16,7 +16,7 @@ communication is how organisations share information, shape and control behaviou
 
 ## Why communication matters: examples
 
-- Boris Johnson called opponents of a no-deal Brexit "surrender", "traitor" and "betrayal" (2019). In the pandemic he spoke of "squashing the sombrero" and the virus as "an unexpected and invisible mugger" to "wrestle to the floor". Language can hurt and trivialise, or comfort. Leaders' word choice shapes behaviour.
+- Boris Johnson called opponents of a no-deal Brexit "surrender", "traitor" and "betrayal" (2019) (Stewart and Proctor, 2019). In the pandemic he spoke of "squashing the sombrero" and the virus as "an unexpected and invisible mugger" to "wrestle to the floor" (Bennett, 2020). Language can hurt and trivialise, or comfort. Leaders' word choice shapes behaviour.
 - Identity emerges through communication. Language is "the embodiment of an embedded society", infused with power differences. Mary Beard: attitudes that mute women's voices are "hardwired through culture … from Homer to Twitter".
 - **The CIPD (2019):** effective communication builds trust and affects engagement, culture and productivity.
 - **The "$2-million comma":** a contract dispute between Rogers Communications and Bell Aliant turned on one misplaced comma; the judge agreed it was "a basic rule of punctuation".
@@ -56,15 +56,17 @@ communication is how organisations share information, shape and control behaviou
 
 ## Language, symbols and power
 
+- Communication is a symbolic process in which people exchange perceptions and build a knowledge bank for themselves and others, to shape human agency (Byers, 1997).
 - Language shapes the self (self-image and self-awareness), and is tied to power and gender (Holmes, 2006; Mumby, 2013).
 - **Symbolic interactionism (Mead):** language lets us become self-conscious. Words are symbols ("cup"); non-verbal signs (nods, eye contact) can replace words. Others must interpret symbols.
 - **Language is ambiguous and changes over time:**
     - "fat chance" and "slim chance" mean the same in North American English;
     - thumbs-up is approval in Britain but an insult in Ghana;
     - an open palm is insulting in Greece, and in West Africa means "you have five fathers" (Rogin et al., 2009).
-- **Gendered words:** masculine roots signal value. "Seminal" comes from semen; "virtuous" from Latin vir (man); but "hysterical" comes from Greek hystera (womb) (Macionis et al., 2012). Writing is an ideological act (Calas and Smircich, 1996).
-- Professions (law, medicine) use language to build status and power: a monopoly of esoteric knowledge marks members as "privilege-knowing subjects", often implying a white male standpoint. Goffman (1967) showed language and power in doctor–patient relationships.
-- **Foucault turned the relationship around:** "Languages do not represent our meaning so much as construct them for us."
+- **Gendered words:** masculine roots signal value. "Seminal" comes from semen; "virtuous" from Latin vir (man); but "hysterical" comes from Greek hystera (womb) (Macionis et al., 2012). Writing is an ideological act in redefining gender (Calas and Smircich, 1996; Holmes, 2006; Howells, 1987).
+- Professions (law, medicine) use language to build status and power (Hodson and Sullivan, 2012): a monopoly of esoteric knowledge marks members as "privilege-knowing subjects", often implying a white male standpoint. Goffman (1967) showed language and power in doctor–patient relationships.
+- **Foucault turned the relationship around:** language as a social construct dictates our thoughts: "Languages do not represent our meaning so much as construct them for us" (Bilton et al., 2002: 509).
+- Communication studies contain different positions, some in tension (Anderson et al., 2004b), so watch which perspective a writer takes. All theories of communication carry implicit models that shape how the employment relationship is managed (Putnam et al., 1999).
 
 ## Three perspectives on communication
 
@@ -78,7 +80,8 @@ communication is how organisations share information, shape and control behaviou
 ### Functionalist approach
 
 - Messages are concrete "things" that can be measured and broken into "message bits".
-- Communication is the "lifeblood" of the organisation, a linear transmission of information. The manager picks the best channel (Grint, 2000).
+- The organisation is an entity, and communication acts are variables that shape and determine how it operates (Neher, 1997).
+- Communication is the "lifeblood" of the organisation, a linear transmission of information through a "pipeline", "conduit", "chain" or "channel" (e.g. McShane and Von Glinow, 2012); as a chain, the weakest link decides its effectiveness. The manager picks the best channel (Grint, 2000).
 
 **Figure 10.1:** Sender → methods or channels → Receiver, with feedback:
 
@@ -90,15 +93,16 @@ communication is how organisations share information, shape and control behaviou
 
 ### Interpretivist approach
 
-- People aren't as predictable as functionalists assume; different employees react differently to the same message.
+- Communication is something *in* the organisation, not something that manages it (Neher, 1997). People aren't as predictable as functionalists assume; different employees react differently to the same message.
 - Meaning is constructed, shaped by perception, affect and emotion (Barsade and Gibson, 2007), skill and knowledge, and sociocultural context.
-- Shared meanings create culture (Chapter 13). Members use narrative and storytelling. Without a cultural framework, management interventions may be short-lived (Norton et al., 2015).
+- Shared meanings create culture (Chapter 13); values, and employees' shared perceptions of them, are the key features of a work culture (Giddens and Sutton, 2017). Members use narrative and storytelling. Without a cultural framework, management interventions may be short-lived (Norton et al., 2015).
 - Rites are elaborate dramatic events (award ceremonies, retirement dinners, inductions). Rituals are the norms and behaviours that embody them (handshakes, coffee breaks, gift giving, staff meetings). Symbols are the means through which organising is accomplished.
+- **Metaphors** turn abstract ideas into concrete things; they legitimise managers' actions, set goals and guide behaviour (Putnam et al., 1999).
 - **Metaphors as rhetoric:** "the global race" appeared in British newspapers 17 times in October, 38 in November and 65 in December 2013. David Cameron used it to justify immigration controls, shorter school holidays, looser planning laws, EU reform and HS2 (Beckett, 2013).
     - "Career path" implies choice and overtaking.
     - Morgan's (2006) "machine" metaphor treats employees as cogs.
-    - Game and military metaphors are common.
-    - **Aristotle:** "Midway between the unintelligible and the commonplace, it is metaphor which most produces knowledge."
+    - Game and military metaphors are common (Filipczak, 1996; Riley, 1983), used to inform action, shape practices or overcome resistance.
+    - **Aristotle:** "Midway between the unintelligible and the commonplace, it is metaphor which most produces knowledge" (Ashcroft et al., 1989: 151).
 
 ### Critical approach
 
@@ -113,11 +117,17 @@ communication is how organisations share information, shape and control behaviou
 
 - **George Bernard Shaw:** "The single biggest problem in communication is the illusion that it has taken place."
 - **Five barriers to effective communication (RTO, 2019):** lack of clarity, inconsistency, language differences, not enough listening, non-verbal cues.
-- **The problem:** managers lack knowledge of front-line work. In schools, performance indicators (standardised tests) are meant to fix this.
-- **But:** teachers are "constantly being bombarded by information", much of it irrelevant, which distracts from teaching (O'Day, 2007). Angela Rayner: Ofsted creates "competition of the worst sort", with workloads and stress that drive teachers out; she proposes local "health checks" instead.
+- **The problem:** information may flow downwards, but many barriers block effective communication. Managers are frustrated because they lack knowledge of front-line work (a clear picture of work processes and what drives productivity and quality), so their ability to manage is compromised.
+- **In public institutions such as schools,** calls for accountability and cost-effectiveness led to regular inspections and "performance indicators". In England, supporters argue that indicators (often standardised test results) help identify underperforming schools, teachers and students, that large amounts of data give administrators the tools to manage, and that extra resources will help everyone meet the standards.
+- **But:** teachers are "constantly being bombarded by information" and demands to act on it (from parents, the central office, government departments, publishers, advocates, community groups, counsellors), with continual interruptions. Much of it is irrelevant to teaching and learning and distracts from the main work (O'Day, 2007: 441).
+- **Angela Rayner** (Labour's education spokesperson): Ofsted "encourages competition of the worst sort", creating such high workloads and stress that many teachers leave; "a hothouse to pitch school against school" (quoted by Helm and Savage, 2019: 7). She proposes regular local-government-led "health checks", so that in-depth inspections "arise from a genuine need, instead of taking place at random".
 - **Lessons:**
-    1. Start from the real challenges of the working day; teachers are short of time and may see indicators as managerial power.
-    2. **Use teachers' own rich knowledge:** improvement comes when information is produced collaboratively, with teachers as active partners.
+    1. Start from the real challenges of the working day. Many teachers are squeezed for time and struggle to meet struggling students' needs; without time, test data gives few usable insights. Teachers may see indicators as an instrument of managerial power, and (as Rayner notes) leave the profession.
+    2. **Use teachers' own rich knowledge:** from daily work, teachers hold a "rich storehouse" of knowledge about how to teach their subject, students' difficulties and what helps particular students. They need chances to formalise, test and share it. Improvement comes when information is produced collaboratively, with teachers as active partners working with administrators and researchers.
+- **Questions:**
+    1. How can information about the factors influencing quality performance be produced and communicated in ways that engage rather than alienate teachers?
+    2. To what other sectors might these findings be relevant?
+- **Sources:** Helm, T. and Savage, M. (2019) "Angela Rayner Interview", *The Observer*, 22 September, p. 7; Krasas Rogers, J. (2001) "There's no substitute: the politics of time transfer in the teaching profession", *Work and Occupations*, 28(1), pp. 64–90; O'Day, J. (2007) "Complexity, accountability, and school improvement", pp. 437–69 in A. Sadovnik (ed.), *Sociology of Education: A Critical Reader*, London: Routledge; RTO (Ready Training Online) (2019) *Barriers to Effective Communications*; Thrupp, M. and Hursh, D. (2006) "The limits of managerialist school reform: the case of target-setting in England and the USA", pp. 642–51 in H. Lauder et al. (eds), *Education, Globalization and Social Change*, Oxford: Oxford University Press. Feature written by David MacLennan and John Bratton.
 
 :::
 
@@ -131,7 +141,7 @@ communication is how organisations share information, shape and control behaviou
 4. Emotional sharing.
 5. Feedback.
 
-Conventional views treat language as merely describing organisational life, not shaping it. Monologic (top-down) communication is fine for passing on information but poor for winning consent or creative ideas.
+Conventional views treat language as merely describing organisational life, not shaping it (Francis, 2007; Tsouskas, 2005). Monologic (top-down) communication is fine for passing on information but poor for winning consent or creative ideas.
 
 ### Channels of communication
 
@@ -202,23 +212,24 @@ Monologic = rhetorical competence; dialogic = an exchange of views. Conversation
 | Idea | Create a "safe space" where employees offer ideas and criticism without fear of reprisal (Barge and Little, 2002). Dialogue as a Weberian "ideal type": free talking and thinking in small groups (Bohm, 1996), with no leader, rules, agenda or goals | People develop "dialogic wisdom" to cope with multiple voices; a new dialogic "tone" in everyday talk |
 | Goal | "A higher level of consciousness and creativity through … a shared set of meanings" (Schein, 2003); no single voice privileged | Balance advocacy (holding your position) with inquiry (real openness to others), for mutual gains and creative handling of conflict (Francis and Keegan, 2018) |
 
-- **Conversational leadership:** using conversation deliberately for learning and change (Gambetti and Biraghi, 2015).
+- Interest in rhetoric shows managers know communication matters to leading (Fairhurst, 2011; Grint, 2001).
+- **Conversational leadership:** using conversation deliberately for learning and change (Gambetti and Biraghi, 2015). Implementing it remains a challenge (Groysberg and Slind, 2012; Bratton and Francis, 2020).
 - **Appreciative inquiry (AI):** find what works well, analyse why, do more of it. It engages all stakeholders in bottom-up, self-determined change (Bushe and Marshak, 2009).
 - **Challenges:**
     - not enough attention to equal rights to participate (Boje, 2008);
     - contentious voices are pushed aside to reach "consensus" (Jabri et al., 2008).
 
-  Authentic dialogue is emergent, fluid, and never fully finished.
+  Authentic dialogue is emergent, fluid, and never fully finished (Anderson et al., 2004b).
 
 ## Cultural diversity and communication
 
-- Globalisation and mergers mean more cross-cultural interaction (Guirdham, 2011). How firms manage it affects survival and competitiveness.
+- Globalisation and mergers mean more cross-cultural interaction (Guirdham, 2011; Kidd et al., 2001). How firms manage it affects survival and competitiveness.
 - **Guard against ethnocentrism:** judging other cultures by your own standards.
-- Diversity covers "racism, sexism, heterosexism, classism, ableism" and other discrimination (Nkomo and Cox, 1999): "a mixture of people with different group identities within the same social system". Intersectionality: people have multiple, layered identities.
+- Diversity covers "racism, sexism, heterosexism, classism, ableism" and other discrimination (Nkomo and Cox, 1999): "a mixture of people with different group identities within the same social system". Intersectionality: people have multiple, layered identities derived from social relations and history (Bagilhole, 2009).
 - **Micro vs macro identity:** in teams, people identify with subgroups more than with the organisation, which can hinder teamwork.
 - The linear model (Figure 10.1) ignores culture. A culturally diverse workforce can improve decisions, creativity, innovation and market knowledge, if people overcome reluctance to talk across groups.
 - Benedict Cumberbatch said "coloured" on US TV. Once a polite term, it now evokes apartheid and colonial "second-class status" (Harker, 2015). Use accurate, inoffensive language.
-- Language barriers in hospitality made it hard to give feedback; tone varies by context. Using a casual style where a formal one is expected changes the meta-meaning.
+- Language barriers in hospitality made it hard for managers to give non-English-speaking staff meaningful feedback (McShane and Von Glinow, 2012); tone varies by context. Using a casual style where a formal one is expected changes the meta-meaning.
 - "Language is so structured to mirror power relations that often we can see no other way of being" (Parker, 1992).
 
 ### High-context vs low-context cultures (E.T. Hall, 1976)
@@ -242,6 +253,7 @@ Monologic = rhetorical competence; dialogic = an exchange of views. Conversation
 - Women succeeded in consumer businesses, but are concentrated in fashion, service and PR, and are paid much less. 68% of the poorest 15% of Russians are women, many of them well educated (Weir, 2005).
 - This traces back to the Soviet era, when women were put in low-wage work. Cultural beliefs can outlast systemic change.
 - **Questions:** how do gender attitudes shape government and management? Who should regulate gender equity? Are we being ethnocentric when comparing countries?
+- **Sources:** Ashwin, S. (2005) *Adapting to Russia's New Labour Market: Gender and Employment Strategy*, New York: Routledge; Brainerd, E. (1998) "Winners and losers in Russia's economic transition", *American Economic Review*, 88(5), pp. 94–115; McGregor, C. (2003) "Getting beyond the glass ceiling", *Moscow Times*, 10 February; Shuang Liu, Volcic, Z. and Gallois, C. (2018) *Introducing Intercultural Communication: Global Cultures and Contexts* (3rd edn), London: Sage; Weir, F. (2005) "For Moscow's businesswomen, a powerful new role", *Christian Science Monitor*. Feature written by Gretchen Fox.
 
 :::
 
@@ -300,5 +312,21 @@ Monologic = rhetorical competence; dialogic = an exchange of views. Conversation
     - Use dialogic consultation and explain the rationale (Black, 1996).
     - Validate the opposing view before giving her own (Grint; Rogerian approach).
     - Consider cross-cultural differences (a UK manager, an Australian branch, a Canadian tradition).
+- **Sources and further information:** Crawford, C. B. (1994) "Theory and implications regarding the utilization of strategic humor by leaders", *Journal of Leadership Studies*, 1, pp. 53–68; Hayes, J. (2014) "Communicating change", pp. 212–32 in *The Theory and Practice of Change Management*, London: Red Globe Press; Watson, C. and Drew, V. (2017) "Humour and laughter in meetings: influence, decision-making and the emergence of leadership", *Discourse & Communication*, 11(3), pp. 314–29. Also the OB in Focus "Humour in the Workplace" on the Online Resource Centre.
+- Case written by Carolyn Forshaw.
 
 :::
+
+## Further reading
+
+- Bratton, J. and Francis, H. (2020) "Followership, communication and leadership", pp. 289–315 in J. Bratton (ed.), *Organizational Leadership*, London: Sage.
+- Barsade, S. G. and Gibson, D. E. (2007) "Why does affect matter in organizations?", *Academy of Management Perspectives*, 21(1), pp. 36–59.
+- CIPD (2019) *Employee Communication*, London: CIPD (factsheet).
+- Coupland, C., Brown, A. D., Daniels, K. and Humphreys, M. (2008) "Saying it with feeling: analysing speakable emotions", *Human Relations*, 61(3), pp. 327–53.
+- DeFrancisco, V. P. and Palczewski, C. H. (2014) *Gender in Communication: A Critical Introduction* (2nd edn), Thousand Oaks, CA: Sage.
+- Francis, H. and Keegan, A. (2018) "The ethics of engagement in an age of austerity: a paradox perspective", *Journal of Business Ethics*.
+- Guirdham, M. (2011) *Communicating Across Cultures at Work* (3rd edn), London: Red Globe Press.
+- Jensen, U. T., Moynihan, D. P. and Salomonsen, H. H. (2018) "Communicating the vision: how face-to-face dialogue facilitates transformational leadership", *Public Administration Review*, 78(3), pp. 350–61.
+- Mumby, D. K. (2018) *Organizational Communication: A Critical Approach* (2nd edn), Thousand Oaks, CA: Sage.
+- Watson, C. and Drew, V. (2017) "Humour and laughter in meetings: influence, decision-making and the emergence of leadership", *Discourse & Communication*, 11(3), pp. 314–29.
+- **Online Resource Centre** (macmillanihe.com/bratton-wob-4e): web-based assignments; an OB in Film box using *Babel* (2005) to illustrate the nature, causes and repercussions of miscommunication; an interactive quiz.

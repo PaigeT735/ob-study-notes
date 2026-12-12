@@ -24,6 +24,7 @@ teams can raise satisfaction, learning, productivity and decision quality, but t
 - **Modern teams are fluid, dynamic and permeable:** people move quickly in and out of teams and across team boundaries (Dibble and Gibson, 2018; Wimmer et al., 2019). Expect a job-interview question about your team skills.
 - **The terms vary:** "self-managed teams" (Bratton, 1992), "networked" (Podolny and Page, 1998), "collaborative" (Heckscher and Heckscher, 2007).
 - **The critical view:** teamwork increases work intensification and stress, and controls workers indirectly through a culture of self-control (Sewell, 1998; Wells, 1993).
+- Interest in flexible teams over the last decade follows the changing fashion in management theory on how to compete under globalised capitalism (Boltanski and Chiapello, 2018; Mason, 2019; Sheldrake, 1996).
 
 ## Groups vs teams: key definitions
 
@@ -42,14 +43,14 @@ A psychological group is people who see themselves as a group, share a collectiv
 | Example | A project team | Academics who bond over shared research interests |
 | Why it matters | Managers want its behaviour aimed at organisational goals, so most mainstream OB research studies it | Shapes communication flows; reminds us that the organisation "gets the whole person", needs included |
 
-**Team:** a special kind of group with positive connotations: collaboration, mutual support, shared skills and decisions (Buchanan, 2000). Katzenbach and Smith (2005: 45): "a small number of people with complementary skills who are committed to a common purpose, performance goals, and approach for which they hold themselves mutually accountable." ("They're not a team player" shows the difference in meaning.)
+**Team:** in management writing, a special kind of group with positive traits (Hertog and Tolner, 1998): like a football team, it implies collaboration, mutual support, shared skills and decisions (Buchanan, 2000). Katzenbach and Smith (2005: 45): "a small number of people with complementary skills who are committed to a common purpose, performance goals, and approach for which they hold themselves mutually accountable." ("They're not a team player" shows the difference in meaning.)
 
 ### Types of team
 
 | Type | Definition |
 | --- | --- |
 | Self-managed work team (SMWT) | Employees responsible for managing and performing the technical tasks that deliver a product or service (Yeatts and Hyten, 1998). Cross-functional, organised around work processes, with substantial autonomy |
-| Agile team (AT) | A cross-functional group with everything (technology, resources, knowledge) and everyone needed to produce a high-quality product or service. Began in software in the 2000s; seen as a "radical" alternative to command-and-control, Taylorist management (Rigby et al., 2016) |
+| Agile team (AT) | A cross-functional group with everything (technology, resources, knowledge) and everyone needed to produce a high-quality product or service. Began in software in the 2000s and has since spread to all kinds of organisations (Denning, 2015; Whitworth and Biddle, 2007); seen as a "radical" alternative to command-and-control, Taylorist management (Rigby et al., 2016) |
 | Work improvement team (WIT) | A small group that does joint development and problem solving to improve quality and productivity |
 
 **SMWTs and agile teams differ from work groups in:**
@@ -142,6 +143,7 @@ Group structure is the stable pattern of relationships between differentiated me
     - **Construction:** slow, risk-averse, traditional.
     - **Big corporations:** bureaucratic, legalistic, profit over innovation.
 - **Questions:** how do these differences affect teamwork and agreement, and how could they be overcome?
+- **Sources:** Edmondson, A. C. (2016) "Wicked problem solvers", *Harvard Business Review*, June, pp. 53–9; Edmondson, A. and Reynolds, S. S. (2016) *Building the Future: Big Teaming for Audacious Innovation*, Oakland, CA: Berrett-Koehler. Feature written by George Boak. (The Online Resource Centre has more on diversity in teams and an activity on team roles.)
 
 :::
 
@@ -225,7 +227,7 @@ Deviants faced ridicule or physical punishment.
     - **Task conflict:** disputes over tasks, use of resources, or questioning of ideas. Can improve performance by deepening understanding, evaluating alternatives carefully, and encouraging constructive criticism (Xenikou and Furnham, 2013).
     - **Emotional (relational) conflict:** personality clashes, perceived incompatibility, tension and friction.
 
-**Table 9.1:**
+**Table 9.1** (inspired by Proctor et al., 2009):
 
 | Task-related behaviours | Emotion-related behaviours |
 | --- | --- |
@@ -242,16 +244,16 @@ Deviants faced ridicule or physical punishment.
 
 ### Group performance
 
-- Research says high cohesion + norms aligned with organisational goals = better performance. Most models are input → process → output.
+- Research says high cohesion + norms aligned with organisational goals = better performance (e.g. Banker et al., 1996; Campion et al., 1996; Cohen and Bailey, 1997). Most models are input → process → output (Xenikou and Furnham, 2013).
 - SMWTs are said to raise intrinsic job satisfaction, commitment and discretionary effort (Stewart and Danford, 2008).
 - **Criticism:** these models treat group processes as stable characteristics rather than dynamic psychological phenomena (Xenikou and Furnham, 2013).
 
 ## Groupthink and conformity
 
-- **Synergy ("2 + 2 > 4"):** groups should decide better by pooling expertise, and moderately cohesive teams share information best. But research shows mixed results, and group decisions tend to polarise around initial preferences.
+- **Synergy ("2 + 2 > 4"):** groups should decide better by pooling members' unique expertise and knowledge (Buyl et al., 2014; Harford, 2014), and moderately cohesive teams share information best. But group dynamics can undermine the group's mental efficiency, reality testing and moral judgement, so groups are not always superior (Hayes, 2014; Winquist and Franz, 2008; Xenikou and Furnham, 2013). Research on diversity and decisions shows mixed results, and group decisions tend to polarise around initial preferences.
 - Conformity stops groups reaching their potential.
 - **Asch (1951):** students judged which of three lines matched a sample line. Planted accomplices gave wrong answers, and 76% of real subjects conformed at least once. Pressure changed their behaviour, not their perception, even among strangers.
-- **Milgram:** "teachers" told to give "electric shocks" (15–315 volts) to a "learner" (an accomplice) for wrong answers kept going despite hearing moans and screams; none questioned the experiment. People obey legitimate authority, even to inflict pain.
+- **Milgram:** "teachers" told to give "electric shocks" (15–315 volts) to a "learner" (an accomplice) for wrong answers kept going despite hearing moans and screams; none questioned the experiment. People obey legitimate authority, even to inflict pain. (For how Milgram's experiment relates to contemporary events, see Russell and Gregory, 2005.) Janis's (1972) study likewise shows how "experts" can succumb to group pressure.
 - **Groupthink (Janis, 1972):** a drive for consensus at any cost in cohesive groups, which suppresses dissent and the weighing of alternatives. Janis's case: Kennedy's 1961 Bay of Pigs invasion of Cuba. The advisers felt invulnerable and self-censored even when intelligence contradicted them.
 
 **Table 9.2:** symptoms of groupthink:
@@ -281,12 +283,13 @@ Deviants faced ridicule or physical punishment.
 - Resilient couples still have conflict, but they self-regulate and self-repair. They avoid escalating "tit-for-tat" cycles by regulating (1) how far a partner's negative act triggers a negative response, and (2) how far it changes their overall view of the relationship.
 - **Qualities that help:** forgiveness, commitment, valuing sacrifice, sanctification.
 - **Questions:** do these apply to work groups? Is there a secular version of sanctification (e.g. treating the team's purpose as meaningful or special)?
+- **Sources:** Bakker, A. and Schaufeli, W. (2008) "Positive organizational behavior: engaged employees in flourishing organizations", *Journal of Organizational Behavior*, 29, pp. 147–54; Fincham, F., Stanley, S. and Beach, S. (2007) "Transformative processes in marriage: an analysis of emerging trends", *Journal of Marriage and the Family*, 69, pp. 275–92. Feature written by David MacLennan.
 
 :::
 
 ## Work teams and management theory
 
-- Teams draw on human relations, sociotechnical and Japanese approaches. Pioneers: Roethlisberger and Dickson (1939), Mayo (1946), Maslow (1954), McGregor (1960). After the 1950s, job design aimed to enrich jobs.
+- Teams draw on human relations, sociotechnical and Japanese approaches (Benders and Van Hootegem, 1999; Bratton, 1992; Procter and Mueller, 2000). Pioneers: Roethlisberger and Dickson (1939), Mayo (1946), Maslow (1954), McGregor (1960). After the 1950s, job design aimed to "enrich" jobs (Sheldrake, 1996; Yeatts and Hyten, 1998).
 - **Three job redesign terms:**
     - **Job enrichment:** more responsibility for scheduling, coordinating and planning your own work.
     - **Job rotation:** moving between jobs.
@@ -312,7 +315,7 @@ A counter to Taylorism and Fordism. Five core job characteristics → three crit
 ### Five principles of job design for self-managed teams
 
 1. **Wholeness:** the job covers all the tasks for a whole product or process.
-2. **Learning:** varied, meaningful tasks build a range of skills.
+2. **Learning:** varied, meaningful tasks build a range of skills (Hoeve and Nieuwenhuis, 2006).
 3. **Self-regulation and shared leadership:** the team controls pace, problem solving, quality and leadership.
 4. **Wellness and safety:** safe work and work–life balance.
 5. **Social interaction:** interaction, cooperation and reflexivity.
@@ -334,7 +337,7 @@ Managers make strategic choices about job design. Re-engineering around teams do
 - **Evidence:** self-directed teams had no significant effect on commitment but brought higher stress (Danford et al., 2008).
 - **Paradox 1:** upskilling or deskilling?
     - **Mainstream:** teams reverse Taylorist deskilling, a return of "craft" work (Piore and Sabel, 1984).
-    - **Critics:** they give limited empowerment and don't reverse deskilling; they create new controls and intensify work as tasks expand (Sayer, 1986; Turnbull, 1986; Willmott, 1995).
+    - **Critics:** they give limited empowerment and don't reverse deskilling; "empowering" teams actually intensify management control by cultivating self-management through constant peer and self-monitoring (Thompson and McHugh, 2009); they create new controls and intensify work as tasks expand (Sayer, 1986; Turnbull, 1986; Willmott, 1995).
     - ICT plays "an equivalent role … to … the stop watch" of scientific management (Thompson, 1989).
     - **Less deterministic view:** the outcome depends on batch size, managerial choice and negotiation (Bratton, 1992).
 - **Paradox 2:** self-control.
@@ -374,7 +377,23 @@ Managers make strategic choices about job design. Re-engineering around teams do
 - Zahra Najm, a former government employee, joins a front-desk support team with three Australian men. They look displeased, criticise her ideas (tips about local landmarks), constantly interrupt her, and don't tell her when meetings are rescheduled. She complains to HR's Oliver Walker.
 - **Tasks (as Oliver):**
     1. Which aspects of the team's dynamics hurt its effectiveness? (Think: forming/storming, in-group norms, status, diversity in a minority, low-power position, cohesion against an outsider, gendered talk such as men interrupting.)
+    2. How does emotional conflict explain their behaviour, and how might they react to her complaint? (Likely: more relational conflict, closing ranks, a negative affective tone.)
+- **Case further reading:** Afiouni et al. (2014) "HRM in the Middle East: toward a greater understanding", *International Journal of Human Resource Management*, 25(2), pp. 133–43; Guenter et al. (2016) "When task conflict becomes personal: the impact of perceived team performance", *Small Group Research*, 47(5), pp. 569–604; Ma et al. (2017) "Why do high-performance human resource practices matter for team creativity? The mediating role of collective efficacy and knowledge sharing", *Asia Pacific Journal of Management*, 34(3), pp. 565–86.
+- Case written by Lori Rilkoff. Kingston Hotels & Resorts is a fictional hotel chain.
 
 :::
 
-    2. How does emotional conflict explain their behaviour, and how might they react to her complaint? (Likely: more relational conflict, closing ranks, a negative affective tone.)
+## Further reading
+
+- Carter, B., Danford, A., Howcroft, D., Richardson, H., Smith, A. and Taylor, P. (2017) "Uncomfortable truths – teamworking under lean in the UK", *The International Journal of Human Resource Management*, 28(3), pp. 449–67.
+- Dibble, R. and Gibson, C. B. (2018) "Crossing team boundaries: a theoretical model of team boundary permeability and a discussion of why it matters", *Human Relations*, 71(7), pp. 925–50.
+- Liu, N.-C. and Lin, Y.-T. (2019) "High-performance work systems, management team flexibility, employee flexibility and service-oriented organizational citizenship behaviors", *The International Journal of Human Resource Management*.
+- Mori, K. and Arai, M. (2010) "No need to fake it: reproduction of the Asch experiment without confederates", *International Journal of Psychology*, 45(5), pp. 390–7.
+- Parker, S. K. and Ohly, S. (2013) "Extending the reach of job design theory: going beyond the job characteristics model", pp. 269–85 in A. Wilkinson et al. (eds), *The Sage Handbook of Human Resource Management*, London: Sage.
+- Procter, S. and Radnor, Z. (2014) "Teamworking under Lean in UK public services: lean teams and team targets in Her Majesty's Revenue and Customs (HMRC)", *International Journal of Human Resource Management*, 25(21), pp. 2978–95.
+- Sewell, G. (1998) "The discipline of teams: the control of team-based industrial work through electronic and peer surveillance", *Administrative Science Quarterly*, 43, pp. 406–69.
+- Sunstein, C. R. and Hastie, R. (2014) "Making dumb groups smarter", *Harvard Business Review*, 92(12), pp. 90–8.
+- Sinclair, A. (1992) "The tyranny of a team ideology", *Organization Studies*, 13(4), pp. 611–26.
+- Wimmer, J., Backmann, J. and Hoegl, M. (2019) "In or out? Exploring the inconsistency and permeability of team boundaries", *Small Group Research*, 50(6), pp. 699–727.
+- Rigby, D. K., Sutherland, J. and Takeuchi, H. (2016) "Embracing agile", *Harvard Business Review*, 94(5), pp. 40–50.
+- **Online Resource Centre** (macmillanihe.com/bratton-wob-4e): web-based assignments; an OB in Film box using *Twelve Angry Men* (1957) to illustrate group power and influence; an interactive quiz.

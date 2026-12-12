@@ -133,12 +133,10 @@ const stat = (n, label) => h('div', { class: 'stat' }, h('span', { class: 'stat_
 const legendItem = (kind, title, text) => h('div', { class: `legend-item legend-item--${kind}` },
   h('span', { class: 'legend-item__swatch' }), h('div', {}, h('p', { class: 'legend-item__t' }, title), h('p', { class: 'legend-item__d' }, text)));
 
-let spy;
 async function weekView(n, anchor, dir = 0, token = navToken) {
   const w = findWeek(n);
   if (!w) return notFound();
   const page = h('div', { class: 'page page--week', 'data-accent': w.accent });
-  const toc = h('nav', { class: 'toc', 'aria-label': 'On this page' });
   const body = h('div', { class: 'week-body' });
   const idx = WEEKS.indexOf(w);
   const prev = WEEKS[idx - 1], next = WEEKS[idx + 1];
@@ -153,14 +151,9 @@ async function weekView(n, anchor, dir = 0, token = navToken) {
         h('span', {}, h('span', { class: 'reading-chip__ref' }, r.ref), h('span', { class: 'reading-chip__t' }, r.title)))))),
   );
 
-  page.append(header, h('div', { class: 'week-layout' }, body, h('aside', { class: 'toc-col' }, toc)));
-  const tocBtn = h('button', { class: 'btn toc-fab', type: 'button', 'aria-label': 'Open contents', onclick: () => document.body.classList.toggle('toc-open') }, icon('list'), 'Contents');
-  page.append(tocBtn);
+  page.append(header, h('div', { class: 'week-layout' }, body));
   if (!(await mount(page, dir, token))) return;
   if (!anchor) scrollTo(0, 0);
-
-  const tocList = h('ol', { class: 'toc__list' });
-  toc.append(h('p', { class: 'toc__title' }, 'On this page'), tocList);
 
   const texts = await Promise.all(w.readings.map(loadMd));
   if (token !== navToken) return;
@@ -180,57 +173,13 @@ async function weekView(n, anchor, dir = 0, token = navToken) {
       h('div', { class: 'prose' }, frag));
     if (sourceEl) section.querySelector('.prose .reading-source')?.remove();
     body.append(section);
-
-    // contents entry
-    const sub = h('ol', { class: 'toc__sub' });
-    section.querySelectorAll('.prose h1, .prose h2, .prose > aside.box[data-box-title]').forEach((el) => {
-      if (el.matches('aside') && !/box--(case|decision|globalisation|reality|box)\b/.test(el.className)) return;
-      if (!el.id) el.id = `${r.id}--box-${sub.children.length}`;
-      const label = el.matches('aside') ? `${el.querySelector('.box__label')?.textContent}: ${el.dataset.boxTitle}` : el.textContent;
-      sub.append(h('li', { class: el.tagName === 'H1' ? 'is-part' : el.matches('aside') ? 'is-box' : '' },
-        h('a', { href: `#/week/${w.n}/${el.id}`, 'data-target': el.id }, label)));
-    });
-    tocList.append(h('li', { class: 'toc__reading' },
-      h('a', { href: `#/week/${w.n}/${r.id}`, 'data-target': r.id, class: 'toc__reading-link' },
-        h('span', { class: 'toc__num' }, String(i + 1)), r.title), sub));
   });
 
   body.append(h('nav', { class: 'week-pager', 'aria-label': 'Other weeks' },
     prev ? h('a', { href: `#/week/${prev.n}`, class: 'pager pager--prev' }, h('span', { class: 'pager__k' }, '← Previous'), h('span', { class: 'pager__t' }, `Week ${weekWord(prev.n)} · ${prev.title}`)) : h('span'),
     next ? h('a', { href: `#/week/${next.n}`, class: 'pager pager--next' }, h('span', { class: 'pager__k' }, 'Next →'), h('span', { class: 'pager__t' }, `Week ${weekWord(next.n)} · ${next.title}`)) : h('span')));
 
-  toc.addEventListener('click', (e) => { if (e.target.closest('a')) document.body.classList.remove('toc-open'); });
-  setupScrollSpy(toc, body);
   if (anchor) requestAnimationFrame(() => scrollToId(anchor, false));
-}
-
-function setupScrollSpy(toc, body) {
-  if (spy) spy.disconnect();
-  const links = new Map([...toc.querySelectorAll('a[data-target]')].map((a) => [a.dataset.target, a]));
-  const targets = [...links.keys()].map((id) => document.getElementById(id)).filter(Boolean);
-  let current = null;
-  const pick = () => {
-    const y = 140;
-    let best = targets[0];
-    for (const el of targets) { if (el.getBoundingClientRect().top - y <= 0) best = el; else break; }
-    if (!best || best === current) return;
-    current = best;
-    toc.querySelectorAll('.is-current').forEach((a) => a.classList.remove('is-current'));
-    toc.querySelectorAll('.toc__reading.is-open').forEach((li) => li.classList.remove('is-open'));
-    const a = links.get(best.id);
-    a.classList.add('is-current');
-    const reading = a.closest('.toc__reading');
-    reading.classList.add('is-open');
-    reading.querySelector('.toc__reading-link').classList.add('is-current-reading');
-    toc.querySelectorAll('.is-current-reading').forEach((x) => { if (!reading.contains(x)) x.classList.remove('is-current-reading'); });
-    const box = toc.getBoundingClientRect(), ar = a.getBoundingClientRect();
-    if (ar.top < box.top + 60 || ar.bottom > box.bottom - 40) toc.scrollTop += ar.top - box.top - box.height / 3;
-  };
-  let ticking = false;
-  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; pick(); }); } };
-  addEventListener('scroll', onScroll, { passive: true });
-  spy = { disconnect: () => removeEventListener('scroll', onScroll) };
-  pick();
 }
 
 function scrollToId(id, smooth = true) {
@@ -352,7 +301,6 @@ async function route() {
   const idx = tabIndexFor(parts);
   const dir = idx != null && lastTabIndex != null && idx !== lastTabIndex ? Math.sign(idx - lastTabIndex) : 0;
   if (idx != null) lastTabIndex = idx;
-  document.body.classList.remove('toc-open');
   if (parts[0] === 'week') {
     const n = Number(parts[1]);
     buildTabs(n);
@@ -363,7 +311,6 @@ async function route() {
     return;
   }
   lastWeek = null;
-  if (spy) { spy.disconnect(); spy = null; }
   if (parts[0] === 'search') {
     buildTabs(null);
     document.title = `Search · ${SITE.short} Study Notes`;

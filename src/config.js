@@ -66,13 +66,13 @@ export const WEEKS = [
     ],
   },
   {
-    n: 8,
+    n: 7,
     accent: 'competition',
     title: 'Teams and communication',
     blurb: 'Groups vs teams, group dynamics, Tuckman, norms, cohesiveness and groupthink, the paradoxes of teamwork; then perspectives on communication, rhetoric, dialogue, culture and gender.',
     readings: [
-      { id: 'bratton-ch9', file: 'notes/week-08/01-bratton-ch9-teams.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 9', title: 'Group and Team Dynamics' },
-      { id: 'bratton-ch10', file: 'notes/week-08/02-bratton-ch10-communication.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 10', title: 'Communication' },
+      { id: 'bratton-ch9', file: 'notes/week-07/01-bratton-ch9-teams.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 9', title: 'Group and Team Dynamics' },
+      { id: 'bratton-ch10', file: 'notes/week-07/02-bratton-ch10-communication.md', kind: 'Textbook chapter', ref: 'Bratton Ch. 10', title: 'Communication' },
     ],
   },
   {
