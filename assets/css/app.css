@@ -147,19 +147,20 @@ body:has(.page--week[data-accent='general']) { --accent: var(--accent-general); 
   transition: color 0.2s var(--ease), background 0.2s var(--ease), border-color 0.2s var(--ease), box-shadow 0.2s var(--ease), transform 0.2s var(--ease);
 }
 .tab:hover { color: var(--ink-1); background: rgba(var(--glass-rgb), calc(var(--glass-k) * 0.8)); transform: translateY(-1px); }
-.tab { position: relative; }
-/* Active week: same neutral glass, slightly brighter, with a short ink underline (no colour tint) */
+.tab { position: relative; overflow: hidden; }
+/* Active week: same neutral glass, slightly brighter, marked by a side bar like the reading cards (no tinted fill) */
 .tab.is-active {
   color: var(--ink-1); font-weight: 600;
   background: rgba(255, 255, 255, 0.78);
   border-color: rgba(var(--shadow-rgb), 0.16);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 2px 8px -4px rgba(var(--shadow-rgb), 0.28);
 }
-.tab::after {
-  content: ''; position: absolute; left: 50%; bottom: 4px; width: 34%; height: 2px; border-radius: 2px;
-  background: currentColor; transform: translateX(-50%) scaleX(0); transition: transform 0.25s var(--ease);
+.tab::before {
+  content: ''; position: absolute; inset: 0 auto 0 0; width: 4px;
+  background: var(--accent, var(--ink-1)); transform: scaleY(0); transition: transform 0.25s var(--ease);
 }
-.tab.is-active::after { transform: translateX(-50%) scaleX(1); }
+.tab:not([data-accent])::before { background: var(--ink-1); }
+.tab.is-active::before { transform: scaleY(1); }
 :root[data-theme='dark'] .tab { border-color: rgba(255, 255, 255, 0.09); background: rgba(255, 255, 255, 0.04); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 4px 12px -8px rgba(0, 0, 0, 0.6); }
 :root[data-theme='dark'] .tab:hover { background: rgba(255, 255, 255, 0.08); }
 :root[data-theme='dark'] .tab.is-active {
