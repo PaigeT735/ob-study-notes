@@ -1,4 +1,5 @@
-import { SITE, WEEKS, findWeek, weekWord, ALL_READINGS } from './config.js';
+import { SITE, WEEKS, MCQ, findWeek, weekWord, ALL_READINGS } from './config.js';
+import { MOCKS } from './mcq-data.js';
 import { renderMarkdown } from './markdown.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -40,6 +41,7 @@ function buildTabs(active) {
     ...WEEKS.map((w) => h('a', {
       class: `tab${active === w.n ? ' is-active' : ''}`, href: `#/week/${w.n}`, 'data-accent': w.accent,
     }, `Week ${weekWord(w.n)}`)),
+    h('a', { class: `tab${active === 'mcq' ? ' is-active' : ''}`, href: '#/mcq', 'data-accent': MCQ.accent }, 'MCQ Mocks'),
   );
   const cur = nav.querySelector('.is-active');
   if (cur) cur.scrollIntoView({ block: 'nearest', inline: 'center' });
@@ -137,6 +139,18 @@ function homeView() {
         h('p', { class: 'week-card__blurb' }, w.blurb),
         h('ul', { class: 'week-card__list' }, w.readings.map((r) => h('li', {}, h('span', { class: 'ref' }, r.ref), r.title))),
       )),
+      h('a', { class: 'week-card', href: '#/mcq', 'data-accent': MCQ.accent },
+        h('div', { class: 'week-card__top' },
+          h('span', { class: 'week-card__num' }, 'MCQ'),
+          h('span', { class: 'week-card__label' }, 'Exam prep'),
+          h('span', { class: 'week-card__count' }, `${MOCKS.length} mocks · ${MOCKS.reduce((t, m) => t + m.questions.length, 0)} questions`)),
+        h('h2', { class: 'week-card__title' }, MCQ.title),
+        h('p', { class: 'week-card__blurb' }, MCQ.blurb),
+        h('ul', { class: 'week-card__list' },
+          h('li', {}, h('span', { class: 'ref' }, 'Part 1'), 'What is likely to come up, and why'),
+          MOCKS.map((m) => h('li', {}, h('span', { class: 'ref' }, m.label), m.title)),
+          h('li', {}, h('span', { class: 'ref' }, 'Part 3'), 'Game-day strategy')),
+      ),
     ),
     h('section', { class: 'legend' },
       h('h2', { class: 'legend__title' }, 'How to read the notes'),
@@ -204,6 +218,137 @@ async function weekView(n, anchor, dir = 0, token = navToken) {
   if (anchor) requestAnimationFrame(() => scrollToId(anchor, false));
 }
 
+// ------------------------------------------------------------------ MCQ mocks
+
+const MCQ_KEY = 'ob-mcq';
+const loadPicks = () => { try { return JSON.parse(localStorage.getItem(MCQ_KEY)) || {}; } catch (e) { return {}; } };
+const savePicks = (p) => { try { localStorage.setItem(MCQ_KEY, JSON.stringify(p)); } catch (e) { /* storage blocked */ } };
+const LETTERS = ['A', 'B', 'C', 'D'];
+
+function notesArticle(r, md, label) {
+  const frag = renderMarkdown(md, r.id);
+  const sourceEl = frag.querySelector('.reading-source');
+  const section = h('article', { class: 'reading', id: r.id },
+    h('header', { class: 'reading-head' },
+      h('div', { class: 'reading-head__meta' },
+        h('span', { class: 'reading-head__n' }, label),
+        h('span', { class: 'pill' }, r.kind),
+        h('span', { class: 'reading-head__time' }, icon('clock'), `${minutes(md)} min read`)),
+      h('h2', { class: 'reading-head__title' }, r.title),
+      h('p', { class: 'reading-head__ref' }, r.ref),
+      sourceEl ? h('p', { class: 'reading-head__source', html: sourceEl.innerHTML }) : null),
+    h('div', { class: 'prose' }, frag));
+  if (sourceEl) section.querySelector('.prose .reading-source')?.remove();
+  return section;
+}
+
+function mockArticle(m, i) {
+  const picks = loadPicks();
+  const mine = picks[m.id] || (picks[m.id] = {});
+  const scoreEl = h('span', { class: 'mcq-score__n' });
+  const doneEl = h('span', { class: 'mcq-score__d' });
+  const cards = [];
+
+  const update = () => {
+    const answered = Object.keys(mine).length;
+    const right = m.questions.filter((q) => mine[q.n] === q.answer).length;
+    scoreEl.textContent = `${right} / ${answered}`;
+    doneEl.textContent = answered === m.questions.length ? `Finished · ${Math.round((right / m.questions.length) * 100)}%` : `${answered} of ${m.questions.length} answered`;
+  };
+
+  const reveal = (card, q, pick) => {
+    card.classList.add('is-answered');
+    card.querySelectorAll('.mcq-opt').forEach((b, k) => {
+      b.disabled = true;
+      if (k === q.answer) b.classList.add('is-correct');
+      if (pick != null && k === pick && k !== q.answer) b.classList.add('is-wrong');
+    });
+    const verdict = card.querySelector('.mcq-verdict');
+    verdict.textContent = pick == null ? `Answer: ${LETTERS[q.answer]}` : pick === q.answer ? 'Correct' : `Not quite · the answer is ${LETTERS[q.answer]}`;
+    verdict.className = `mcq-verdict ${pick == null ? '' : pick === q.answer ? 'is-right' : 'is-miss'}`;
+  };
+
+  m.questions.forEach((q) => {
+    const card = h('div', { class: 'mcq', id: `${m.id}-q${q.n}` },
+      h('p', { class: 'mcq__stem' }, h('span', { class: 'mcq__n' }, `${q.n}`), h('span', {}, q.stem)),
+      q.list.length ? h('ul', { class: 'mcq__list' }, q.list.map((x) => h('li', {}, x))) : null,
+      h('div', { class: 'mcq__opts' }, q.options.map((o, k) => h('button', {
+        class: 'mcq-opt', type: 'button',
+        onclick: () => {
+          if (card.classList.contains('is-answered')) return;
+          mine[q.n] = k; savePicks(picks); reveal(card, q, k); update();
+        },
+      }, h('span', { class: 'mcq-opt__k' }, LETTERS[k]), h('span', { class: 'mcq-opt__t' }, o)))),
+      h('div', { class: 'mcq__explain' },
+        h('p', { class: 'mcq-verdict' }),
+        h('ul', {}, q.explain.map((x) => h('li', {}, x)))));
+    if (mine[q.n] != null) reveal(card, q, mine[q.n]);
+    cards.push([card, q]);
+  });
+
+  const reset = () => {
+    for (const k of Object.keys(mine)) delete mine[k];
+    savePicks(picks);
+    cards.forEach(([card]) => {
+      card.classList.remove('is-answered');
+      card.querySelectorAll('.mcq-opt').forEach((b) => { b.disabled = false; b.classList.remove('is-correct', 'is-wrong'); });
+    });
+    update();
+  };
+  const showAll = () => cards.forEach(([card, q]) => { if (!card.classList.contains('is-answered')) reveal(card, q, null); });
+
+  const key = h('details', { class: 'mcq-key' },
+    h('summary', {}, `${m.label}: answer key`),
+    h('div', { class: 'mcq-key__grid' }, m.questions.map((q) => h('span', {}, h('b', {}, `${q.n}`), LETTERS[q.answer]))),
+    m.score ? h('p', { class: 'mcq-key__score' }, m.score) : null);
+
+  const art = h('article', { class: 'reading reading--mock', id: m.id },
+    h('header', { class: 'reading-head' },
+      h('div', { class: 'reading-head__meta' },
+        h('span', { class: 'reading-head__n' }, `${m.label} of ${MOCKS.length}`),
+        h('span', { class: 'pill' }, `${m.questions.length} questions`)),
+      h('h2', { class: 'reading-head__title' }, m.title),
+      h('p', { class: 'reading-head__ref' }, m.source),
+      h('p', { class: 'reading-head__source' }, m.intro)),
+    h('div', { class: 'mcq-bar' },
+      h('div', { class: 'mcq-score' }, h('span', { class: 'mcq-score__l' }, 'Score'), scoreEl, doneEl),
+      h('div', { class: 'mcq-bar__btns' },
+        h('button', { class: 'btn', type: 'button', onclick: showAll }, 'Show all answers'),
+        h('button', { class: 'btn', type: 'button', onclick: reset }, 'Reset'))),
+    h('div', { class: 'mcq-list' }, cards.map(([c]) => c)),
+    key);
+  update();
+  return art;
+}
+
+async function mcqView(anchor, dir = 0, token = navToken) {
+  const body = h('div', { class: 'week-body' });
+  const [p1, p3] = MCQ.readings;
+  const chips = [
+    [p1.id, p1.ref, p1.title],
+    ...MOCKS.map((m) => [m.id, m.label, m.title]),
+    [p3.id, p3.ref, p3.title],
+  ];
+  const page = h('div', { class: 'page page--week page--mcq', 'data-accent': MCQ.accent },
+    h('header', { class: 'week-head' },
+      h('p', { class: 'eyebrow' }, 'Exam prep · paper MCQ'),
+      h('h1', { class: 'week-head__title' }, MCQ.title),
+      h('p', { class: 'week-head__blurb' }, MCQ.blurb),
+      h('ol', { class: 'reading-chips' }, chips.map(([id, ref, title], i) => h('li', {},
+        h('a', { href: `#/mcq/${id}`, class: 'reading-chip' },
+          h('span', { class: 'reading-chip__n' }, String(i + 1)),
+          h('span', {}, h('span', { class: 'reading-chip__ref' }, ref), h('span', { class: 'reading-chip__t' }, title))))))),
+    h('div', { class: 'week-layout' }, body));
+  if (!(await mount(page, dir, token))) return;
+  if (!anchor) scrollTo(0, 0);
+  const [md1, md3] = await Promise.all(MCQ.readings.map(loadMd));
+  if (token !== navToken) return;
+  body.append(notesArticle(p1, md1, 'Part 1 of 3'));
+  MOCKS.forEach((m, i) => body.append(mockArticle(m, i)));
+  body.append(notesArticle(p3, md3, 'Part 3 of 3'));
+  if (anchor) requestAnimationFrame(() => scrollToId(anchor, false));
+}
+
 function scrollToId(id, smooth = true) {
   const el = document.getElementById(id);
   if (!el) return;
@@ -218,9 +363,10 @@ function scrollToId(id, smooth = true) {
 let index;
 async function buildIndex() {
   if (index) return index;
-  const texts = await Promise.all(ALL_READINGS.map(loadMd));
+  const all = [...ALL_READINGS, ...MCQ.readings.map((r) => ({ ...r, week: 'mcq' }))];
+  const texts = await Promise.all(all.map(loadMd));
   index = [];
-  ALL_READINGS.forEach((r, i) => {
+  all.forEach((r, i) => {
     const frag = renderMarkdown(texts[i], r.id);
     const holder = h('div');
     holder.append(frag);
@@ -236,6 +382,12 @@ async function buildIndex() {
     });
     push();
   });
+  // mock questions are searchable too
+  MOCKS.forEach((m) => m.questions.forEach((q) => index.push({
+    reading: { week: 'mcq', title: `${m.label}: ${m.title}` },
+    id: `${m.id}-q${q.n}`, title: `Q${q.n}. ${q.stem}`,
+    text: ' ' + [...q.list, ...q.options, ...q.explain].join(' '),
+  })));
   return index;
 }
 
@@ -270,10 +422,11 @@ async function searchView(q) {
     const text = s.text;
     const at = Math.max(0, text.toLowerCase().indexOf(terms[0]) - 90);
     const snippet = (at > 0 ? '… ' : '') + text.slice(at, at + 260).trim() + '…';
-    const w = findWeek(s.reading.week);
+    const isMcq = s.reading.week === 'mcq';
+    const w = isMcq ? MCQ : findWeek(s.reading.week);
     list.append(h('li', { class: 'result', 'data-accent': w.accent },
-      h('a', { href: `#/week/${s.reading.week}/${s.id}` },
-        h('span', { class: 'result__where' }, `Week ${weekWord(s.reading.week)} · ${s.reading.title}`),
+      h('a', { href: isMcq ? `#/mcq/${s.id}` : `#/week/${s.reading.week}/${s.id}` },
+        h('span', { class: 'result__where' }, isMcq ? `MCQ Mocks · ${s.reading.title}` : `Week ${weekWord(s.reading.week)} · ${s.reading.title}`),
         h('span', { class: 'result__title', html: mark(s.title) }),
         h('span', { class: 'result__snip', html: mark(snippet) }))));
   });
@@ -288,7 +441,8 @@ function notFound() {
 // side you're moving towards (right for a later week, left for an earlier one).
 let navToken = 0;
 let lastTabIndex = null;
-const tabIndexFor = (parts) => (parts[0] === 'week' ? WEEKS.findIndex((w) => w.n === Number(parts[1])) + 1 : parts.length ? null : 0);
+const tabIndexFor = (parts) => (parts[0] === 'week' ? WEEKS.findIndex((w) => w.n === Number(parts[1])) + 1
+  : parts[0] === 'mcq' ? WEEKS.length + 1 : parts.length ? null : 0);
 const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 async function mount(node, dir = 0, token = navToken) {
@@ -330,6 +484,14 @@ async function route() {
     if (lastWeek === n && $('.page--week')) { if (parts[2]) scrollToId(parts[2]); else scrollTo({ top: 0, behavior: 'smooth' }); return; }
     lastWeek = n;
     await weekView(n, parts[2], dir, token);
+    return;
+  }
+  if (parts[0] === 'mcq') {
+    buildTabs('mcq');
+    document.title = `MCQ Mocks · ${SITE.short} Study Notes`;
+    if (lastWeek === 'mcq' && $('.page--mcq')) { if (parts[1]) scrollToId(parts[1]); else scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    lastWeek = 'mcq';
+    await mcqView(parts[1], dir, token);
     return;
   }
   lastWeek = null;

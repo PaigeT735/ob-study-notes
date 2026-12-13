@@ -104,5 +104,17 @@ export const WEEKS = [
   },
 ];
 
+// The MCQ exam-prep tab: the predictions report and game-day strategy (notes),
+// plus the three interactive mock exams in src/mcq-data.js.
+export const MCQ = {
+  accent: 'oligopoly',
+  title: 'Predicted MCQ exams',
+  blurb: 'What is likely to come up and why, three 30-question mock exams you can answer here (click an option to check it and see the explanation), and a game-day strategy for the paper MCQ.',
+  readings: [
+    { id: 'mcq-predictions', file: 'notes/mcq/01-predictions.md', kind: 'Exam intelligence', ref: 'Part 1', title: 'What is likely to come up, and why' },
+    { id: 'mcq-strategy', file: 'notes/mcq/02-strategy.md', kind: 'Exam strategy', ref: 'Part 3', title: 'Game-day strategy for the paper MCQ' },
+  ],
+};
+
 export const findWeek = (n) => WEEKS.find((w) => w.n === Number(n));
 export const ALL_READINGS = WEEKS.flatMap((w) => w.readings.map((r) => ({ ...r, week: w.n })));

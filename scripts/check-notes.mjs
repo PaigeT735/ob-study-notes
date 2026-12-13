@@ -2,13 +2,14 @@
 // ::: block is closed, every figure id has a drawing, and no table row has
 // the wrong number of cells.  Run with: npm run check
 import { readFileSync, existsSync } from 'node:fs';
-import { WEEKS } from '../src/config.js';
+import { WEEKS, MCQ } from '../src/config.js';
+import { MOCKS } from '../src/mcq-data.js';
 
 const figSrc = readFileSync(new URL('../src/figures.js', import.meta.url), 'utf8');
 let problems = 0, files = 0, tables = 0, figures = 0;
 const fail = (msg) => { problems++; console.error('✗', msg); };
 
-for (const w of WEEKS) {
+for (const w of [...WEEKS, { n: 'MCQ', readings: MCQ.readings }]) {
   for (const r of w.readings) {
     const path = new URL(`../${r.file}`, import.meta.url);
     if (!existsSync(path)) { fail(`Week ${w.n}: missing ${r.file}`); continue; }
@@ -43,6 +44,18 @@ for (const w of WEEKS) {
     }
   }
 }
+// mock exams: four options each, a valid answer, and an explanation
+let questions = 0;
+for (const m of MOCKS) {
+  m.questions.forEach((q, i) => {
+    questions++;
+    if (q.n !== i + 1) fail(`${m.id}: question ${i + 1} is numbered ${q.n}`);
+    if (q.options.length !== 4) fail(`${m.id} Q${q.n}: ${q.options.length} options`);
+    if (!(q.answer >= 0 && q.answer < q.options.length)) fail(`${m.id} Q${q.n}: bad answer`);
+    if (!q.explain.length) fail(`${m.id} Q${q.n}: no explanation`);
+  });
+}
+console.log(`${MOCKS.length} mock exams · ${questions} questions`);
 console.log(`${files} note files across ${WEEKS.length} weeks · ${tables} tables · ${figures} figures`);
 if (problems) { console.error(`${problems} problem(s) found`); process.exit(1); }
 console.log('All notes look good.');
