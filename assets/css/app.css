@@ -530,3 +530,7 @@ body.is-focus .mcq-bar { top: 10px; }
   .mcq__opts, .mcq__explain, .mcq__list { margin-left: 0; }
 }
 @media print { .mcq__explain { display: block; } .mcq-bar { display: none; } }
+.mcq-sec { margin: 22px 0 2px; font: 500 1.35rem/1.25 var(--font-serif); color: var(--ink-1); }
+.mcq-sec:first-child { margin-top: 0; }
+.mcq-sub { margin: 10px 0 0; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-text); }
+.mcq-note { margin: 0; font-size: var(--fs-sm); color: var(--ink-3); font-style: italic; }

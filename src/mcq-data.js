@@ -1526,3 +1526,1125 @@ export const MOCKS = [
     ]
   }
 ];
+
+// The discussion-board MCQ set from "OB discussion-board MCQ set" (13 December 2026): every board
+// question turned into MCQs. section / sub / note mark the headings that start a new group.
+export const BOARD = {
+  "id": "board",
+  "label": "Board set",
+  "title": "Discussion-board MCQ set",
+  "source": "OB discussion-board MCQ set, 13 December 2026",
+  "intro": "68 questions, one best answer each. Allow about 90 minutes, or do one section at a time. The answer key comes after the last question. After that are model answers to each board question, since Graham hasn't posted any.",
+  "score": null,
+  "questions": [
+    {
+      "n": 1,
+      "section": "Section A — L1: Foundational theories of OB",
+      "stem": "Which of the following is one of the principles of Taylor's scientific management, as listed in Bratton?",
+      "list": [],
+      "options": [
+        "Maximum worker autonomy over methods",
+        "Combining tasks into whole, meaningful jobs",
+        "Separating the planning of work from doing it",
+        "Rotating workers between tasks to reduce boredom"
+      ],
+      "answer": 2,
+      "explain": [
+        "Bratton lists Taylor's principles as maximum job fragmentation, separating planning from doing, separating direct from indirect labour, minimum skill requirements and minimum material handling. Graham adds finding the one best way and selecting and training workers.",
+        "Tempting: B and D, which describe job enrichment, the later reaction against Taylorism."
+      ]
+    },
+    {
+      "n": 2,
+      "stem": "What did Fordism add to Taylor's principles?",
+      "list": [],
+      "options": [
+        "Applying them to car assembly with timed, standardised work and mass production for economies of scale (\"any colour as long as it's black\")",
+        "Self-managed teams with responsibility for quality",
+        "The finding that group norms matter more than pay",
+        "Participative goal-setting"
+      ],
+      "answer": 0,
+      "explain": [
+        "Ford applied Taylor's principles to car assembly: timed work, standardisation, economies of scale.",
+        "Tempting: C, which is the human relations finding."
+      ]
+    },
+    {
+      "n": 3,
+      "stem": "The human relations movement, which grew from the Hawthorne studies (Mayo) and the work of Mary Parker Follett, argued that:",
+      "list": [],
+      "options": [
+        "Workers are motivated solely by money",
+        "The ideal organisation is a rule-bound bureaucracy",
+        "Effectiveness depends on matching structure to technology",
+        "Workers cannot be treated as isolated individuals: group influences, social status, informal communication, roles and norms shape behaviour and output"
+      ],
+      "answer": 3,
+      "explain": [
+        "Graham: after Hawthorne, employees could no longer be seen as isolated individuals; group influences, status, informal communication, roles and norms explain behaviour.",
+        "Tempting: C, which is contingency theory."
+      ]
+    },
+    {
+      "n": 4,
+      "stem": "Weber's analysis of modern work centres on:",
+      "list": [],
+      "options": [
+        "Alienation of workers from the product of their labour",
+        "Rationalization and bureaucracy, which can become an \"iron cage\" in which technical means replace ethical principles",
+        "The loss of shared values, producing anomie",
+        "The five core job characteristics"
+      ],
+      "answer": 1,
+      "explain": [
+        "Weber: rationalization, bureaucracy and the \"iron cage\".",
+        "Tempting: A (Marx) and C (Durkheim)."
+      ]
+    },
+    {
+      "n": 5,
+      "stem": "Bratton presents the classical approaches to studying work through the ideas of:",
+      "list": [],
+      "options": [
+        "Marx, Durkheim and Weber",
+        "Taylor, Ford and Mayo",
+        "Maslow, Herzberg and McGregor",
+        "Hackman, Oldham and Karasek"
+      ],
+      "answer": 0,
+      "explain": [
+        "Ch. 3 learning outcome: classical approaches through Marx, Durkheim and Weber.",
+        "Tempting: B. Taylor, Ford and Mayo are the classic management schools Graham covers in L1, which you should also mention in a board answer."
+      ]
+    },
+    {
+      "n": 6,
+      "stem": "The central claim of contingency theory (Joan Woodward) is that:",
+      "list": [],
+      "options": [
+        "There is one best way to organise any firm",
+        "Culture is the only determinant of performance",
+        "The effectiveness of a strategy, structure or style depends on other factors, so there is no \"one best\" approach",
+        "Workers should be paid strictly by output"
+      ],
+      "answer": 2,
+      "explain": [
+        "Woodward: structure, contingency and outcomes, with no \"one best way\". It underlies contingency leadership theories too.",
+        "Tempting: A, the opposite (Taylor's \"one best way\")."
+      ]
+    },
+    {
+      "n": 7,
+      "section": "Section B — L2: The three key theories of personality",
+      "stem": "Graham identifies three families of personality theory that have dominated. They are:",
+      "list": [],
+      "options": [
+        "Nomothetic, idiographic and Big Five",
+        "Trait, psychodynamic and socio-cultural",
+        "Content, process and sociological",
+        "Behavioural, cognitive and adult learning"
+      ],
+      "answer": 1,
+      "explain": [
+        "Trait, psychodynamic and socio-cultural (L2).",
+        "Tempting: A. Nomothetic and idiographic are research approaches from the reading, not the three theories."
+      ]
+    },
+    {
+      "n": 8,
+      "stem": "Trait theory defines a trait as:",
+      "list": [],
+      "options": [
+        "An unconscious drive buried below the surface of the mind",
+        "A learned response to reinforcement",
+        "A social role adopted to fit a culture",
+        "A relatively enduring personal characteristic, displayed consistently, that can be used to predict and understand behaviour"
+      ],
+      "answer": 3,
+      "explain": [
+        "Graham's definition of a trait.",
+        "Tempting: A, which describes psychodynamic theory."
+      ]
+    },
+    {
+      "n": 9,
+      "stem": "In Freud's psychodynamic theory, the component that mediates between the unrealistic id and the external world is the:",
+      "list": [],
+      "options": [
+        "Superego",
+        "Central trait",
+        "Ego",
+        "Locus of control"
+      ],
+      "answer": 2,
+      "explain": [
+        "The ego mediates between the id and the external world. The superego holds society's morals.",
+        "Tempting: A."
+      ]
+    },
+    {
+      "n": 10,
+      "stem": "Which pair does Graham give as examples of socio-cultural theories of personality?",
+      "list": [],
+      "options": [
+        "The social cognitive approach (e.g. Rotter) and the phenomenological approach (e.g. Maslow)",
+        "Allport's trait theory and Cattell's 16PF",
+        "Freud's id, ego and superego, and defence mechanisms",
+        "The Big Five and the MBTI"
+      ],
+      "answer": 0,
+      "explain": [
+        "Graham's two socio-cultural examples: social cognitive (Rotter: expectations, reinforcement value, locus of control) and phenomenological (Maslow).",
+        "Tempting: B, which are trait theorists."
+      ]
+    },
+    {
+      "n": 11,
+      "stem": "A researcher argues that personality develops through social experience, communities of practice and relationships, and that people have real agency to shape it. This view belongs to:",
+      "list": [],
+      "options": [
+        "Trait theory",
+        "Psychodynamic theory",
+        "Scientific management",
+        "Socio-cultural theory"
+      ],
+      "answer": 3,
+      "explain": [
+        "Socio-cultural theory grounds personality in social experience, communities of practice and relationships, which Graham sees as \"most developmental\".",
+        "Tempting: A, which assumes enduring traits."
+      ]
+    },
+    {
+      "n": 12,
+      "stem": "The Big Five (open, conscientious, extrovert, agreeable, neurotic) is best classed as a:",
+      "list": [],
+      "options": [
+        "Psychodynamic theory that Graham praises for capturing unconscious processes",
+        "Trait theory that uses a small number of variables and may be universally applicable, though Graham warns that it simplifies something very complex",
+        "Socio-cultural theory based on social learning",
+        "Motivation theory"
+      ],
+      "answer": 1,
+      "explain": [
+        "The Big Five is a trait model; Graham warns it simplifies.",
+        "Tempting: C."
+      ]
+    },
+    {
+      "n": 13,
+      "section": "Section C — L3: Expectancy, equity and acquired needs theory",
+      "stem": "The three basic parts of Vroom's expectancy theory are:",
+      "list": [],
+      "options": [
+        "Inputs, outputs and comparison others",
+        "Achievement, power and affiliation",
+        "Hygiene factors, motivators and satisfiers",
+        "Effort–performance expectancy (E→P), performance–outcome instrumentality (P→O) and the valence of outcomes"
+      ],
+      "answer": 3,
+      "explain": [
+        "E→P expectancy, P→O instrumentality, valence.",
+        "Tempting: A, which describes equity theory."
+      ]
+    },
+    {
+      "n": 14,
+      "stem": "In the formula Effort = E × Σ(I × V), what does the Σ (summation) indicate?",
+      "list": [],
+      "options": [
+        "Effort is affected by a range of possible work and non-work outcomes that may follow from performance",
+        "Expectancy must always equal 1",
+        "Only one outcome is ever considered",
+        "Valence is calculated by comparing yourself with others"
+      ],
+      "answer": 0,
+      "explain": [
+        "Σ means effort reflects several possible outcomes.",
+        "Tempting: C."
+      ]
+    },
+    {
+      "n": 15,
+      "stem": "Calculate motivational force (Effort = E × Σ I × V) for an employee with:",
+      "list": [
+        "Expectancy (E→P) = 0.8",
+        "Bonus: instrumentality 0.5, valence +6",
+        "Recognition: instrumentality 1.0, valence +2",
+        "Extra workload: instrumentality 0.6, valence −5"
+      ],
+      "options": [
+        "4.0",
+        "2.0",
+        "6.4",
+        "1.6"
+      ],
+      "answer": 3,
+      "explain": [
+        "(0.5 × 6) + (1.0 × 2) + (0.6 × −5) = 3 + 2 − 3 = 2, and 0.8 × 2 = 1.6.",
+        "Tempting: B (2.0) forgets E; A (4.0) drops the negative outcome; C (6.4) adds the negative as a positive."
+      ]
+    },
+    {
+      "n": 16,
+      "stem": "The core idea of Adams' equity theory is that employees:",
+      "list": [],
+      "options": [
+        "Judge rewards in absolute terms only",
+        "Are motivated by unmet needs in a hierarchy",
+        "Compare the ratio of their own outcomes to inputs with that of relevant others, judging effort and reward in relative terms",
+        "Calculate the probability that effort will lead to performance"
+      ],
+      "answer": 2,
+      "explain": [
+        "Equity theory works on an outcome/input ratio compared with others: relative, not absolute.",
+        "Tempting: D, which is expectancy theory."
+      ]
+    },
+    {
+      "n": 17,
+      "stem": "Which response to perceived inequity does equity theory not predict?",
+      "list": [],
+      "options": [
+        "Exerting less effort",
+        "Automatically working harder whenever they feel underpaid",
+        "Changing their perceptions of themselves or of others",
+        "Leaving the organisation"
+      ],
+      "answer": 1,
+      "explain": [
+        "Predicted responses are less effort, changed perceptions, or leaving (Adams, 1965). Underpayment typically leads to less effort.",
+        "Tempting: C, which is genuinely predicted."
+      ]
+    },
+    {
+      "n": 18,
+      "stem": "Under equity theory, an employee who realises she is paid much more than colleagues with the same inputs is experiencing:",
+      "list": [],
+      "options": [
+        "Inequity (overpayment), which can also be uncomfortable",
+        "Equity, because the comparison favours her",
+        "High expectancy",
+        "A hygiene factor"
+      ],
+      "answer": 0,
+      "explain": [
+        "An input–outcome ratio that favours yourself is also inequity (overpayment).",
+        "Tempting: B."
+      ]
+    },
+    {
+      "n": 19,
+      "stem": "Conor compares his pay and effort with those of a colleague doing the same job in his own company. Of Adams' four comparisons, this is:",
+      "list": [],
+      "options": [
+        "Self-inside",
+        "Self-outside",
+        "Other-inside",
+        "Other-outside"
+      ],
+      "answer": 2,
+      "explain": [
+        "Another person, same organisation, so other-inside.",
+        "Tempting: A. Self-inside is your own experience in a different position within the organisation."
+      ]
+    },
+    {
+      "n": 20,
+      "stem": "According to McClelland, people high in the need for achievement (nAch) tend to:",
+      "list": [],
+      "options": [
+        "Seek close relationships and avoid conflict",
+        "Set moderately difficult, stretching goals, seek feedback on their performance and be preoccupied with accomplishment",
+        "Want to control and influence others above all",
+        "Avoid any risk of failure by choosing very easy tasks"
+      ],
+      "answer": 1,
+      "explain": [
+        "McClelland: moderately difficult goals, feedback, preoccupation with accomplishment.",
+        "Tempting: A, which describes nAff."
+      ]
+    },
+    {
+      "n": 21,
+      "stem": "In Bratton's account of McClelland's acquired needs theory, effective leaders tend to be:",
+      "list": [],
+      "options": [
+        "High in the need for affiliation and low in the need for power",
+        "High in the need for achievement only",
+        "Low in all three needs",
+        "High in the need for power and low in the need for affiliation"
+      ],
+      "answer": 3,
+      "explain": [
+        "Winter (2002): effective leaders are high in nPow and low in nAff.",
+        "Tempting: A, which reverses it."
+      ]
+    },
+    {
+      "n": 22,
+      "stem": "Teams whose members have a high need for affiliation (nAff) tend to show:",
+      "list": [],
+      "options": [
+        "The most open communication, the least interpersonal conflict, and high performance",
+        "The most conflict, because everyone competes for power",
+        "Low performance, because nobody sets goals",
+        "Groupthink in every case"
+      ],
+      "answer": 0,
+      "explain": [
+        "Chun and Choi (2014).",
+        "Tempting: B, which mixes in nPow."
+      ]
+    },
+    {
+      "n": 23,
+      "section": "Section D — L4: Leadership",
+      "sub": "Who outlined six leadership styles, and what are they?",
+      "stem": "The six leadership styles in Graham's slide table come from:",
+      "list": [],
+      "options": [
+        "Blake and Mouton's Leadership Grid",
+        "Hersey and Blanchard's situational leadership",
+        "Daniel Goleman (\"Leadership That Gets Results\", Harvard Business Review, 2000)",
+        "House's Path-Goal theory"
+      ],
+      "answer": 2,
+      "explain": [
+        "The slide cites Goleman, HBR (2000).",
+        "Tempting: A, whose grid has five named styles, not six."
+      ]
+    },
+    {
+      "n": 24,
+      "stem": "Which list correctly names Goleman's six styles?",
+      "list": [],
+      "options": [
+        "Telling, selling, participating, delegating, directive, supportive",
+        "Commanding, visionary, affiliative, democratic, pacesetting, coaching",
+        "Autocratic, democratic, laissez-faire, transactional, transformational, servant",
+        "Indulgent, integrative, compromise, minimal, authoritarian, coaching"
+      ],
+      "answer": 1,
+      "explain": [
+        "Goleman's six styles. D lists Blake and Mouton's grid styles (plus coaching); A mixes Hersey-Blanchard with Path-Goal."
+      ]
+    },
+    {
+      "n": 25,
+      "stem": "Which style's motto is \"Come with me\", mobilises people towards a vision, and has the most strongly positive impact on climate?",
+      "list": [],
+      "options": [
+        "Coaching",
+        "Democratic",
+        "Commanding",
+        "Visionary"
+      ],
+      "answer": 3,
+      "explain": [
+        "Visionary: \"Come with me\", most strongly positive.",
+        "Tempting: A (coaching), which is positive but not the strongest."
+      ]
+    },
+    {
+      "n": 26,
+      "stem": "After a bitter dispute, a project team is divided and morale is low during a stressful period. Which Goleman style best fits (\"People come first\")?",
+      "list": [],
+      "options": [
+        "Affiliative",
+        "Pacesetting",
+        "Commanding",
+        "Coaching"
+      ],
+      "answer": 0,
+      "explain": [
+        "Affiliative: heals rifts and motivates during stress.",
+        "Tempting: D. Coaching develops individuals' long-term strengths."
+      ]
+    },
+    {
+      "n": 27,
+      "stem": "Which two styles have an overall negative impact on climate in Goleman's table, even though each works in particular situations?",
+      "list": [],
+      "options": [
+        "Democratic and coaching",
+        "Visionary and affiliative",
+        "Commanding and pacesetting",
+        "Affiliative and democratic"
+      ],
+      "answer": 2,
+      "explain": [
+        "Commanding (works in a crisis or turnaround) and pacesetting (works with a highly motivated, competent team) are the two negatives.",
+        "Tempting: B."
+      ]
+    },
+    {
+      "n": 28,
+      "sub": "What is meant by contingency theories of leadership?",
+      "stem": "Contingency theories of leadership hold that:",
+      "list": [],
+      "options": [
+        "Effective leaders share a fixed set of traits",
+        "Leadership effectiveness depends on matching the leader's style or behaviour to the situation, so there is no single best style",
+        "Leadership can be learned through a standard set of behaviours that work everywhere",
+        "Leadership is unnecessary in modern organisations"
+      ],
+      "answer": 1,
+      "explain": [
+        "Contingency means it depends on the situation. Fiedler: \"change the leader or the situation\".",
+        "Tempting: C, which is behavioural theory."
+      ]
+    },
+    {
+      "n": 29,
+      "stem": "Which of the following is not a contingency theory of leadership?",
+      "list": [],
+      "options": [
+        "Fiedler's contingency model",
+        "Hersey and Blanchard's situational leadership",
+        "House's Path-Goal theory",
+        "The Ohio State studies of initiating structure and consideration"
+      ],
+      "answer": 3,
+      "explain": [
+        "Ohio State is behavioural. Graham lists Fiedler, Fiedler-Garcia, Hersey-Blanchard and Path-Goal as contingency theories.",
+        "Tempting: B."
+      ]
+    },
+    {
+      "n": 30,
+      "stem": "According to the lecture, what do contingency theories add that trait theories lack?",
+      "list": [],
+      "options": [
+        "Attention to the environment and situation the leader works in",
+        "A focus on the leader's personality only",
+        "A list of the physical characteristics of good leaders",
+        "The idea that leadership is a fixed trait"
+      ],
+      "answer": 0,
+      "explain": [
+        "Graham: traits help, but they don't bring in the environment; contingency theory does.",
+        "Tempting: B."
+      ]
+    },
+    {
+      "n": 31,
+      "sub": "Path-goal, Fiedler and situational leadership",
+      "stem": "In House's Path-Goal theory, the leader's main role is to:",
+      "list": [],
+      "options": [
+        "Impose tasks and punish deviation",
+        "Form a trusted in-group early on",
+        "Clarify the path towards followers' goals by providing information, support and resources (drawing on expectancy theory)",
+        "Change the situation to suit a fixed style"
+      ],
+      "answer": 2,
+      "explain": [
+        "Path-Goal: clarify the path, built on expectancy theory and the Ohio State studies.",
+        "Tempting: D, which is Fiedler."
+      ]
+    },
+    {
+      "n": 32,
+      "stem": "Path-Goal theory's four leader behaviours are:",
+      "list": [],
+      "options": [
+        "Directive, supportive, participative and achievement-oriented",
+        "Telling, selling, participating and delegating",
+        "Commanding, visionary, affiliative and coaching",
+        "Idealised influence, inspirational motivation, intellectual stimulation and individualised consideration"
+      ],
+      "answer": 0,
+      "explain": [
+        "Directive, supportive, participative, achievement-oriented.",
+        "Tempting: B (Hersey-Blanchard)."
+      ]
+    },
+    {
+      "n": 33,
+      "stem": "In Fiedler's model, a leader who describes their least-preferred co-worker in very negative terms (a low LPC score) is classed as:",
+      "list": [],
+      "options": [
+        "Relationship-oriented",
+        "Task-oriented",
+        "Delegating",
+        "Transformational"
+      ],
+      "answer": 1,
+      "explain": [
+        "Low LPC = task-oriented; high LPC = relationship-oriented.",
+        "Tempting: A."
+      ]
+    },
+    {
+      "n": 34,
+      "stem": "Under Fiedler's model, a moderately favourable situation is best suited to a:",
+      "list": [],
+      "options": [
+        "Task-oriented leader",
+        "Delegating leader",
+        "Leader who changes style to fit followers",
+        "Relationship-oriented leader"
+      ],
+      "answer": 3,
+      "explain": [
+        "Relationship-oriented leaders do best in moderate situations; task-oriented leaders at both extremes.",
+        "Tempting: A."
+      ]
+    },
+    {
+      "n": 35,
+      "stem": "In Hersey and Blanchard's situational leadership, follower readiness is defined by followers':",
+      "list": [],
+      "options": [
+        "Personality type and values",
+        "Position power and task structure",
+        "Ability and willingness to accept responsibility for the task",
+        "Need for achievement"
+      ],
+      "answer": 2,
+      "explain": [
+        "Readiness = ability plus willingness to accept responsibility.",
+        "Tempting: B (Fiedler's variables)."
+      ]
+    },
+    {
+      "n": 36,
+      "stem": "New staff are keen to take on a task but don't yet have the skills. Situational leadership recommends:",
+      "list": [],
+      "options": [
+        "Selling (high task, high relationship)",
+        "Telling (high task, low relationship)",
+        "Participating (low task, high relationship)",
+        "Delegating (low task, low relationship)"
+      ],
+      "answer": 0,
+      "explain": [
+        "Unable but willing calls for selling.",
+        "Tempting: B. Telling is for followers who are unable and unwilling or insecure."
+      ]
+    },
+    {
+      "n": 37,
+      "section": "Section E — L6: Culture",
+      "sub": "Hofstede's dimensions of culture",
+      "stem": "In Hofstede's framework, power distance is:",
+      "list": [],
+      "options": [
+        "The degree to which members of a society are integrated into groups",
+        "The extent to which the less powerful members of a society accept that power is distributed unequally",
+        "A society's tolerance for ambiguity",
+        "The acceptance of a sexual division of labour"
+      ],
+      "answer": 1,
+      "explain": [
+        "Graham's definition of power distance. A is individualism vs collectivism; D is masculinity vs femininity."
+      ]
+    },
+    {
+      "n": 38,
+      "stem": "Uncertainty avoidance refers to:",
+      "list": [],
+      "options": [
+        "Whether a culture plans for the long or the short term",
+        "How far men's and women's roles are separated",
+        "How far a society values individual achievement",
+        "A society's tolerance for ambiguity and uncertainty, and how far it searches for absolute truth (e.g. through rules and legislation)"
+      ],
+      "answer": 3,
+      "explain": [
+        "Uncertainty avoidance.",
+        "Tempting: A, which is long-term orientation."
+      ]
+    },
+    {
+      "n": 39,
+      "stem": "In a society, people see themselves mainly as members of tightly knit extended families and work groups that look after them in exchange for loyalty. On Hofstede's dimensions, this society scores high on:",
+      "list": [],
+      "options": [
+        "Collectivism",
+        "Individualism",
+        "Masculinity",
+        "Power distance"
+      ],
+      "answer": 0,
+      "explain": [
+        "Integration into tight groups means collectivism.",
+        "Tempting: D. Power distance is about accepting inequality, not group ties."
+      ]
+    },
+    {
+      "n": 40,
+      "stem": "Which statement about Hofstede's study, as Graham presents it, is accurate?",
+      "list": [],
+      "options": [
+        "It interviewed chief executives in 17 countries",
+        "It found that every country has many equally strong cultures",
+        "It analysed a large database of IBM employee value scores from the 1970s, covering more than 70 countries, and identified five dimensions, including long- vs short-term orientation",
+        "It replaced the GLOBE project"
+      ],
+      "answer": 2,
+      "explain": [
+        "IBM data from the 1970s, 70+ countries, five dimensions.",
+        "Tempting: A. The 17,000 middle managers (in 62 countries) belong to GLOBE."
+      ]
+    },
+    {
+      "n": 41,
+      "sub": "Goffee and Jones' four culture typologies",
+      "stem": "Goffee and Jones classify organisational cultures on which two dimensions?",
+      "list": [],
+      "options": [
+        "Individualism and power distance",
+        "Task structure and position power",
+        "Sociability and solidarity",
+        "Concern for people and concern for production"
+      ],
+      "answer": 2,
+      "explain": [
+        "Sociability (friendly, empathetic, collegial) × solidarity (task focus, shared goals).",
+        "Tempting: D (the Leadership Grid)."
+      ]
+    },
+    {
+      "n": 42,
+      "stem": "Which culture is high on both sociability and solidarity, with inspirational, charismatic (often shared) leadership, and with friendship and performance going hand in hand?",
+      "list": [],
+      "options": [
+        "Communal",
+        "Networked",
+        "Mercenary",
+        "Fragmented"
+      ],
+      "answer": 0,
+      "explain": [
+        "Communal culture: high on both.",
+        "Tempting: B."
+      ]
+    },
+    {
+      "n": 43,
+      "stem": "In which culture are both sociability and solidarity low, so that individuals simply get on with their own work, are judged on productivity and quality, and have fixed job descriptions?",
+      "list": [],
+      "options": [
+        "Communal",
+        "Mercenary",
+        "Networked",
+        "Fragmented"
+      ],
+      "answer": 3,
+      "explain": [
+        "Fragmented culture: low on both.",
+        "Tempting: B. Mercenary cultures are high on solidarity (goal focus)."
+      ]
+    },
+    {
+      "n": 44,
+      "stem": "Members see each other as friends, help each other and share openly, but have little shared commitment to organisational goals. This is a:",
+      "list": [],
+      "options": [
+        "Mercenary culture",
+        "Networked culture",
+        "Communal culture",
+        "Fragmented culture"
+      ],
+      "answer": 1,
+      "explain": [
+        "Networked: high sociability, low solidarity.",
+        "Tempting: C."
+      ]
+    },
+    {
+      "n": 45,
+      "section": "Section F — L7: Groups and teams",
+      "sub": "Defining characteristics of teamworking",
+      "stem": "Bratton defines self-managed work teams (SMWTs) as:",
+      "list": [],
+      "options": [
+        "Cross-functional work groups organised around work processes, completing an entire piece of work that requires several interdependent tasks, with substantial autonomy over how those tasks are done",
+        "Any two people who interact at work",
+        "Temporary committees with no decision-making authority",
+        "Groups that management directs closely, step by step"
+      ],
+      "answer": 0,
+      "explain": [
+        "Bratton's SMWT definition.",
+        "Tempting: D, the opposite of autonomy."
+      ]
+    },
+    {
+      "n": 46,
+      "stem": "Bratton distinguishes work teams from ordinary work groups mainly by:",
+      "list": [],
+      "options": [
+        "Their size: teams always have more than ten members",
+        "Whether members like each other",
+        "The degree of interdependence and of accountability (focused on the team as a whole), and their longevity as part of a redesigned structure",
+        "Whether a manager is present"
+      ],
+      "answer": 2,
+      "explain": [
+        "Interdependence, team accountability and longevity.",
+        "Tempting: D."
+      ]
+    },
+    {
+      "n": 47,
+      "stem": "Which of the following is not one of Bratton's five principles of job design for self-managed teams?",
+      "list": [],
+      "options": [
+        "Wholeness: the job includes all the tasks needed to complete a product or process",
+        "Self-regulation and shared leadership",
+        "Wellness and safety",
+        "Strict separation of planning from doing"
+      ],
+      "answer": 3,
+      "explain": [
+        "The five principles are wholeness, learning, self-regulation and shared leadership, wellness and safety, and social interaction. Teams are \"a reversal of Taylorism\".",
+        "Tempting: C."
+      ]
+    },
+    {
+      "n": 48,
+      "sub": "Stages of team development",
+      "stem": "Tuckman and Jensen's (1977) five stages of group development, in order, are:",
+      "list": [],
+      "options": [
+        "Forming, norming, storming, performing, adjourning",
+        "Forming, storming, norming, performing, adjourning",
+        "Storming, forming, norming, adjourning, performing",
+        "Unfreezing, moving, refreezing, performing, adjourning"
+      ],
+      "answer": 1,
+      "explain": [
+        "Forming, storming, norming, performing, adjourning.",
+        "Tempting: A, which swaps two stages."
+      ]
+    },
+    {
+      "n": 49,
+      "stem": "At which stage do members begin to accept differences of opinion, settle into their roles and cooperate, so that group cohesion grows?",
+      "list": [],
+      "options": [
+        "Norming",
+        "Storming",
+        "Forming",
+        "Adjourning"
+      ],
+      "answer": 0,
+      "explain": [
+        "Norming.",
+        "Tempting: B. Storming is competition and conflict."
+      ]
+    },
+    {
+      "n": 50,
+      "stem": "Gersick (1988) challenged the five-stage model with the idea that teams:",
+      "list": [],
+      "options": [
+        "Always pass through the stages in a fixed order",
+        "Perform best in the forming stage",
+        "Show long periods of inertia, with a burst of activity at about the midpoint of their timeline (punctuated equilibrium)",
+        "Never reach the performing stage"
+      ],
+      "answer": 2,
+      "explain": [
+        "Punctuated equilibrium.",
+        "Tempting: A, which is the view Gersick challenged."
+      ]
+    },
+    {
+      "n": 51,
+      "section": "Section G — L8: Organisational change",
+      "sub": "Lewin's model",
+      "stem": "Lewin's (1951) model of planned change consists of:",
+      "list": [],
+      "options": [
+        "Urgency, coalition, vision, communication",
+        "Forming, storming, norming",
+        "Unfreezing the present situation, movement to a new state, and refreezing the new state to make it enduring",
+        "Diagnosis, consultation, implementation, audit"
+      ],
+      "answer": 2,
+      "explain": [
+        "Unfreezing, movement, refreezing.",
+        "Tempting: A (Kotter's first four stages)."
+      ]
+    },
+    {
+      "n": 52,
+      "stem": "In Lewin's force-field analysis, how is the present situation \"unfrozen\"?",
+      "list": [],
+      "options": [
+        "By increasing the driving forces for change, reducing the resisting forces, or both",
+        "Only by removing every employee who resists",
+        "By declaring the change complete",
+        "By freezing all budgets"
+      ],
+      "answer": 0,
+      "explain": [
+        "Bratton: increase driving forces, decrease resisting forces, or combine both.",
+        "Tempting: B."
+      ]
+    },
+    {
+      "n": 53,
+      "stem": "What is the main criticism of Lewin's refreezing stage?",
+      "list": [],
+      "options": [
+        "It ignores the forces that drive change",
+        "In fluid, volatile environments it is \"quaintly linear and static\" and may undermine continuous learning",
+        "It requires too much employee participation",
+        "It was designed only for national cultures"
+      ],
+      "answer": 1,
+      "explain": [
+        "\"Quaintly linear and static\". Graham adds the process may need repeating.",
+        "Tempting: A. Force-field analysis is central to Lewin."
+      ]
+    },
+    {
+      "n": 54,
+      "sub": "Kotter's model",
+      "stem": "The first stage of Kotter's eight-stage model is:",
+      "list": [],
+      "options": [
+        "Create the guiding coalition",
+        "Generate short-term wins",
+        "Anchor new approaches in the culture",
+        "Establish a sense of urgency, which visible crises can help to create"
+      ],
+      "answer": 3,
+      "explain": [
+        "Establish urgency. Kotter: visible crises are \"enormously helpful\".",
+        "Tempting: A (stage 2)."
+      ]
+    },
+    {
+      "n": 55,
+      "stem": "Mapped onto Lewin's model, which of Kotter's stages correspond to movement?",
+      "list": [],
+      "options": [
+        "Empower broad-based action, generate short-term wins, consolidate gains and produce more change",
+        "Establish urgency, create the coalition, develop a vision, communicate the vision",
+        "Anchor new approaches in the culture",
+        "Develop a vision and strategy only"
+      ],
+      "answer": 0,
+      "explain": [
+        "Stages 5–7 = movement; 1–4 = unfreezing; 8 = refreezing.",
+        "Tempting: B (unfreezing)."
+      ]
+    },
+    {
+      "n": 56,
+      "stem": "What did Kotter's research find about successful transformational change?",
+      "list": [],
+      "options": [
+        "Leaders can skip stages if they move quickly",
+        "The order of the stages does not matter",
+        "It goes through all eight stages, in sequence",
+        "It needs only the first and last stages"
+      ],
+      "answer": 2,
+      "explain": [
+        "All eight stages, in sequence.",
+        "Tempting: A. Skipping or rushing stages is one of the errors."
+      ]
+    },
+    {
+      "n": 57,
+      "section": "Section H — L9: Power",
+      "note": "The board question was blank, so these questions come from the lecture.",
+      "stem": "Power was defined in the lecture as:",
+      "list": [],
+      "options": [
+        "The formal right to make decisions",
+        "The capacity of individuals to overcome resistance from others, exert their will and produce results consistent with their interests or objectives",
+        "A shared set of values and norms",
+        "Influence through friendship alone"
+      ],
+      "answer": 1,
+      "explain": [
+        "Graham's definition.",
+        "Tempting: A, which is authority."
+      ]
+    },
+    {
+      "n": 58,
+      "stem": "In the lecture's typology of power sources, economic power is about:",
+      "list": [],
+      "options": [
+        "Physical strength",
+        "Setting rules",
+        "Setting norms and values",
+        "Distributing resources"
+      ],
+      "answer": 3,
+      "explain": [
+        "Military = physical strength; political = setting rules; economic = distributing resources; ideological = setting norms and values.",
+        "Tempting: B."
+      ]
+    },
+    {
+      "n": 59,
+      "stem": "What point does Graham use Machiavelli's The Prince to make?",
+      "list": [],
+      "options": [
+        "How one lives is far from how one ought to live, so ignoring power and politics in organisations is naive and can carry real consequences",
+        "Power should always be shared equally",
+        "Ethics and power are unrelated",
+        "Bureaucracy removes all politics"
+      ],
+      "answer": 0,
+      "explain": [
+        "Graham's reading of Machiavelli: ignoring power is naive, although its self-preservation ethic is \"troubling\".",
+        "Tempting: B."
+      ]
+    },
+    {
+      "n": 60,
+      "stem": "Which of the following is not one of the influence tactics discussed in the lecture?",
+      "list": [],
+      "options": [
+        "Reason",
+        "Coalition",
+        "Job enrichment",
+        "Bargaining"
+      ],
+      "answer": 2,
+      "explain": [
+        "The tactics are assertiveness, reason, friendliness, bargaining, sanctions, higher authority and coalition. Job enrichment is a job design idea."
+      ]
+    },
+    {
+      "n": 61,
+      "section": "Section I — Intersectionality",
+      "stem": "Collins and Bilge (2016), cited by Bratton, define intersectionality as a way of understanding complexity in which:",
+      "list": [],
+      "options": [
+        "Class is the single most important axis of social division",
+        "People's lives and the organisation of power are shaped not by a single axis of social division (race, gender or class) but by many axes that work together and influence each other",
+        "Personality traits combine to form sixteen types",
+        "National cultures can be averaged into dimensions"
+      ],
+      "answer": 1,
+      "explain": [
+        "Collins and Bilge (2016), in Ch. 3.",
+        "Tempting: A, the view intersectionality critiques."
+      ]
+    },
+    {
+      "n": 62,
+      "stem": "According to feminist and critical race scholars, what is the main problem with treating class as the primary source of difference?",
+      "list": [],
+      "options": [
+        "Class cannot be measured",
+        "Class has no effect on life chances",
+        "It overstates the importance of gender",
+        "It fosters a blindness to other dimensions of difference that intersect with class in shaping people's experiences"
+      ],
+      "answer": 3,
+      "explain": [
+        "Prasad et al. (2018): fixating on class produces blindness to other dimensions.",
+        "Tempting: C."
+      ]
+    },
+    {
+      "n": 63,
+      "stem": "Intersectionality treats class, race, gender, sexuality, age and disability as:",
+      "list": [],
+      "options": [
+        "Building on each other and working together, rather than as separate, mutually exclusive categories",
+        "Separate categories to be studied one at a time",
+        "Matters of personal preference rather than power",
+        "Relevant only outside the workplace"
+      ],
+      "answer": 0,
+      "explain": [
+        "Intersectionality is a pluralistic framework in which the axes \"build on each other and work together\".",
+        "Tempting: B."
+      ]
+    },
+    {
+      "n": 64,
+      "stem": "Hearn and Louvier (2017) identify which challenge in intersectional research on diversity in organisations?",
+      "list": [],
+      "options": [
+        "Finding enough statistical data",
+        "Showing that difference does not matter",
+        "Keeping a focus on difference without ignoring structural, asymmetrical power relations",
+        "Replacing qualitative methods with surveys"
+      ],
+      "answer": 2,
+      "explain": [
+        "Hearn and Louvier (2017).",
+        "Tempting: B."
+      ]
+    },
+    {
+      "n": 65,
+      "stem": "Why does Graham say intersectionality matters for the study of personality and identity?",
+      "list": [],
+      "options": [
+        "Because everyone has a single fixed identity",
+        "Because organisations are made up of many personalities and identities (such as national and gender identity) that intersect, making the workplace a complex and difficult space for them to come together",
+        "Because identity is irrelevant to work",
+        "Because the Big Five already captures identity fully"
+      ],
+      "answer": 1,
+      "explain": [
+        "In L2, Graham says organisations are \"the perfect place\" for identities to intersect, but a difficult and complicated space.",
+        "Tempting: D."
+      ]
+    },
+    {
+      "n": 66,
+      "stem": "In the motivation and learning lecture, intersectionality is used to show that access to workplace learning:",
+      "list": [],
+      "options": [
+        "Is identical for everyone in a knowledge economy",
+        "Depends only on intelligence",
+        "Is determined solely by personality type",
+        "Is shaped by social class, ethnicity, culture and gender together, and by the power relations within them"
+      ],
+      "answer": 3,
+      "explain": [
+        "In L3, Graham brings together social class, ethnicity, culture, gender and power relations to explain access to learning.",
+        "Tempting: B."
+      ]
+    },
+    {
+      "n": 67,
+      "stem": "Applying intersectionality to organisational change, Graham's \"great paradox\" warns that:",
+      "list": [],
+      "options": [
+        "Change can increase the vulnerability of workers who are already precarious, often along gender and class lines, because the agenda is set by the powerful",
+        "Change always benefits everyone equally",
+        "Resistance to change is purely individual",
+        "Change has no link to power"
+      ],
+      "answer": 0,
+      "explain": [
+        "L8's closing paradox.",
+        "Tempting: C."
+      ]
+    },
+    {
+      "n": 68,
+      "stem": "Applied to groups and teams, Bratton notes that team processes are complex and contentious, and strongly influenced by:",
+      "list": [],
+      "options": [
+        "The number of meetings held",
+        "Office layout alone",
+        "Members' individual characteristics and dominant gender, race and power patterns",
+        "The JCM's five core characteristics only"
+      ],
+      "answer": 2,
+      "explain": [
+        "Ch. 9: team processes are influenced by dominant gender, race and power patterns.",
+        "Tempting: D."
+      ]
+    }
+  ]
+};
