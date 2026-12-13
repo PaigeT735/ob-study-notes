@@ -34,15 +34,65 @@ const minutes = (md) => Math.max(1, Math.round(words(md) / 220));
 
 // ------------------------------------------------------------------ chrome
 
+// Bookmarks: a small bookmark on each tab; click it to save that tab (it turns yellow).
+// Saved tabs are kept in this browser, so they're still marked next time.
+const MARK_KEY = 'ob-bookmarks';
+const readMarks = () => { try { return new Set(JSON.parse(localStorage.getItem(MARK_KEY) || '[]')); } catch (e) { return new Set(); } };
+const writeMarks = (set) => { try { localStorage.setItem(MARK_KEY, JSON.stringify([...set])); } catch (e) { /* storage blocked */ } };
+const MARK_SVG = '<svg viewBox="0 0 12 16" aria-hidden="true"><path d="M2 1.5h8a.5.5 0 0 1 .5.5v12.3a.3.3 0 0 1-.48.24L6 11.6l-4.02 2.94a.3.3 0 0 1-.48-.24V2a.5.5 0 0 1 .5-.5z"/></svg>';
+
+function markFor(key, label, marks) {
+  const el = document.createElement('span');
+  const on = marks.has(key);
+  el.className = `tab-mark${on ? ' is-on' : ''}`;
+  el.dataset.mark = key;
+  el.setAttribute('role', 'button');
+  el.setAttribute('tabindex', '0');
+  el.setAttribute('aria-pressed', String(on));
+  el.setAttribute('aria-label', `Bookmark ${label}`);
+  el.title = on ? 'Bookmarked: click to remove' : 'Bookmark this tab';
+  el.innerHTML = MARK_SVG;
+  return el;
+}
+
+function toggleMark(el) {
+  const marks = readMarks();
+  const key = el.dataset.mark;
+  if (marks.has(key)) marks.delete(key); else marks.add(key);
+  writeMarks(marks);
+  const on = marks.has(key);
+  el.classList.toggle('is-on', on);
+  el.setAttribute('aria-pressed', String(on));
+  el.title = on ? 'Bookmarked: click to remove' : 'Bookmark this tab';
+}
+
 function buildTabs(active) {
   const nav = $('[data-slot="tabs"]');
+  const marks = readMarks();
+  const tab = (key, href, label, accent) => h('a', {
+    class: `tab${active === key ? ' is-active' : ''}`, href, ...(accent ? { 'data-accent': accent } : {}),
+  }, h('span', { class: 'tab__label' }, label), markFor(String(key), label, marks));
   nav.replaceChildren(
-    h('a', { class: `tab${active === 'home' ? ' is-active' : ''}`, href: '#/' }, 'Overview'),
-    ...WEEKS.map((w) => h('a', {
-      class: `tab${active === w.n ? ' is-active' : ''}`, href: `#/week/${w.n}`, 'data-accent': w.accent,
-    }, `Week ${weekWord(w.n)}`)),
-    h('a', { class: `tab${active === 'mcq' ? ' is-active' : ''}`, href: '#/mcq', 'data-accent': MCQ.accent }, 'MCQ Mocks'),
+    tab('home', '#/', 'Overview'),
+    ...WEEKS.map((w) => tab(w.n, `#/week/${w.n}`, `Week ${weekWord(w.n)}`, w.accent)),
+    tab('mcq', '#/mcq', 'MCQ Mocks', MCQ.accent),
   );
+  if (!nav.dataset.marksReady) {
+    nav.dataset.marksReady = '1';
+    // Clicking the bookmark saves it without opening the tab
+    nav.addEventListener('click', (e) => {
+      const m = e.target.closest('.tab-mark');
+      if (!m) return;
+      e.preventDefault(); e.stopPropagation();
+      toggleMark(m);
+    });
+    nav.addEventListener('keydown', (e) => {
+      const m = e.target.closest('.tab-mark');
+      if (!m || (e.key !== 'Enter' && e.key !== ' ')) return;
+      e.preventDefault(); e.stopPropagation();
+      toggleMark(m);
+    });
+  }
   const cur = nav.querySelector('.is-active');
   if (cur) cur.scrollIntoView({ block: 'nearest', inline: 'center' });
 }
