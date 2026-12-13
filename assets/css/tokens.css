@@ -20,10 +20,10 @@
   --bg-sunken: #dfdedb;
 
   /* Ink: deep navy rather than black */
-  --ink-1: #1e1e21;
-  --ink-2: #46464c;
+  --ink-1: #2a2a2e;
+  --ink-2: #4e4e54;
   --ink-3: #6c6c73;
-  --ink-4: #97979d;
+  --ink-4: #9a9aa0;
 
   /* Hairlines */
   --line-1: rgba(30, 28, 25, 0.09);
@@ -124,22 +124,22 @@
 :root[data-theme='dark'] {
   color-scheme: dark;
   /* Neutral graphite: near-black with soft greys, colour only in the accents */
-  --bg: #0c0c0d;
-  --bg-raise: #141415;
-  --bg-sunken: #080808;
+  --bg: #1a1a1c;
+  --bg-raise: #202023;
+  --bg-sunken: #151517;
 
-  --ink-1: #ededee;
-  --ink-2: #bdbdc1;
+  --ink-1: #dcdcdf;
+  --ink-2: #b2b2b8;
   --ink-3: #8f8f95;
-  --ink-4: #636368;
+  --ink-4: #6c6c72;
 
   --line-1: rgba(255, 255, 255, 0.07);
   --line-2: rgba(255, 255, 255, 0.11);
   --line-3: rgba(255, 255, 255, 0.2);
 
-  --glass-chrome: rgba(14, 14, 15, 0.7);
+  --glass-chrome: rgba(26, 26, 28, 0.78);
   --glass-panel: linear-gradient(160deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0.03) 100%);
-  --glass-panel-solid: #161617;
+  --glass-panel-solid: #222225;
   --glass-edge: rgba(255, 255, 255, 0.1);
   --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
   --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 14px 36px -18px rgba(0, 0, 0, 0.8);
@@ -167,26 +167,26 @@
   --edge-hi: rgba(255, 255, 255, 0.22);
   --pressed: rgba(255, 255, 255, 0.13);
   --card-open: linear-gradient(160deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.04));
-  --drawer-bg: rgba(16, 16, 17, 0.95);
-  --popover: rgba(22, 22, 23, 0.97);
+  --drawer-bg: rgba(26, 26, 28, 0.97);
+  --popover: rgba(36, 36, 40, 0.98);
   --thead-bg: rgba(255, 255, 255, 0.05);
-  --sticky-th: #151516;
+  --sticky-th: #222225;
   --scrim: rgba(0, 0, 0, 0.55);
   --thumb: rgba(255, 255, 255, 0.14);
   --thumb-hover: rgba(255, 255, 255, 0.26);
   --brand-strong: #ececee;
-  --brand-strong-2: #ffffff;
+  --brand-strong-2: #f0f0f2;
   --brand-on: #111112;
   --brand-ink: #f2f2f3;
   --highlight: rgba(255, 255, 255, 0.16);
   --mark-bg: rgba(255, 255, 255, 0.06);
   --mark-line-1: #d6d6da;
   --mark-line-2: #8f8f95;
-  --mark-dot: #0c0c0d;
+  --mark-dot: #1a1a1c;
   --atmos:
     radial-gradient(55vw 50vh at 8% 0%, rgba(255, 255, 255, 0.06), transparent 70%),
     radial-gradient(45vw 45vh at 96% 100%, rgba(255, 255, 255, 0.04), transparent 70%),
-    linear-gradient(180deg, #111112 0%, #0b0b0c 100%);
+    linear-gradient(180deg, #1c1c1e 0%, #18181a 100%);
 }
 
 [data-accent='consumer'] { --accent: var(--accent-consumer); }
