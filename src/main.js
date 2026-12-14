@@ -1,4 +1,4 @@
-import { SITE, WEEKS, MCQ, findWeek, weekWord, ALL_READINGS } from './config.js';
+import { SITE, WEEKS, MCQ, findWeek, weekWord, ALL_READINGS, GUIDE } from './config.js';
 import { MOCKS, BOARD, CAPTIONS } from './mcq-data.js';
 import { renderMarkdown } from './markdown.js';
 
@@ -75,6 +75,7 @@ function buildTabs(active) {
   nav.replaceChildren(
     tab('home', '#/', 'Overview'),
     ...WEEKS.map((w) => tab(w.n, `#/week/${w.n}`, `Week ${weekWord(w.n)}`, w.accent)),
+    tab('guide', '#/guide', 'Exam Guide', GUIDE.accent),
     tab('mcq', '#/mcq', 'MCQ Mocks', MCQ.accent),
   );
   if (!nav.dataset.marksReady) {
@@ -189,6 +190,15 @@ function homeView() {
         h('p', { class: 'week-card__blurb' }, w.blurb),
         h('ul', { class: 'week-card__list' }, w.readings.map((r) => h('li', {}, h('span', { class: 'ref' }, r.ref), r.title))),
       )),
+      h('a', { class: 'week-card', href: '#/guide', 'data-accent': GUIDE.accent },
+        h('div', { class: 'week-card__top' },
+          h('span', { class: 'week-card__num' }, 'GUIDE'),
+          h('span', { class: 'week-card__label' }, 'Exam prep'),
+          h('span', { class: 'week-card__count' }, `${GUIDE.readings.length - 1} sections`)),
+        h('h2', { class: 'week-card__title' }, GUIDE.title),
+        h('p', { class: 'week-card__blurb' }, GUIDE.blurb),
+        h('ul', { class: 'week-card__list' }, GUIDE.readings.slice(1).map((r) => h('li', {}, h('span', { class: 'ref' }, r.ref), r.title))),
+      ),
       h('a', { class: 'week-card', href: '#/mcq', 'data-accent': MCQ.accent },
         h('div', { class: 'week-card__top' },
           h('span', { class: 'week-card__num' }, 'MCQ'),
@@ -380,6 +390,29 @@ function mockArticle(m, metaLabel) {
   return art;
 }
 
+// The Exam Guide tab: laid out like a week, one article per topic section.
+async function guideView(anchor, dir = 0, token = navToken) {
+  const body = h('div', { class: 'week-body' });
+  const page = h('div', { class: 'page page--week page--guide', 'data-accent': GUIDE.accent },
+    h('header', { class: 'week-head' },
+      h('p', { class: 'eyebrow' }, 'Exam prep · read-through'),
+      h('h1', { class: 'week-head__title' }, GUIDE.title),
+      h('p', { class: 'week-head__blurb' }, GUIDE.blurb),
+      h('ol', { class: 'reading-chips' }, GUIDE.readings.map((r, i) => h('li', {},
+        h('a', { href: `#/guide/${r.id}`, class: 'reading-chip' },
+          h('span', { class: 'reading-chip__n' }, String(i)),
+          h('span', {}, h('span', { class: 'reading-chip__ref' }, r.ref), h('span', { class: 'reading-chip__t' }, r.title))))))),
+    h('div', { class: 'week-layout' }, body));
+  if (!(await mount(page, dir, token))) return;
+  if (!anchor) scrollTo(0, 0);
+  const texts = await Promise.all(GUIDE.readings.map(loadMd));
+  if (token !== navToken) return;
+  GUIDE.readings.forEach((r, i) => body.append(notesArticle(r, texts[i], i === 0 ? 'Start here' : `Section ${i} of ${GUIDE.readings.length - 1}`)));
+  body.append(h('nav', { class: 'week-pager', 'aria-label': 'Next' }, h('span'),
+    h('a', { href: '#/mcq', class: 'pager pager--next' }, h('span', { class: 'pager__k' }, 'Next →'), h('span', { class: 'pager__t' }, 'MCQ Mocks · test yourself'))));
+  if (anchor) requestAnimationFrame(() => scrollToId(anchor, false));
+}
+
 async function mcqView(anchor, dir = 0, token = navToken) {
   const body = h('div', { class: 'week-body' });
   const [p1, p3, bIntro, bAns, cGuide, cCheck] = MCQ.readings;
@@ -433,7 +466,7 @@ function scrollToId(id, smooth = true) {
 let index;
 async function buildIndex() {
   if (index) return index;
-  const all = [...ALL_READINGS, ...MCQ.readings.map((r) => ({ ...r, week: 'mcq' }))];
+  const all = [...ALL_READINGS, ...GUIDE.readings.map((r) => ({ ...r, week: 'guide' })), ...MCQ.readings.map((r) => ({ ...r, week: 'mcq' }))];
   const texts = await Promise.all(all.map(loadMd));
   index = [];
   all.forEach((r, i) => {
@@ -493,10 +526,13 @@ async function searchView(q) {
     const at = Math.max(0, text.toLowerCase().indexOf(terms[0]) - 90);
     const snippet = (at > 0 ? '… ' : '') + text.slice(at, at + 260).trim() + '…';
     const isMcq = s.reading.week === 'mcq';
-    const w = isMcq ? MCQ : findWeek(s.reading.week);
+    const isGuide = s.reading.week === 'guide';
+    const w = isMcq ? MCQ : isGuide ? GUIDE : findWeek(s.reading.week);
+    const href = isMcq ? `#/mcq/${s.id}` : isGuide ? `#/guide/${s.id}` : `#/week/${s.reading.week}/${s.id}`;
+    const where = isMcq ? `MCQ Mocks · ${s.reading.title}` : isGuide ? `Exam Guide · ${s.reading.title}` : `Week ${weekWord(s.reading.week)} · ${s.reading.title}`;
     list.append(h('li', { class: 'result', 'data-accent': w.accent },
-      h('a', { href: isMcq ? `#/mcq/${s.id}` : `#/week/${s.reading.week}/${s.id}` },
-        h('span', { class: 'result__where' }, isMcq ? `MCQ Mocks · ${s.reading.title}` : `Week ${weekWord(s.reading.week)} · ${s.reading.title}`),
+      h('a', { href },
+        h('span', { class: 'result__where' }, where),
         h('span', { class: 'result__title', html: mark(s.title) }),
         h('span', { class: 'result__snip', html: mark(snippet) }))));
   });
@@ -512,7 +548,7 @@ function notFound() {
 let navToken = 0;
 let lastTabIndex = null;
 const tabIndexFor = (parts) => (parts[0] === 'week' ? WEEKS.findIndex((w) => w.n === Number(parts[1])) + 1
-  : parts[0] === 'mcq' ? WEEKS.length + 1 : parts.length ? null : 0);
+  : parts[0] === 'guide' ? WEEKS.length + 1 : parts[0] === 'mcq' ? WEEKS.length + 2 : parts.length ? null : 0);
 const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 async function mount(node, dir = 0, token = navToken) {
@@ -554,6 +590,14 @@ async function route() {
     if (lastWeek === n && $('.page--week')) { if (parts[2]) scrollToId(parts[2]); else scrollTo({ top: 0, behavior: 'smooth' }); return; }
     lastWeek = n;
     await weekView(n, parts[2], dir, token);
+    return;
+  }
+  if (parts[0] === 'guide') {
+    buildTabs('guide');
+    document.title = `Exam Guide · ${SITE.short} Study Notes`;
+    if (lastWeek === 'guide' && $('.page--guide')) { if (parts[1]) scrollToId(parts[1]); else scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    lastWeek = 'guide';
+    await guideView(parts[1], dir, token);
     return;
   }
   if (parts[0] === 'mcq') {

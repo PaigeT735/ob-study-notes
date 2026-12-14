@@ -2,14 +2,14 @@
 // ::: block is closed, every figure id has a drawing, and no table row has
 // the wrong number of cells.  Run with: npm run check
 import { readFileSync, existsSync } from 'node:fs';
-import { WEEKS, MCQ } from '../src/config.js';
+import { WEEKS, MCQ, GUIDE } from '../src/config.js';
 import { MOCKS, BOARD, CAPTIONS } from '../src/mcq-data.js';
 
 const figSrc = readFileSync(new URL('../src/figures.js', import.meta.url), 'utf8');
 let problems = 0, files = 0, tables = 0, figures = 0;
 const fail = (msg) => { problems++; console.error('✗', msg); };
 
-for (const w of [...WEEKS, { n: 'MCQ', readings: MCQ.readings }]) {
+for (const w of [...WEEKS, { n: 'MCQ', readings: MCQ.readings }, { n: 'Guide', readings: GUIDE.readings }]) {
   for (const r of w.readings) {
     const path = new URL(`../${r.file}`, import.meta.url);
     if (!existsSync(path)) { fail(`Week ${w.n}: missing ${r.file}`); continue; }

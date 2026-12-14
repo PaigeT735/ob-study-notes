@@ -15,6 +15,7 @@ BUU22510 Organisational Behaviour (Trinity Business School) study notes, organis
 | Week Nine | Bratton Ch. 18: Organisational change |
 | Week Ten | Bratton Ch. 16: Decision making, ethics, CSR and power |
 | Week Eleven | Bratton Ch. 4: Class, gender, race and equality |
+| Exam Guide | One read-through revision page (notes/guide/): everything needed for the predicted topics, the discussion-board set and all the mocks, topic by topic in order of likelihood, with traps and a confusable-pairs sheet |
 | MCQ Mocks | Predicted MCQ exams: what is likely to come up, three interactive 30-question mocks with explanations (src/mcq-data.js), the 68-question discussion-board set with model answers to every board question, two caption-based mocks built from Graham's recorded lectures (with how he teaches and ranked predictions), and game-day strategy |
 
 Each week page has:

@@ -120,5 +120,28 @@ export const MCQ = {
   ],
 };
 
+// The Exam Guide tab: one read-through revision page covering everything the
+// predictions, the discussion-board set and all the mocks test, topic by topic.
+export const GUIDE = {
+  accent: 'production',
+  title: 'Exam Guide: everything you need to answer the MCQs',
+  blurb: 'Every fact behind the predicted topics, the 68 discussion-board questions, Mocks 1–3 and Captions Mocks 2–3, written out topic by topic in order of how likely each topic is to come up. Each section ends with the traps the mocks use.',
+  readings: [
+    { id: 'guide-start', file: 'notes/guide/00-start-here.md', kind: 'Start here', ref: 'Start here', title: 'What this tab covers, and the topics in order' },
+    { id: 'guide-leadership', file: 'notes/guide/01-leadership.md', kind: '95% likely', ref: 'Section 1', title: 'Leadership' },
+    { id: 'guide-decisions', file: 'notes/guide/02-decisions-ethics.md', kind: '90% likely', ref: 'Section 2', title: 'Decision making and ethics' },
+    { id: 'guide-power', file: 'notes/guide/03-power-politics-conflict.md', kind: '90% likely', ref: 'Section 3', title: 'Power, politics and conflict' },
+    { id: 'guide-culture', file: 'notes/guide/04-culture.md', kind: '90% likely', ref: 'Section 4', title: 'Organisational and national culture' },
+    { id: 'guide-motivation', file: 'notes/guide/05-motivation-learning.md', kind: '90% likely', ref: 'Section 5', title: 'Motivation and learning' },
+    { id: 'guide-work', file: 'notes/guide/06-work-organisations-job-design.md', kind: '85% likely', ref: 'Section 6', title: 'Work, organisations, job design and well-being' },
+    { id: 'guide-change', file: 'notes/guide/07-change.md', kind: '85% likely', ref: 'Section 7', title: 'Organisational change' },
+    { id: 'guide-personality', file: 'notes/guide/08-personality-identity.md', kind: '75% likely', ref: 'Section 8', title: 'Personality and identity' },
+    { id: 'guide-perception', file: 'notes/guide/09-perception-emotions.md', kind: '70% likely', ref: 'Section 9', title: 'Perception, emotions, justice and the psychological contract' },
+    { id: 'guide-teams', file: 'notes/guide/10-teams-communication.md', kind: '45% likely', ref: 'Section 10', title: 'Teams and communication' },
+    { id: 'guide-equality', file: 'notes/guide/11-equality-intersectionality.md', kind: '40–60% likely', ref: 'Section 11', title: 'Equality and intersectionality' },
+    { id: 'guide-pairs', file: 'notes/guide/12-confusable-pairs.md', kind: 'Last-minute sheet', ref: 'Section 12', title: 'Confusable pairs' },
+  ],
+};
+
 export const findWeek = (n) => WEEKS.find((w) => w.n === Number(n));
 export const ALL_READINGS = WEEKS.flatMap((w) => w.readings.map((r) => ({ ...r, week: w.n })));
