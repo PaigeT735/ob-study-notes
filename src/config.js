@@ -109,12 +109,14 @@ export const WEEKS = [
 export const MCQ = {
   accent: 'oligopoly',
   title: 'Predicted MCQ exams',
-  blurb: 'What is likely to come up and why, three 30-question mock exams and a 68-question discussion-board set you can answer here (click an option to check it and see the explanation), model answers to every board question, and a game-day strategy for the paper MCQ.',
+  blurb: 'What is likely to come up and why, three 30-question mock exams, a 68-question discussion-board set and two caption-based mocks built from Graham’s recorded lectures, all answerable here (click an option to check it and see the explanation). Plus model answers to every board question, how Graham teaches, and a game-day strategy for the paper MCQ.',
   readings: [
     { id: 'mcq-predictions', file: 'notes/mcq/01-predictions.md', kind: 'Exam intelligence', ref: 'Part 1', title: 'What is likely to come up, and why' },
     { id: 'mcq-strategy', file: 'notes/mcq/02-strategy.md', kind: 'Exam strategy', ref: 'Part 3', title: 'Game-day strategy for the paper MCQ' },
     { id: 'board-intro', file: 'notes/mcq/03-board-intro.md', kind: 'Discussion boards', ref: 'Board set', title: 'How the discussion-board set works' },
     { id: 'board-answers', file: 'notes/mcq/04-board-model-answers.md', kind: 'Discussion boards', ref: 'Board answers', title: 'Model answers to the board questions' },
+    { id: 'cap-guide', file: 'notes/mcq/05-captions-guide.md', kind: 'Lecture captions', ref: 'Captions guide', title: 'How Graham teaches, and ranked topic predictions' },
+    { id: 'cap-check', file: 'notes/mcq/06-captions-check.md', kind: 'Lecture captions', ref: 'Captions check', title: 'Quality check and how to use the caption mocks' },
   ],
 };
 

@@ -3,7 +3,7 @@
 // the wrong number of cells.  Run with: npm run check
 import { readFileSync, existsSync } from 'node:fs';
 import { WEEKS, MCQ } from '../src/config.js';
-import { MOCKS, BOARD } from '../src/mcq-data.js';
+import { MOCKS, BOARD, CAPTIONS } from '../src/mcq-data.js';
 
 const figSrc = readFileSync(new URL('../src/figures.js', import.meta.url), 'utf8');
 let problems = 0, files = 0, tables = 0, figures = 0;
@@ -46,7 +46,7 @@ for (const w of [...WEEKS, { n: 'MCQ', readings: MCQ.readings }]) {
 }
 // mock exams: four options each, a valid answer, and an explanation
 let questions = 0;
-for (const m of [...MOCKS, BOARD]) {
+for (const m of [...MOCKS, BOARD, ...CAPTIONS]) {
   m.questions.forEach((q, i) => {
     questions++;
     if (q.n !== i + 1) fail(`${m.id}: question ${i + 1} is numbered ${q.n}`);
@@ -55,7 +55,7 @@ for (const m of [...MOCKS, BOARD]) {
     if (!q.explain.length) fail(`${m.id} Q${q.n}: no explanation`);
   });
 }
-console.log(`${MOCKS.length} mock exams + board set · ${questions} questions`);
+console.log(`${MOCKS.length} mock exams + board set + ${CAPTIONS.length} caption mocks · ${questions} questions`);
 console.log(`${files} note files across ${WEEKS.length} weeks · ${tables} tables · ${figures} figures`);
 if (problems) { console.error(`${problems} problem(s) found`); process.exit(1); }
 console.log('All notes look good.');

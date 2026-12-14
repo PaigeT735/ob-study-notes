@@ -1,5 +1,5 @@
 import { SITE, WEEKS, MCQ, findWeek, weekWord, ALL_READINGS } from './config.js';
-import { MOCKS, BOARD } from './mcq-data.js';
+import { MOCKS, BOARD, CAPTIONS } from './mcq-data.js';
 import { renderMarkdown } from './markdown.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -193,13 +193,14 @@ function homeView() {
         h('div', { class: 'week-card__top' },
           h('span', { class: 'week-card__num' }, 'MCQ'),
           h('span', { class: 'week-card__label' }, 'Exam prep'),
-          h('span', { class: 'week-card__count' }, `${MOCKS.length + 1} sets · ${[...MOCKS, BOARD].reduce((t, m) => t + m.questions.length, 0)} questions`)),
+          h('span', { class: 'week-card__count' }, `${MOCKS.length + 1 + CAPTIONS.length} sets · ${[...MOCKS, BOARD, ...CAPTIONS].reduce((t, m) => t + m.questions.length, 0)} questions`)),
         h('h2', { class: 'week-card__title' }, MCQ.title),
         h('p', { class: 'week-card__blurb' }, MCQ.blurb),
         h('ul', { class: 'week-card__list' },
           h('li', {}, h('span', { class: 'ref' }, 'Part 1'), 'What is likely to come up, and why'),
           MOCKS.map((m) => h('li', {}, h('span', { class: 'ref' }, m.label), m.title)),
           h('li', {}, h('span', { class: 'ref' }, 'Board set'), 'Discussion-board MCQs and model answers'),
+          h('li', {}, h('span', { class: 'ref' }, 'Captions'), 'How Graham teaches, plus Captions Mocks 2 and 3'),
           h('li', {}, h('span', { class: 'ref' }, 'Part 3'), 'Game-day strategy')),
       ),
     ),
@@ -381,12 +382,15 @@ function mockArticle(m, metaLabel) {
 
 async function mcqView(anchor, dir = 0, token = navToken) {
   const body = h('div', { class: 'week-body' });
-  const [p1, p3, bIntro, bAns] = MCQ.readings;
+  const [p1, p3, bIntro, bAns, cGuide, cCheck] = MCQ.readings;
   const chips = [
     [p1.id, p1.ref, p1.title],
     ...MOCKS.map((m) => [m.id, m.label, m.title]),
     [bIntro.id, bIntro.ref, 'Discussion-board MCQs'],
     [bAns.id, bAns.ref, bAns.title],
+    [cGuide.id, cGuide.ref, cGuide.title],
+    ...CAPTIONS.map((m) => [m.id, m.label, m.title]),
+    [cCheck.id, cCheck.ref, cCheck.title],
     [p3.id, p3.ref, p3.title],
   ];
   const page = h('div', { class: 'page page--week page--mcq', 'data-accent': MCQ.accent },
@@ -401,13 +405,16 @@ async function mcqView(anchor, dir = 0, token = navToken) {
     h('div', { class: 'week-layout' }, body));
   if (!(await mount(page, dir, token))) return;
   if (!anchor) scrollTo(0, 0);
-  const [md1, md3, mdBI, mdBA] = await Promise.all(MCQ.readings.map(loadMd));
+  const [md1, md3, mdBI, mdBA, mdCG, mdCC] = await Promise.all(MCQ.readings.map(loadMd));
   if (token !== navToken) return;
   body.append(notesArticle(p1, md1, 'Part 1 of 3'));
   MOCKS.forEach((m, i) => body.append(mockArticle(m, `${m.label} of ${MOCKS.length}`)));
   body.append(notesArticle(bIntro, mdBI, 'Board set'));
   body.append(mockArticle(BOARD, 'Board set · MCQs'));
   body.append(notesArticle(bAns, mdBA, 'Board set'));
+  body.append(notesArticle(cGuide, mdCG, 'Caption mocks'));
+  CAPTIONS.forEach((m, i) => body.append(mockArticle(m, `Caption mock ${i + 1} of ${CAPTIONS.length}`)));
+  body.append(notesArticle(cCheck, mdCC, 'Caption mocks'));
   body.append(notesArticle(p3, md3, 'Part 3 of 3'));
   if (anchor) requestAnimationFrame(() => scrollToId(anchor, false));
 }
@@ -446,7 +453,7 @@ async function buildIndex() {
     push();
   });
   // mock questions are searchable too
-  [...MOCKS, BOARD].forEach((m) => m.questions.forEach((q) => index.push({
+  [...MOCKS, BOARD, ...CAPTIONS].forEach((m) => m.questions.forEach((q) => index.push({
     reading: { week: 'mcq', title: `${m.label}: ${m.title}` },
     id: `${m.id}-q${q.n}`, title: `Q${q.n}. ${q.stem}`,
     text: ' ' + [...q.list, ...q.options, ...q.explain].join(' '),

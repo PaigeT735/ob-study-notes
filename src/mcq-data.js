@@ -2648,3 +2648,988 @@ export const BOARD = {
     }
   ]
 };
+
+// The caption-based mocks from "OB caption-based mock exams 2 & 3" (14 December 2026), built only
+// from Graham's recorded lectures. The doc calls them Mock Exam 2 and 3; here they're Captions Mock 2 and 3.
+export const CAPTIONS = [
+  {
+    "id": "cap-2",
+    "label": "Captions Mock 2",
+    "title": "Graham's definitions and examples",
+    "source": "OB caption-based mock exams: Mock Exam 2 (14 December 2026)",
+    "intro": "30 questions · 45 minutes · one best answer per question. The answer key follows Q30.",
+    "score": "Answer spread: A 8, B 7, C 7, D 8.",
+    "questions": [
+      {
+        "n": 1,
+        "stem": "In the lecture, an organisation is described as a group with a common interest that has several defining features. Which of the following is not one of them?",
+        "list": [],
+        "options": [
+          "Members share common interests and goals",
+          "Members consciously design a structure and a series of processes",
+          "There are boundaries around who is, and is not, a member",
+          "Members must be paid employees of the organisation"
+        ],
+        "answer": 3,
+        "explain": [
+          "A, B and C are part of the definition (common interests, conscious design, membership boundaries). Paid employment isn't: Graham's examples include voluntary and community groups, and he notes that voluntary work is unremunerated.",
+          "Concept: Definition of an organisation · L1."
+        ]
+      },
+      {
+        "n": 2,
+        "stem": "Graham accepts the textbook definition of work (physical and mental activity at a particular place and time, with a degree of obligation, in return for pay and rewards) but adds a caveat. Which best reflects it?",
+        "list": [],
+        "options": [
+          "Work should be defined only by the wage that is paid",
+          "We need a holistic view: not all work is paid (for example, voluntary work), and work is a key part of people's identity",
+          "Work happens only within the 9-to-5 working day",
+          "Intrinsic rewards are irrelevant to defining work"
+        ],
+        "answer": 1,
+        "explain": [
+          "He accepts the textbook definition but stresses that work is \"a key part of our identity\" and that voluntary work is unpaid. A and D strip out intrinsic rewards; C confuses work with time.",
+          "Concept: Definition of work · L1."
+        ]
+      },
+      {
+        "n": 3,
+        "stem": "To frame well-being at work, Graham uses the World Health Organization's definition of health, which describes health as:",
+        "list": [],
+        "options": [
+          "A state of complete physical, mental and social well-being, not merely the absence of disease or infirmity",
+          "The absence of workplace injury",
+          "A balance between job demands and job control",
+          "Being comfortable at work for at least half the working week"
+        ],
+        "answer": 0,
+        "explain": [
+          "The WHO definition, quoted in L1. C describes the demand-control model, which he calls \"background\"",
+          "Concept: Well-being · L1."
+        ]
+      },
+      {
+        "n": 4,
+        "stem": "In the job characteristics model, which core job dimension leads most directly to the psychological state of experienced responsibility for the outcomes of the work?",
+        "list": [],
+        "options": [
+          "Skill variety",
+          "Task significance",
+          "Autonomy",
+          "Feedback"
+        ],
+        "answer": 2,
+        "explain": [
+          "Autonomy → experienced responsibility. Skill variety and task significance → experienced meaningfulness; feedback → knowledge of results.",
+          "Concept: JCM · L1."
+        ]
+      },
+      {
+        "n": 5,
+        "stem": "Graham reminds you that the job characteristics model was developed in the late 1970s and early 1980s, alongside emerging Japanese business practices. Why does this matter?",
+        "list": [],
+        "options": [
+          "It shows the model was designed for manufacturing robots",
+          "The model requires trade-union representation to work",
+          "It proves the model works in every economy",
+          "Those practices involved quality circles, team working, stable employment, and an absence of trade unions and workplace conflict, which is very different from many Western workplaces where unions represent workers"
+        ],
+        "answer": 3,
+        "explain": [
+          "His point: the model was developed alongside Japanese practices (quality circles, stable employment, no unions or conflict), so applying it to Western, unionised workplaces is a limitation. B reverses this.",
+          "Concept: JCM critique and context · L1."
+        ]
+      },
+      {
+        "n": 6,
+        "stem": "In the personality lecture, Graham draws on the Hawthorne studies to make which point?",
+        "list": [],
+        "options": [
+          "Monitoring work arrangements tends to change the way people work, which suggests personality and behaviour can change with circumstances",
+          "Personality is fixed by adulthood",
+          "Lighting is the main influence on personality",
+          "Personality has no relevance at work"
+        ],
+        "answer": 0,
+        "explain": [
+          "In L2 he reuses Hawthorne: monitoring people changed how they worked, so behaviour and personality respond to circumstances. B contradicts his socio-cultural emphasis.",
+          "Concept: Hawthorne applied to personality · L2."
+        ]
+      },
+      {
+        "n": 7,
+        "stem": "Graham warns that perception is subjective and largely automatic. Which tendency does he highlight as especially important?",
+        "list": [],
+        "options": [
+          "Perception always records reality accurately",
+          "Perception relies only on bottom-up sensory data",
+          "Perception often adjusts incoming data to fit our existing schemata",
+          "Perception is the same for everyone in a culture"
+        ],
+        "answer": 2,
+        "explain": [
+          "\"Be aware\": perception is subjective and automatic, and we adjust data to fit our schemata. B describes the opposite (bottom-up processing only)",
+          "Concept: Perception and schemata · L2."
+        ]
+      },
+      {
+        "n": 8,
+        "stem": "The psychological contract refers to:",
+        "list": [],
+        "options": [
+          "The written employment contract signed at the start of a job",
+          "The unwritten expectations and obligations that employees and employers believe they owe each other",
+          "A collective agreement negotiated by trade unions",
+          "A legal duty of care for health and safety"
+        ],
+        "answer": 1,
+        "explain": [
+          "He describes it as unwritten expectations sitting alongside the written contract, \"just as there is a social contract\". A is the formal contract, the very thing he contrasts it with.",
+          "Concept: Psychological contract · L2, L9."
+        ]
+      },
+      {
+        "n": 9,
+        "stem": "Despite repeated rejections, a graduate keeps applying for jobs for eight months. Graham's definition of motivation describes three dimensions. Which one does this behaviour illustrate most clearly?",
+        "list": [],
+        "options": [
+          "Intensity",
+          "Persistence",
+          "Direction",
+          "Valence"
+        ],
+        "answer": 1,
+        "explain": [
+          "Persistence = how long effort is sustained. Intensity = how hard you try; direction = where effort is aimed. D is a Vroom term, not part of the definition.",
+          "Concept: Definition of motivation · L3."
+        ]
+      },
+      {
+        "n": 10,
+        "stem": "Which of the following is an intrinsic motivator at the individual level, as Graham describes it?",
+        "list": [],
+        "options": [
+          "A pay increase",
+          "A detailed position description",
+          "A higher position in the hierarchy",
+          "Feeling that you are making a meaningful contribution and doing good in the world"
+        ],
+        "answer": 3,
+        "explain": [
+          "Intrinsic motivators come from within (values formed through national and family culture). A, B and C are the extrinsic motivators he lists: pay, position description, hierarchy.",
+          "Concept: Intrinsic vs extrinsic · L3."
+        ]
+      },
+      {
+        "n": 11,
+        "stem": "Graham says it is \"really important\" to consider the sociological analysis of motivation. What is its main argument?",
+        "list": [],
+        "options": [
+          "Psychological theories overlook how the wider social context (for example, the structure of work, alienation and culture) shapes motivation",
+          "Motivation is purely biological",
+          "Only financial rewards matter",
+          "Motivation can be measured exactly with Vroom's formula"
+        ],
+        "answer": 0,
+        "explain": [
+          "The sociological critique brings in alienation (Marx; at the root of Taylorism and Fordism) and culture. D overstates the precision of Vroom's model.",
+          "Concept: Sociological analysis of motivation · L3."
+        ]
+      },
+      {
+        "n": 12,
+        "stem": "While working on a client report, a new analyst overhears colleagues discussing how to handle a difficult client. Without setting out to learn anything, she picks up an approach she later uses herself. This is best described as:",
+        "list": [],
+        "options": [
+          "Formal learning",
+          "Non-formal learning",
+          "Incidental learning",
+          "Informal learning"
+        ],
+        "answer": 2,
+        "explain": [
+          "Incidental learning is an unplanned by-product of another activity. D (informal) is close, but informal learning is intended, just unstructured. A and B are organised learning.",
+          "Concept: Types of learning · L3."
+        ]
+      },
+      {
+        "n": 13,
+        "stem": "Graham describes the idea that good leadership can be learned as \"very important\". What implication does he draw from it?",
+        "list": [],
+        "options": [
+          "Leadership roles should never be based on gender or ethnic bias, because leadership is not reserved for people with particular inborn traits",
+          "Leadership training is a waste of resources",
+          "Only people with the right physical traits should be promoted",
+          "Leaders cannot change their style"
+        ],
+        "answer": 0,
+        "explain": [
+          "\"Very important\": if leadership can be learned, there are no grounds for gender or ethnic bias in choosing leaders. C is the old trait assumption he rejects.",
+          "Concept: Leadership can be learned · L4."
+        ]
+      },
+      {
+        "n": 14,
+        "stem": "In the Ohio State studies, \"consideration\" refers to:",
+        "list": [],
+        "options": [
+          "Defining and structuring the roles of the leader and followers",
+          "Concern for production",
+          "Follower readiness",
+          "A job relationship characterised by mutual trust and respect for followers' ideas and feelings"
+        ],
+        "answer": 3,
+        "explain": [
+          "Consideration = trust and respect \"at the heart\". A is initiating structure; B is the Managerial Grid; C is Hersey-Blanchard.",
+          "Concept: Ohio State studies · L4."
+        ]
+      },
+      {
+        "n": 15,
+        "stem": "A sales manager motivates her team by spelling out each person's role and targets, rewarding those who hit them and penalising deviation from procedure. Her approach is best described as:",
+        "list": [],
+        "options": [
+          "Transformational leadership",
+          "Transactional leadership",
+          "Distributed leadership",
+          "Authentic leadership"
+        ],
+        "answer": 1,
+        "explain": [
+          "Transactional leaders clarify roles, exchange rewards for performance and punish deviation. A would use vision and symbols.",
+          "Concept: Transactional leadership · L4."
+        ]
+      },
+      {
+        "n": 16,
+        "stem": "Graham uses Martin Luther King to illustrate that leadership is best understood as arising from:",
+        "list": [],
+        "options": [
+          "Formal position alone",
+          "Personality traits alone",
+          "A combination of traits, the situation, and followership",
+          "Transactional exchanges of rewards"
+        ],
+        "answer": 2,
+        "explain": [
+          "His MLK example: traits + situation + followers. A and B are each only one part of the picture.",
+          "Concept: Leadership as interaction · L4."
+        ]
+      },
+      {
+        "n": 17,
+        "stem": "Leaders who act as role models of ethical behaviour, communicating and modelling moral standards in a socialised, charismatic way, fit which approach?",
+        "list": [],
+        "options": [
+          "Transactional leadership",
+          "Leader-member exchange",
+          "Ethical leadership",
+          "Pacesetting leadership"
+        ],
+        "answer": 2,
+        "explain": [
+          "Ethical leaders role-model moral standards (L4; \"leaders embody ethics\", L9). D is one of Goleman's styles.",
+          "Concept: Ethical leadership · L4, L9."
+        ]
+      },
+      {
+        "n": 18,
+        "stem": "Graham links China's cultural profile to Confucian philosophy. What is this philosophy mainly concerned with?",
+        "list": [],
+        "options": [
+          "Social order and harmony, achieved by defining what different interpersonal relationships in society should be",
+          "Individual achievement and competition",
+          "Rejecting hierarchy in favour of equality",
+          "Short-term profit maximisation"
+        ],
+        "answer": 0,
+        "explain": [
+          "Quoted almost word for word: \"social order and harmony by defining what different interpersonal relationships should be\". C reverses it, since Confucianism accepts hierarchy.",
+          "Concept: China and Confucianism · L6."
+        ]
+      },
+      {
+        "n": 19,
+        "stem": "The GLOBE project distinguishes institutional collectivism from in-group collectivism. In-group collectivism refers to:",
+        "list": [],
+        "options": [
+          "Whether society rewards performance improvement",
+          "Whether people are comfortable with confrontation",
+          "How far a society plans for the future",
+          "How far individuals express pride, loyalty and cohesiveness in their organisations or families"
+        ],
+        "answer": 3,
+        "explain": [
+          "In-group collectivism is pride and loyalty in organisations and families. B is assertiveness; C is future orientation; A is performance orientation.",
+          "Concept: GLOBE · L6."
+        ]
+      },
+      {
+        "n": 20,
+        "stem": "In Deal and Kennedy's typology, a trading floor where decisions are fast, risks are high and feedback is immediate is a:",
+        "list": [],
+        "options": [
+          "Process culture",
+          "Macho culture",
+          "Bet-your-company culture",
+          "Work hard/play hard culture"
+        ],
+        "answer": 1,
+        "explain": [
+          "Macho = fast decisions and high risk (traders). C = high stakes with slow feedback (NASA); D = fun and customer-focused.",
+          "Concept: Deal & Kennedy · L6 reading."
+        ]
+      },
+      {
+        "n": 21,
+        "stem": "Organisational change is defined in the lecture as:",
+        "list": [],
+        "options": [
+          "Any unplanned disruption in the organisation's environment",
+          "A change in national culture",
+          "A structured process of shifting the organisation from its current state to a desired future state",
+          "The replacement of senior management"
+        ],
+        "answer": 2,
+        "explain": [
+          "\"Really important\": change is a structured process from the current state to a desired future state. A describes an external shock, which is a trigger for change, not change itself.",
+          "Concept: Definition of change · L8."
+        ]
+      },
+      {
+        "n": 22,
+        "stem": "A key member of a team resigns in the middle of a restructuring, and the organisation loses vital know-how. Which organisational source of resistance to change is this?",
+        "list": [],
+        "options": [
+          "Structural inertia",
+          "Loss of expertise",
+          "Established resource allocations",
+          "Fear of the unknown"
+        ],
+        "answer": 1,
+        "explain": [
+          "Graham: \"a loss of experience where a key member of a team resigns\". A is inertia built into systems; C is existing resource patterns; D is an individual source of resistance.",
+          "Concept: Organisational resistance · L8."
+        ]
+      },
+      {
+        "n": 23,
+        "stem": "In Graham's Heathrow Airport case, who were the change agents?",
+        "list": [],
+        "options": [
+          "External consultants only",
+          "The chief executive alone",
+          "Government regulators",
+          "A combination of managers and non-managers"
+        ],
+        "answer": 3,
+        "explain": [
+          "In the Heathrow case the change agents were managers and non-managers, \"a pattern you'll typically see\"",
+          "Concept: Heathrow case · L8."
+        ]
+      },
+      {
+        "n": 24,
+        "stem": "Which of the following is not one of the values underpinning organisational development (OD), as presented in the lecture?",
+        "list": [],
+        "options": [
+          "Unity of command",
+          "Respect for employees",
+          "Power equalisation",
+          "Confrontation"
+        ],
+        "answer": 0,
+        "explain": [
+          "The OD values are respect, trust, power equalisation, confrontation and participation. Unity of command is one of Fayol's classical principles.",
+          "Concept: OD values · L8."
+        ]
+      },
+      {
+        "n": 25,
+        "stem": "A senior manager rejects a detailed cost-benefit analysis and chooses a supplier because she \"has a good feeling about them\". Which of the individual-level limits on rational decision making does this illustrate?",
+        "list": [],
+        "options": [
+          "Information-processing failure",
+          "Intuition and emotion",
+          "Groupthink",
+          "Escalation of commitment"
+        ],
+        "answer": 1,
+        "explain": [
+          "\"Intuition and emotion will sometimes overrule a rational decision.\" D needs an earlier decision being defended; C is a group-level limit.",
+          "Concept: Limits on rationality · L9."
+        ]
+      },
+      {
+        "n": 26,
+        "stem": "Graham notes that organisations supply the digital devices we use, the clothes we wear and the food we eat, so ethical procurement matters. This is an example of which category of ethical issue?",
+        "list": [],
+        "options": [
+          "Governance issues",
+          "Political issues",
+          "Consumer issues",
+          "Employment issues"
+        ],
+        "answer": 2,
+        "explain": [
+          "Devices, clothes and food are consumer issues, which is why ethical procurement matters.",
+          "Concept: Ethical issues · L9."
+        ]
+      },
+      {
+        "n": 27,
+        "stem": "Drawing on the welfare tradition (including Elizabeth Fry's work towards health and safety legislation), how does Graham describe the role of human resource management?",
+        "list": [],
+        "options": [
+          "As a purely administrative payroll function",
+          "As the department responsible for marketing",
+          "As a barrier to ethical behaviour",
+          "As an \"ethical champion\" that ensures working conditions are safe and humane"
+        ],
+        "answer": 3,
+        "explain": [
+          "HRM as \"ethical champion\" and welfare officer, rooted in the welfare tradition (Fry and health and safety law)",
+          "Concept: HRM and ethics · L9."
+        ]
+      },
+      {
+        "n": 28,
+        "stem": "A company funds local community charities and scholarships over and above its economic, legal and ethical duties. Which CSR responsibility is this?",
+        "list": [],
+        "options": [
+          "Philanthropic",
+          "Economic",
+          "Legal",
+          "Ethical"
+        ],
+        "answer": 0,
+        "explain": [
+          "Philanthropic = discretionary giving beyond the economic, legal and ethical layers.",
+          "Concept: CSR / stakeholder theory · L9."
+        ]
+      },
+      {
+        "n": 29,
+        "stem": "According to the lecture, which conditions make organisational politics more visible?",
+        "list": [],
+        "options": [
+          "Change, uncertainty, competition over managerial careers, and job insecurity",
+          "Stable markets and secure jobs",
+          "Clear rules and full information",
+          "Strong job design using the JCM"
+        ],
+        "answer": 0,
+        "explain": [
+          "He lists change, uncertainty, managerial careers (\"override a friendship to progress\") and job insecurity. B and C describe conditions that reduce politics.",
+          "Concept: Organisational politics · L9."
+        ]
+      },
+      {
+        "n": 30,
+        "stem": "A staff union calls a strike after negotiations over terms and conditions break down. Which form of conflict described in the lecture is this?",
+        "list": [],
+        "options": [
+          "Interpersonal conflict",
+          "Deviant behaviour",
+          "Role conflict",
+          "Industrial (workplace) conflict"
+        ],
+        "answer": 3,
+        "explain": [
+          "Strikes are industrial conflict. B (deviant behaviour) is individual rule-breaking.",
+          "Concept: Forms of conflict · L9."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cap-3",
+    "label": "Captions Mock 3",
+    "title": "The harder caption mock",
+    "source": "OB caption-based mock exams: Mock Exam 3 (14 December 2026)",
+    "intro": "30 questions · 45 minutes · one best answer per question. This one is harder: more scenarios, cross-lecture links and close distinctions. The answer key follows Q30.",
+    "score": "Answer spread: A 8, B 7, C 7, D 8. If you score under 70% (under 21 out of 30), reread the L9 and L2 captions or slides: they carry most of the difficulty here.",
+    "questions": [
+      {
+        "n": 1,
+        "stem": "Graham contrasts Theory X with Theory Y. How does he characterise Theory Y?",
+        "list": [],
+        "options": [
+          "People are controlled by the organisation and must be closely supervised",
+          "People see the organisation as an integral part of who they are, part of their identity",
+          "Work has little bearing on people's identity",
+          "People are motivated only by extrinsic rewards"
+        ],
+        "answer": 1,
+        "explain": [
+          "His wording: \"the organisation is an integral part of who we are, as our identity\". A is Theory X. He adds that work is only one part of life, but a significant one for health and well-being.",
+          "Concept: Theory X / Y · L1."
+        ]
+      },
+      {
+        "n": 2,
+        "stem": "A climate-action manager's job is redesigned using only the job characteristics model: more variety, more autonomy, more feedback. Following Graham's critique, what is this redesign most likely to overlook?",
+        "list": [],
+        "options": [
+          "Skill variety",
+          "The psychological state of experienced meaningfulness",
+          "The need for any feedback at all",
+          "The social characteristics of the job, and its demanding, negative features"
+        ],
+        "answer": 3,
+        "explain": [
+          "His JCM criticisms: a narrow set of motivational characteristics that neglects social characteristics and negative, demanding job features. A, B and C are things the model already includes.",
+          "Concept: JCM critique · L1."
+        ]
+      },
+      {
+        "n": 3,
+        "stem": "Graham lists several preconditions of burnout. Which does he single out as probably the biggest?",
+        "list": [],
+        "options": [
+          "The stressors associated with doing the work itself",
+          "Limited job advancement opportunities",
+          "Reinforcement contingencies",
+          "A lack of resources"
+        ],
+        "answer": 0,
+        "explain": [
+          "All four are listed as preconditions, but he says \"probably one of the biggest\" is the stressors associated with doing the work. A close-reading trap.",
+          "Concept: Burnout · L1."
+        ]
+      },
+      {
+        "n": 4,
+        "stem": "Graham says three families of personality theory have \"really dominated\". Which of the following is not one of them?",
+        "list": [],
+        "options": [
+          "Trait-based theories",
+          "Psychodynamic theories",
+          "Biological theories of inherited temperament",
+          "Socio-cultural theories"
+        ],
+        "answer": 2,
+        "explain": [
+          "The three are trait, psychodynamic and socio-cultural. Biological temperament isn't one of them.",
+          "Concept: Personality theories · L2."
+        ]
+      },
+      {
+        "n": 5,
+        "stem": "In Graham's lecture, the phenomenological approach to personality is presented as an example of:",
+        "list": [],
+        "options": [
+          "Trait theory",
+          "Psychodynamic theory",
+          "Socio-cultural theory, alongside the social-cognitive approach",
+          "A content theory of motivation"
+        ],
+        "answer": 2,
+        "explain": [
+          "\"Examples of socio-cultural theories are the social cognitive approach and the phenomenological approach.\" Students often wrongly file it under psychodynamic.",
+          "Concept: Socio-cultural theories · L2."
+        ]
+      },
+      {
+        "n": 6,
+        "stem": "While emphasising how culture and lifelong social experience shape personality, Graham adds a caution. Which?",
+        "list": [],
+        "options": [
+          "The important role of early childhood development in personality and identity is often overlooked",
+          "Personality is unrelated to identity",
+          "Childhood experiences matter only to psychodynamic theorists, not to OB",
+          "Personality can't be applied in the workplace"
+        ],
+        "answer": 0,
+        "explain": [
+          "\"I think it's often overlooked, the very important role that early childhood development plays in our personality and our identity.\" C is the trap: he treats this as OB-relevant, not just Freudian.",
+          "Concept: Personality and identity · L2."
+        ]
+      },
+      {
+        "n": 7,
+        "stem": "A graduate describes herself as confident, ambitious, assertive and energetic, and says she most enjoys leading others. In Holland's job-fit model, she most closely matches which type?",
+        "list": [],
+        "options": [
+          "Social",
+          "Conventional",
+          "Investigative",
+          "Enterprising"
+        ],
+        "answer": 3,
+        "explain": [
+          "Enterprising = confident, ambitious, assertive, energetic, prefers leading others; he adds that these are often transformational leaders. B (conventional) is the rule-bound type he linked to banking.",
+          "Concept: Holland's job fit · L2."
+        ]
+      },
+      {
+        "n": 8,
+        "stem": "An HR analyst finds that the experiences of working-class women of colour in a firm cannot be explained by looking at gender, class and ethnicity one at a time. This is best captured by:",
+        "list": [],
+        "options": [
+          "Trait theory",
+          "Intersectionality: overlapping social identities combine to create distinct experiences of advantage and disadvantage",
+          "The Hawthorne effect",
+          "Social capital"
+        ],
+        "answer": 1,
+        "explain": [
+          "Intersectionality: identities combine and can't be analysed one at a time. This is the lens of his intersectionality discussion board.",
+          "Concept: Intersectionality · L2 / board."
+        ]
+      },
+      {
+        "n": 9,
+        "stem": "A team leader drafts an angry reply to a colleague, then deletes it and waits until the next day to respond calmly. In Graham's account of Goleman's emotional intelligence, this illustrates:",
+        "list": [],
+        "options": [
+          "Managing emotions well in ourselves: resisting or delaying an impulse that could be harmful",
+          "Social skill",
+          "Empathy",
+          "Motivating ourselves"
+        ],
+        "answer": 0,
+        "explain": [
+          "Goleman, in Graham's account: EI \"helps us to manage impulses and delay or resist an impulse that can be harmful\". B and C concern other people; D is about drive.",
+          "Concept: Emotional intelligence · L2."
+        ]
+      },
+      {
+        "n": 10,
+        "stem": "An employee judges whether her pay is fair by comparing it with what she earned in her previous role at a different company. In equity theory, this is a:",
+        "list": [],
+        "options": [
+          "Self-inside comparison",
+          "Other-inside comparison",
+          "Self-outside comparison",
+          "Other-outside comparison"
+        ],
+        "answer": 2,
+        "explain": [
+          "Self (her own experience) + outside (another organisation). A would be her own earlier role in the same firm. The earlier sets used self-inside and other-outside, so this tests the remaining cell.",
+          "Concept: Equity theory · L3."
+        ]
+      },
+      {
+        "n": 11,
+        "stem": "A remote content moderator works alone in eight-hour shifts, with no contact with colleagues and no sense of belonging to a work community. Which dimension of alienation is most clearly at play?",
+        "list": [],
+        "options": [
+          "Powerlessness",
+          "Meaninglessness",
+          "Self-estrangement",
+          "Isolation"
+        ],
+        "answer": 3,
+        "explain": [
+          "Isolation = cut off from social relations at work. Powerlessness = no control; meaninglessness = no sense of purpose; self-estrangement = work feels alien to the self.",
+          "Concept: Alienation (Marx) · L3."
+        ]
+      },
+      {
+        "n": 12,
+        "stem": "In the social-learning part of L3, Graham defines self-efficacy as:",
+        "list": [],
+        "options": [
+          "The extent to which a job provides autonomy",
+          "The extent, or strength, of a person's belief in their own ability to complete tasks and reach goals",
+          "A reward that follows desired behaviour",
+          "Knowledge captured in manuals and procedures"
+        ],
+        "answer": 1,
+        "explain": [
+          "\"Self-efficacy is the extent or strength of one's belief in one's own ability\" to complete tasks or reach goals. D is procedural knowledge; C is reinforcement.",
+          "Concept: Social learning / self-efficacy · L3."
+        ]
+      },
+      {
+        "n": 13,
+        "stem": "Linking Holland's model to today's economy, how does Graham describe knowledge workers?",
+        "list": [],
+        "options": [
+          "As workers whose skills have been made obsolete by technology",
+          "As the \"new human capital\", where skills and knowledge are essentially a form of power",
+          "As manual workers in human services",
+          "As people best managed through Taylorist job simplification"
+        ],
+        "answer": 1,
+        "explain": [
+          "\"The new human capital, where skills and knowledge are essentially a form of power.\" This ties L2 (Holland) to L3 (human capital) and L9 (power)",
+          "Concept: Human capital · L2, L3."
+        ]
+      },
+      {
+        "n": 14,
+        "stem": "What does Graham note about the Hersey-Blanchard situational leadership model?",
+        "list": [],
+        "options": [
+          "It assumes leaders cannot change their style",
+          "It was abandoned because it ignores followers",
+          "It focuses only on task, never on relationships",
+          "It parallels paternalism and maternalism (followers gain control as their capacity grows, like a child) and is still used in consultancy"
+        ],
+        "answer": 3,
+        "explain": [
+          "He draws the parallel with paternalism and maternalism and says it \"continues to be used in a consultancy kind of way\". A describes Fiedler's assumption.",
+          "Concept: Hersey-Blanchard · L4."
+        ]
+      },
+      {
+        "n": 15,
+        "stem": "A team of highly trained air traffic controllers works under strict, clear procedures. Their supervisor's direction adds little to how the work is done. Graham's question \"is leadership always necessary?\" points to:",
+        "list": [],
+        "options": [
+          "Substitutes for leadership: strong abilities and knowledge, plus clear structures and directives, can make a leader's behaviour unnecessary",
+          "A need for a low-LPC leader",
+          "A need for the delegating style",
+          "A need for transactional leadership"
+        ],
+        "answer": 0,
+        "explain": [
+          "\"Is leadership always necessary?\" Strong abilities and knowledge, plus clear directives, can make a leader's behaviour unnecessary. B, C and D all assume leadership is still needed.",
+          "Concept: Substitutes for leadership · L4."
+        ]
+      },
+      {
+        "n": 16,
+        "stem": "Graham's guidance on Goleman's six leadership styles was \"just be aware\", but he flags one row of the table as very important for the assignment. Which row?",
+        "list": [],
+        "options": [
+          "The style's modus operandi",
+          "The style \"in a phrase\"",
+          "The style's overall impact on (organisational) climate",
+          "The underlying emotional-intelligence competencies"
+        ],
+        "answer": 2,
+        "explain": [
+          "The \"overall impact on climate\" row matters because the assignment is about climate-action teams. A, B and D are real rows of the table but not the one he flagged.",
+          "Concept: Goleman's styles · L4."
+        ]
+      },
+      {
+        "n": 17,
+        "stem": "In the Heathrow Airport change, the emphasis on transformational change was aligned with transformational leadership. What did that leadership emphasise?",
+        "list": [],
+        "options": [
+          "Symbolic behaviour and vision that bring people with the change",
+          "Close supervision and punishment of deviation",
+          "Removing all change agents below management level",
+          "Leaving the change to happen informally over decades"
+        ],
+        "answer": 0,
+        "explain": [
+          "Heathrow: \"very much an emphasis on symbolic behaviour\", with transformational change aligned to transformational leadership. B is transactional.",
+          "Concept: Change × leadership · L8, L4."
+        ]
+      },
+      {
+        "n": 18,
+        "stem": "Graham defines national culture as:",
+        "list": [],
+        "options": [
+          "The formal laws of a nation-state",
+          "A country's GDP and industrial structure",
+          "The shared values of one organisation",
+          "A system of values and norms, shaped and shared among a group of people, that together make up a design for living"
+        ],
+        "answer": 3,
+        "explain": [
+          "His definition: values and norms shared among a group that \"constitute a design for living\". He also points to material symbols such as churches, shrines and sacred landscapes. C confuses national with organisational culture.",
+          "Concept: National culture · L6."
+        ]
+      },
+      {
+        "n": 19,
+        "stem": "Which power theorist, cited by Graham, saw culture as a form of hegemony, that is, a way in which individuals are dominated?",
+        "list": [],
+        "options": [
+          "Hannah Arendt",
+          "Michel Foucault",
+          "Antonio Gramsci",
+          "Steven Lukes"
+        ],
+        "answer": 2,
+        "explain": [
+          "Gramsci (garbled in the captions as \"gram ski\"): culture as hegemony. A: power lasts while the group holds together. B: power circulates through everyone. D: three dimensions of power.",
+          "Concept: Power theorists · L9."
+        ]
+      },
+      {
+        "n": 20,
+        "stem": "After a merger, staff from the two firms clash over values, symbols and \"the way we do things\". The new board launches a programme to impose \"one culture\". Through the critical perspective on culture, this would be seen as:",
+        "list": [],
+        "options": [
+          "A straightforward lever for achieving excellence and innovation",
+          "Culture as contested ground, bound up with power and conflict, where an imposed culture may be resisted",
+          "Proof that culture can be designed like structure",
+          "Irrelevant, because culture exists only at national level"
+        ],
+        "answer": 1,
+        "explain": [
+          "The critical perspective looks at symbols, conflict and merger clashes. A is the managerialist view (excellence and innovation)",
+          "Concept: Perspectives on culture · L6."
+        ]
+      },
+      {
+        "n": 21,
+        "stem": "An airline overhauls its strategy and structure, and 2,000 roles are cut through voluntary and compulsory redundancies. In Graham's terms, this is:",
+        "list": [],
+        "options": [
+          "Evolutionary change",
+          "Continuous change",
+          "Transitional change",
+          "Revolutionary change"
+        ],
+        "answer": 3,
+        "explain": [
+          "Revolutionary change changes strategies and structures and \"usually… will see job losses\". A and B are gradual and organic.",
+          "Concept: Types of change · L8."
+        ]
+      },
+      {
+        "n": 22,
+        "stem": "A hospital upgrades its patient-record system in small, planned steps, building on the IT skills its staff already have. This is best described as:",
+        "list": [],
+        "options": [
+          "Transitional change: using existing capabilities to manage change incrementally through planned interventions",
+          "Transformative change",
+          "Revolutionary change",
+          "An exogenous shock"
+        ],
+        "answer": 0,
+        "explain": [
+          "Transitional change \"utilises existing capabilities to manage in a very incremental kind of way… through planned interventions\". B is radical change of culture, structures and systems.",
+          "Concept: Change strategies · L8."
+        ]
+      },
+      {
+        "n": 23,
+        "stem": "Staff won't lose pay, status or power under a new rostering system, yet they are anxious and reluctant. In Graham's experience, what sits \"at the core\" of this kind of resistance?",
+        "list": [],
+        "options": [
+          "Structural inertia",
+          "Threats to established power relationships",
+          "Fear of the unknown",
+          "Established patterns of resource allocation"
+        ],
+        "answer": 2,
+        "explain": [
+          "\"In my experience, something that really is at the core of resistance to change is very much fear of the unknown.\" A, B and D are organisational sources, and nothing in the scenario threatens power or resources.",
+          "Concept: Individual resistance · L8."
+        ]
+      },
+      {
+        "n": 24,
+        "stem": "A board's members all went to the same two schools, share similar politics, and rarely seek outside analysis. In L9, Graham would see them as especially prone to groupthink because:",
+        "list": [],
+        "options": [
+          "Shared goals always produce poor decisions",
+          "Similar social backgrounds and ideologies, a lack of diversity, and isolation from outside information all raise the risk",
+          "Larger groups always decide worse",
+          "Their decisions are too intuitive"
+        ],
+        "answer": 1,
+        "explain": [
+          "His explanation: similar social backgrounds and ideologies, a lack of diversity, and isolation from outside information. A is wrong because he says shared goals are important.",
+          "Concept: Groupthink causes · L9."
+        ]
+      },
+      {
+        "n": 25,
+        "stem": "Which of the following is not one of the factors Graham gives for what brings ethical or unethical decision making into existence?",
+        "list": [],
+        "options": [
+          "The organisation's market share",
+          "The societal or organisational context",
+          "Governance norms",
+          "Whether the organisation has invested in moral development, and who has ultimate control"
+        ],
+        "answer": 0,
+        "explain": [
+          "He lists context, governance norms, investment in moral development, and who has ultimate control. Market share isn't on the list.",
+          "Concept: Determinants of ethical behaviour · L9."
+        ]
+      },
+      {
+        "n": 26,
+        "stem": "Graham says character is \"shaped by while young by parents and schools, maybe church, friends and society\", then modified by the workplace. Which ethical approach is he describing?",
+        "list": [],
+        "options": [
+          "Utilitarianism",
+          "Rights-based (Kantian) ethics",
+          "Justice theory",
+          "Virtue ethics"
+        ],
+        "answer": 3,
+        "explain": [
+          "He explicitly says \"we see the role of virtue ethics at play here\": character formed by upbringing and modified by work.",
+          "Concept: Ethical theories · L9."
+        ]
+      },
+      {
+        "n": 27,
+        "stem": "Graham cites a study of bureaucracy and managers' moral dilemmas which found that people get sorted into \"sheep and goats\". What is that study's point?",
+        "list": [],
+        "options": [
+          "Bureaucracy removes politics from organisations",
+          "Rather than ability, talent and dedicated service, politics, connections and self-promotion often decide who gets ahead, leaving managers in a \"moral maze\"",
+          "Rational management makes ethical dilemmas disappear",
+          "Managers' work is rarely ambiguous"
+        ],
+        "answer": 1,
+        "explain": [
+          "Politics is \"at play always and everywhere\"; connections and self-promotion beat talent, creating a \"moral maze\". A, C and D reverse the findings.",
+          "Concept: Moral mazes · L9."
+        ]
+      },
+      {
+        "n": 28,
+        "stem": "Asked to help with a client crisis, an employee says, \"That's not my job, it's way beyond my pay grade.\" Graham would interpret this as:",
+        "list": [],
+        "options": [
+          "Evidence that the employee has no power at all",
+          "Distributed leadership",
+          "Using powerlessness in a powerful, controlling way, which can lead managers to impose clear rules",
+          "An example of ideological power"
+        ],
+        "answer": 2,
+        "explain": [
+          "\"People will use powerlessness in a very powerful way… a very controlling behaviour\", which leads managers to set clear rules. A misses the point that powerlessness can itself be used as power.",
+          "Concept: Responses to powerlessness · L9."
+        ]
+      },
+      {
+        "n": 29,
+        "stem": "For Hannah Arendt, as Graham presents her view, power:",
+        "list": [],
+        "options": [
+          "Is held only by the powerful few",
+          "Is exercised by shaping people's very wants and preferences",
+          "Is a sense of cultural hegemony",
+          "Is accepted by those governed, and remains in place only as long as the group stays together"
+        ],
+        "answer": 3,
+        "explain": [
+          "Arendt: power is accepted by those governed and lasts as long as the group stays together. A is the view Foucault rejects; B is Lukes' third dimension; C is Gramsci.",
+          "Concept: Power theorists · L9."
+        ]
+      },
+      {
+        "n": 30,
+        "stem": "Having introduced the matrix of political awareness and integrity (clever, wise, inept, innocent), what does Graham call \"such a key part\" of regulating our own use of power?",
+        "list": [],
+        "options": [
+          "Self-reflection that brings our political behaviour into conscious awareness",
+          "Building networks that confirm decisions",
+          "Pretending to be politically inept",
+          "Close supervision by senior management"
+        ],
+        "answer": 0,
+        "explain": [
+          "\"Self-reflection really is… such a key part\", bringing political behaviour \"into conscious awareness\". B is Cyert and March's coalition idea; C is a game-playing move from the matrix, not a regulator.",
+          "Concept: Political skill · L9."
+        ]
+      }
+    ]
+  }
+];
