@@ -143,6 +143,30 @@ export const GUIDE = {
   ],
 };
 
+// The Lecture Notes tab: complete revision notes built from Graham's lecture recordings
+// (OB-Revision-Notes.pdf, converted to notes/lectures/). Nothing omitted.
+export const LECTURES = {
+  accent: 'games',
+  title: 'Lecture notes: what Graham said, lecture by lecture',
+  blurb: 'Complete revision notes built from the recordings of Lectures 1, 2, 3, 4, 6, 8 and 9: Graham’s own definitions, lists, examples and emphasis (★), with cross-lecture comparison tables, a glossary of terms and theorists, and the gaps flagged. Lectures 5, 7 and 10 had no recording.',
+  readings: [
+    { id: 'lec-overview', file: 'notes/lectures/00-overview.md', kind: 'Start here', ref: 'Overview', title: 'How to use these notes, exam format, module map' },
+    { id: 'lec-1', file: 'notes/lectures/01-lecture-1.md', kind: 'Week 1', ref: 'Lecture 1', title: 'Foundations of work and organisations' },
+    { id: 'lec-2', file: 'notes/lectures/02-lecture-2.md', kind: 'Week 2', ref: 'Lecture 2', title: 'Personality, identity, perceptions and emotions' },
+    { id: 'lec-3', file: 'notes/lectures/03-lecture-3.md', kind: 'Week 3', ref: 'Lecture 3', title: 'Motivation and learning' },
+    { id: 'lec-4', file: 'notes/lectures/04-lecture-4.md', kind: 'Week 4', ref: 'Lecture 4', title: 'Leadership in organisations' },
+    { id: 'lec-5', file: 'notes/lectures/05-lecture-5.md', kind: 'No recording', ref: 'Lecture 5', title: 'No recording available' },
+    { id: 'lec-6', file: 'notes/lectures/06-lecture-6.md', kind: 'Week 6', ref: 'Lecture 6', title: 'Organisational culture' },
+    { id: 'lec-7', file: 'notes/lectures/07-lecture-7.md', kind: 'No recording', ref: 'Lecture 7', title: 'Groups and teams: no usable recording' },
+    { id: 'lec-8', file: 'notes/lectures/08-lecture-8.md', kind: 'Week 8', ref: 'Lecture 8', title: 'Organisational change' },
+    { id: 'lec-9', file: 'notes/lectures/09-lecture-9.md', kind: 'Week 9', ref: 'Lecture 9', title: 'Decision-making, ethics, power, politics and conflict' },
+    { id: 'lec-10', file: 'notes/lectures/10-lecture-10.md', kind: 'No recording', ref: 'Lecture 10', title: 'No recording available' },
+    { id: 'lec-compare', file: 'notes/lectures/11-cross-lecture.md', kind: 'Summary', ref: 'Comparisons', title: 'Cross-lecture comparisons and summary' },
+    { id: 'lec-glossary', file: 'notes/lectures/12-glossary.md', kind: 'Glossary', ref: 'Glossary', title: 'Key terms, theorists A–Z, examples Graham used' },
+    { id: 'lec-gaps', file: 'notes/lectures/13-gaps.md', kind: 'Appendix', ref: 'Gaps', title: 'Gaps and unclear points flagged' },
+  ],
+};
+
 // The Review tab: the condensed, last-hours version of the Exam Guide.
 export const REVIEW = {
   accent: 'welfare',

@@ -68,7 +68,7 @@
 
 - **Definition:** leadership effectiveness depends on **matching the leader's style or behaviour to the situation**, so there is **no single best style**.
 - **What they add to trait theory:** attention to the **environment and situation** the leader works in.
-- **They are:** Fiedler, Fiedler and Garcia, Hersey and Blanchard, House's Path-Goal. **The Ohio State studies are not** a contingency theory (they're behavioural).
+- **They are:** Fiedler, Fiedler and Garcia, Hersey and Blanchard, House's Path-Goal. In L4 Graham lists **four** contingency-based theories: **Fiedler (refined by Fiedler and Garcia), situational leadership, path-goal and LMX**. **The Ohio State studies are not** a contingency theory (they're behavioural).
 - They rest on **contingency theory** in general (Joan Woodward: no "one best way"; see Section 6).
 
 ### Fiedler's contingency model

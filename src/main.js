@@ -1,4 +1,4 @@
-import { SITE, WEEKS, MCQ, findWeek, weekWord, ALL_READINGS, GUIDE, REVIEW } from './config.js';
+import { SITE, WEEKS, MCQ, findWeek, weekWord, ALL_READINGS, GUIDE, REVIEW, LECTURES } from './config.js';
 import { MOCKS, BOARD, CAPTIONS } from './mcq-data.js';
 import { renderMarkdown } from './markdown.js';
 
@@ -75,6 +75,7 @@ function buildTabs(active) {
   nav.replaceChildren(
     tab('home', '#/', 'Overview'),
     ...WEEKS.map((w) => tab(w.n, `#/week/${w.n}`, `Week ${weekWord(w.n)}`, w.accent)),
+    tab('lectures', '#/lectures', 'Lecture Notes', LECTURES.accent),
     tab('review', '#/review', 'Review', REVIEW.accent),
     tab('guide', '#/guide', 'Exam Guide', GUIDE.accent),
     tab('mcq', '#/mcq', 'MCQ Mocks', MCQ.accent),
@@ -191,6 +192,15 @@ function homeView() {
         h('p', { class: 'week-card__blurb' }, w.blurb),
         h('ul', { class: 'week-card__list' }, w.readings.map((r) => h('li', {}, h('span', { class: 'ref' }, r.ref), r.title))),
       )),
+      h('a', { class: 'week-card', href: '#/lectures', 'data-accent': LECTURES.accent },
+        h('div', { class: 'week-card__top' },
+          h('span', { class: 'week-card__num' }, 'L1–L9'),
+          h('span', { class: 'week-card__label' }, 'Lecture recordings'),
+          h('span', { class: 'week-card__count' }, `${LECTURES.readings.length} parts`)),
+        h('h2', { class: 'week-card__title' }, LECTURES.title),
+        h('p', { class: 'week-card__blurb' }, LECTURES.blurb),
+        h('ul', { class: 'week-card__list' }, LECTURES.readings.slice(1).map((r) => h('li', {}, h('span', { class: 'ref' }, r.ref), r.title))),
+      ),
       h('a', { class: 'week-card', href: '#/review', 'data-accent': REVIEW.accent },
         h('div', { class: 'week-card__top' },
           h('span', { class: 'week-card__num' }, 'REVIEW'),
@@ -417,7 +427,7 @@ async function sectionsView(cfg, key, eyebrow, anchor, dir, token, nextHref, nex
   if (!anchor) scrollTo(0, 0);
   const texts = await Promise.all(cfg.readings.map(loadMd));
   if (token !== navToken) return;
-  cfg.readings.forEach((r, i) => body.append(notesArticle(r, texts[i], i === 0 ? 'Start here' : `Section ${i} of ${cfg.readings.length - 1}`)));
+  cfg.readings.forEach((r, i) => body.append(notesArticle(r, texts[i], i === 0 ? 'Start here' : key === 'lectures' ? r.ref : `Section ${i} of ${cfg.readings.length - 1}`)));
   body.append(h('nav', { class: 'week-pager', 'aria-label': 'Next' }, h('span'),
     h('a', { href: nextHref, class: 'pager pager--next' }, h('span', { class: 'pager__k' }, 'Next →'), h('span', { class: 'pager__t' }, nextLabel))));
   if (anchor) requestAnimationFrame(() => scrollToId(anchor, false));
@@ -476,7 +486,7 @@ function scrollToId(id, smooth = true) {
 let index;
 async function buildIndex() {
   if (index) return index;
-  const all = [...ALL_READINGS, ...REVIEW.readings.map((r) => ({ ...r, week: 'review' })), ...GUIDE.readings.map((r) => ({ ...r, week: 'guide' })), ...MCQ.readings.map((r) => ({ ...r, week: 'mcq' }))];
+  const all = [...ALL_READINGS, ...LECTURES.readings.map((r) => ({ ...r, week: 'lectures' })), ...REVIEW.readings.map((r) => ({ ...r, week: 'review' })), ...GUIDE.readings.map((r) => ({ ...r, week: 'guide' })), ...MCQ.readings.map((r) => ({ ...r, week: 'mcq' }))];
   const texts = await Promise.all(all.map(loadMd));
   index = [];
   all.forEach((r, i) => {
@@ -536,7 +546,7 @@ async function searchView(q) {
     const at = Math.max(0, text.toLowerCase().indexOf(terms[0]) - 90);
     const snippet = (at > 0 ? '… ' : '') + text.slice(at, at + 260).trim() + '…';
     const isMcq = s.reading.week === 'mcq';
-    const special = { mcq: [MCQ, 'MCQ Mocks'], guide: [GUIDE, 'Exam Guide'], review: [REVIEW, 'Review'] }[s.reading.week];
+    const special = { mcq: [MCQ, 'MCQ Mocks'], guide: [GUIDE, 'Exam Guide'], review: [REVIEW, 'Review'], lectures: [LECTURES, 'Lecture Notes'] }[s.reading.week];
     const w = special ? special[0] : findWeek(s.reading.week);
     const href = special ? `#/${s.reading.week}/${s.id}` : `#/week/${s.reading.week}/${s.id}`;
     const where = special ? `${special[1]} · ${s.reading.title}` : `Week ${weekWord(s.reading.week)} · ${s.reading.title}`;
@@ -558,7 +568,7 @@ function notFound() {
 let navToken = 0;
 let lastTabIndex = null;
 const tabIndexFor = (parts) => (parts[0] === 'week' ? WEEKS.findIndex((w) => w.n === Number(parts[1])) + 1
-  : parts[0] === 'review' ? WEEKS.length + 1 : parts[0] === 'guide' ? WEEKS.length + 2 : parts[0] === 'mcq' ? WEEKS.length + 3 : parts.length ? null : 0);
+  : parts[0] === 'lectures' ? WEEKS.length + 1 : parts[0] === 'review' ? WEEKS.length + 2 : parts[0] === 'guide' ? WEEKS.length + 3 : parts[0] === 'mcq' ? WEEKS.length + 4 : parts.length ? null : 0);
 const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 async function mount(node, dir = 0, token = navToken) {
@@ -600,6 +610,14 @@ async function route() {
     if (lastWeek === n && $('.page--week')) { if (parts[2]) scrollToId(parts[2]); else scrollTo({ top: 0, behavior: 'smooth' }); return; }
     lastWeek = n;
     await weekView(n, parts[2], dir, token);
+    return;
+  }
+  if (parts[0] === 'lectures') {
+    buildTabs('lectures');
+    document.title = `Lecture Notes · ${SITE.short} Study Notes`;
+    if (lastWeek === 'lectures' && $('.page--lectures')) { if (parts[1]) scrollToId(parts[1]); else scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    lastWeek = 'lectures';
+    await sectionsView(LECTURES, 'lectures', 'From the recordings · L1–L9', parts[1], dir, token, '#/review', 'Review · the condensed version');
     return;
   }
   if (parts[0] === 'review') {

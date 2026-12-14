@@ -2,6 +2,7 @@
 
 ## Teams
 
+- **L7 has no recording.** From other lectures: "there's a **very real difference between a team and a group**" (L1); teamwork is "full of **conflict**", but "through practice we can learn and get better at" it; Japanese practices (**quality circles, team working**) and **flatter structures**; learning = **assimilation of group norms**; social capital → **teamwork**; groupthink (L9).
 - **Team ≠ group:** **interdependence**, **team-level accountability**, **longevity** in a redesigned structure.
 - **SMWTs:** **cross-functional**, organised around **work processes**, complete **an entire piece of work** with interdependent tasks and **substantial autonomy**.
 - **Five design principles:** **wholeness, learning, self-regulation and shared leadership, wellness and safety, social interaction** ("a **reversal of Taylorism**": no separating planning from doing).
@@ -19,6 +20,7 @@
 
 ## Intersectionality
 
+- **L5 has no recording** (likely diversity, equality and inclusion: L6 refers back to "the work that we did on **diversity, ethnicity and equality and inclusion**"). From other lectures: **anti-discrimination law** on age, gender, race, disability is "all too recent", and organisations aren't yet representative (L1); diversity of personality → **innovation** (L2); **diversity reduces groupthink** (L9); OD's values link to **diversity, equality, inclusion** (L8).
 - **Collins & Bilge (2016):** lives and power shaped by **many interacting axes** (race, gender, class…), not one. Overlapping identities **combine** into distinct advantage/disadvantage → can't analyse them one at a time. Axes **build on each other** (pluralistic).
 - **Class-only analysis** → **blindness to other differences** (Prasad et al., 2018). All oppression **interrelated**, **cumulative** (Orelus, 2011).
 - **Hearn & Louvier (2017):** study **difference** without ignoring **structural, asymmetrical power**.

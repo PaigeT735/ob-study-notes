@@ -63,7 +63,7 @@
 
 **Graham's four ethical theories (L9):**
 
-- Graham covers **four** ethical theories. The mock options name **utilitarianism, rights-based (Kantian) ethics, justice theory and virtue ethics**.
+- Graham covers **four** ethical theories (L9): **utilitarianism** (greatest happiness; the minority is overrun), **rights theory** (Kant: universal law; treat people as ends, not means), **justice theory** (entitlement and fairness; procedural justice) and **virtue ethics** (character). See the Lecture Notes tab, L9, for his full critique of each.
 - **Virtue ethics in his words:** character is "shaped while young by **parents and schools, maybe church, friends and society**", then **modified by the workplace**: "we see the role of virtue ethics at play here".
 - **His critique of utilitarianism:** it lets people "**wriggle out**" of responsibility.
 
