@@ -143,5 +143,25 @@ export const GUIDE = {
   ],
 };
 
+// The Review tab: the condensed, last-hours version of the Exam Guide.
+export const REVIEW = {
+  accent: 'welfare',
+  title: 'Final review: the whole module, condensed',
+  blurb: 'Everything in the Exam Guide, cut down to tables and one-line points for the hours before the exam: every fact the predictions, the discussion-board set and all the mocks test, most likely topics first. "≠" lines are the traps.',
+  readings: [
+    { id: 'review-plan', file: 'notes/review/00-plan.md', kind: 'Start here', ref: 'Start here', title: 'Your 3 hours, and the exam' },
+    { id: 'review-leadership', file: 'notes/review/01-leadership.md', kind: '95% likely', ref: 'Section 1', title: 'Leadership' },
+    { id: 'review-decisions', file: 'notes/review/02-decisions-ethics.md', kind: '90% likely', ref: 'Section 2', title: 'Decisions and ethics' },
+    { id: 'review-power', file: 'notes/review/03-power-politics-conflict.md', kind: '90% likely', ref: 'Section 3', title: 'Power, politics and conflict' },
+    { id: 'review-culture', file: 'notes/review/04-culture.md', kind: '90% likely', ref: 'Section 4', title: 'Culture' },
+    { id: 'review-motivation', file: 'notes/review/05-motivation-learning.md', kind: '90% likely', ref: 'Section 5', title: 'Motivation and learning' },
+    { id: 'review-work', file: 'notes/review/06-work-organisations.md', kind: '85% likely', ref: 'Section 6', title: 'Work, organisations and job design' },
+    { id: 'review-change', file: 'notes/review/07-change.md', kind: '85% likely', ref: 'Section 7', title: 'Change' },
+    { id: 'review-personality', file: 'notes/review/08-personality.md', kind: '75% likely', ref: 'Section 8', title: 'Personality and identity' },
+    { id: 'review-perception', file: 'notes/review/09-perception.md', kind: '70% likely', ref: 'Section 9', title: 'Perception, emotions and justice' },
+    { id: 'review-teams', file: 'notes/review/10-teams-equality.md', kind: '40–60% likely', ref: 'Section 10', title: 'Teams, communication, equality' },
+  ],
+};
+
 export const findWeek = (n) => WEEKS.find((w) => w.n === Number(n));
 export const ALL_READINGS = WEEKS.flatMap((w) => w.readings.map((r) => ({ ...r, week: w.n })));
