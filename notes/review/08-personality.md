@@ -1,64 +1,117 @@
-*75% likely · L2, Ch. 5.*
+*75% likely · L2, Ch. 5. Why people differ: the three main families of personality theory (trait, psychodynamic, socio-cultural), identity, and matching personalities to jobs (Holland).*
 
-## Basics
+## What personality is
 
-- **Personality (L2)** = "a **relatively enduring pattern of thinking, feeling and acting** that characterise a person's **response to his or her environment**". People are "creatures of habit". It has an **unconscious** (private) part and a **public persona** (people quickly label others extrovert or introvert).
-- Scientific management ignored personality; **Hawthorne** showed it matters, because **monitoring changes how people work** and personality "can change if there is a perceived change in working environments".
-- **Personality testing** builds teams of **complementary** personalities and **minimises conflict**, yet conflict from **personality clashes** persists. Diversity of personality enables **innovation**.
-- **Nomothetic** (many cases, personality) ≠ **idiographic** (one case, self-concept).
+- **Graham's definition:** personality is "**a relatively enduring pattern of thinking, feeling and acting** that characterise a person's **response to his or her environment**". "Enduring" because people are "creatures of habit".
+- **Two sides:** an **unconscious**, private part, and a **public persona**. From the persona, others quickly label us (rightly or wrongly) as extrovert or introvert.
+- **Why it matters at work:**
+    - scientific management **ignored** personality (people were "plugged into" a system);
+    - **Hawthorne** showed it matters, because monitoring changes how people work, so personality "can change if there is a perceived change in working environments";
+    - **personality testing** is used to build teams of **complementary** personalities and **reduce conflict**, though "clashes of different personalities" still cause much conflict;
+    - **diversity** of personality drives **innovation**.
+- **Bratton's two research approaches:**
+    - **nomothetic** studies look for patterns **across many people**, focusing on **personality** (the public self);
+    - **idiographic** studies look **in depth at one person**, focusing on **self-concept** (the private self).
 
 ## The three families ("three that have really dominated")
 
-| | **Trait** | **Psychodynamic** | **Socio-cultural** |
+| | **Trait theories** | **Psychodynamic theory** | **Socio-cultural theories** |
 | --- | --- | --- | --- |
-| Theorists | **Allport, Cattell (16PF), Big Five** | **Freud** | **Rotter** (social cognitive), **Maslow** (phenomenological) |
-| Personality comes from | Stable, consistent characteristics | **Conscious + unconscious** processes | **Social experience**, relationships, communities of practice, learning |
-| Can it change? | Largely stable | Shaped by buried experience; defence mechanisms | **Yes: agency** |
-| Graham's view | **Simplifies**, context-dependent; trait-based leadership **excludes** | "**Very important**": explains **why** we have traits | His favourite: the most "**developmental**" |
+| Key names | **Allport, Cattell (16PF), the Big Five** | **Freud** | **Rotter** (social cognitive), **Maslow** (phenomenological) |
+| Personality comes from | Stable, consistent characteristics | The interplay of **conscious and unconscious** processes | **Social experience**, relationships, communities of practice, learning |
+| Can it change? | Largely stable | Shaped by buried experiences; defence mechanisms | **Yes**: we have **agency** |
+| Graham's view | Useful, but **simplifies**; depends on context; trait-based leadership **excludes** people | "**Very important**": it explains **why** we have the traits we have | **His favourite**, the most "**developmental**" |
 
-- **Know how to distinguish trait vs psychodynamic** (a stated learning objective). Not biological temperament.
+- A stated learning objective: be able to **distinguish trait from psychodynamic** theories. Biological "inherited temperament" is **not** one of the three.
 
-## Trait
+## Trait theories
 
-- **Trait** = "a **relatively enduring personal characteristic**", displayed **consistently**, that predicts behaviour.
-- **Allport:** **central** traits (dominant, from **early childhood**) vs **secondary** traits (picked up later, **fall away**).
-- **Cattell** extended Allport: **16PF** questionnaire ("quite a lot of value"; we're a **blend**; a weakness in one context is a strength in another; mood and context affect answers).
-- **Big Five (OCEAN):** a **small number of variables**, "**can be universally applicable**": consistent across **Asian, European and North American** studies (Dalton & Wilson; Paunonen). **O** = curious, imaginative, reflective · **C** = efficient, reliable, self-disciplined · **E** = talks a lot, outgoing, assertive · **A** = forgiving, good-natured, generous · **N** = anxious, nervous, emotionally unstable. Graham: it "**simplifies** something… very, very complex". **Conscientiousness** = best predictor of performance (Bowling & Hershcovis, 2017).
-- **Critique:** traits matter **in specific contexts**; frameworks are "**socially constructed**"; OB concepts are "**like an onion**". Holt et al.: one trait, no interaction, context, culture.
-- **Eysenck:** extroversion × neuroticism, **independent**. **Sanguine** (stable extrovert; leaders) · **choleric** (unstable extrovert) · **melancholic** (unstable introvert) · **phlegmatic** (stable introvert).
-- **MBTI** (Briggs & Myers, from Jung; 16 types; not validated). **Dark Triad** = Machiavellianism, narcissism, psychopathy. **Trait activation theory** (Tett et al., 2013): traits show when the situation cues them.
+- **A trait** = "a **relatively enduring personal characteristic**", shown **consistently**, which can be used to predict behaviour.
+- **Allport:**
+    - **central traits** are dominant and develop from **early childhood**;
+    - **secondary traits** are picked up later and "fall away".
+- **Cattell** extended Allport with the **16PF** (16 Personality Factor) questionnaire. Graham sees "quite a lot of value" in it:
+    - we're each a **blend** of traits;
+    - a weakness in one context can be a strength in another;
+    - mood and context affect the answers.
+- **The Big Five (OCEAN):** a model with a **small number of variables** that "**can be universally applicable**", with consistent findings across **Asian, European and North American** studies (Dalton & Wilson; Paunonen).
 
-## Psychodynamic (Freud)
+| Factor | Typical descriptors |
+| --- | --- |
+| **Openness** | Curious, imaginative, reflective, intellectual |
+| **Conscientiousness** | Efficient, reliable, self-disciplined, ethical |
+| **Extroversion** | Talks a lot, outgoing, assertive, energetic |
+| **Agreeableness** | Forgiving, good-natured, generous |
+| **Neuroticism** | Anxious, nervous, hostile, emotionally unstable |
 
-- **Id** = **primitive, instinctive** · **ego** = **mediates** between the unrealistic id and the external world · **superego** = **society's values and morals**, which "convince the ego to act **morally**".
-- **Personality disorders:** when the superego can't control the id or ego. Over-the-top emotion can be a **defence mechanism**.
-- **Iceberg** ("very, very powerful"): the conscious **ego** is the small part above the surface; most is **unconscious**. (Schein uses the same image for culture.)
+- Graham: it "does actually **simplify** something that I believe to be very, very complex".
+- **Conscientiousness** is the best predictor of job performance, citizenship and counterproductive behaviour (Bowling & Hershcovis, 2017). Extroversion predicts who **emerges** as a leader.
+- **The critique:** traits matter **in specific contexts**, so which traits help depends on the situation.
+    - All such frameworks are "**socially constructed**"; OB concepts are "**like an onion**" with layers.
+    - Holt et al. add that researchers predict from **one trait at a time**, ignoring how traits interact, context and national culture.
+- **Eysenck** used two **independent** dimensions (knowing one tells you nothing about the other): introversion–extroversion and stability–neuroticism.
 
-## Socio-cultural
+|   | Introverted | Extroverted |
+| --- | --- | --- |
+| **Unstable** | **Melancholic** (moody, anxious) | **Choleric** (touchy, aggressive) |
+| **Stable** | **Phlegmatic** (calm, careful) | **Sanguine** (sociable, lively; tends to seek **leadership**) |
 
-- **Social cognitive = social learning:** personality develops by interacting with social environments (e.g. a diverse organisation opens minds). **Rotter:** behaviour depends on **expectations** and **reinforcement value**; a strong **internal locus of control** is linked to **workplace success**.
-- **Phenomenological:** **Maslow** ("one of my all-time favorites"): physiological → safety → belonging → esteem → self-actualisation; "very powerful, very simplistic"; we **move up and down**.
-- **Early childhood development** "is often overlooked" (learning objective).
+- **Other trait tools:**
+    - the **MBTI** (Briggs & Myers, from Jung; 16 types) has **failed** attempts to prove its validity;
+    - the **Dark Triad** = Machiavellianism, narcissism, psychopathy;
+    - **trait activation theory** (Tett et al., 2013): people express their traits when the situation gives **trait-relevant cues**.
 
-## Identity and job fit
+## Psychodynamic theory: Freud ("very important")
 
-- **Traits label us**; **identity** is how we show the world who we are ("a student at Trinity and a part-time supermarket worker"). **Self-identity** = constructed through **social relations and discourses** · **social identity** = seeking to **belong**, be the same. Risk: "**vanilla**" organisations → **groupthink**.
-- **Intersectionality:** "the organisation is the **perfect place** for [identities] to intersect", though a difficult space.
-- **Holland** ("really important for our assignment"; **RIASEC**; "great in theory, but maybe not so much in reality"):
+- Personality is a mix of **conscious** processes (what we're aware of now) and **unconscious** ones (buried, but surfacing depending on circumstances).
 
-| Type | Traits | Work | Jobs |
+| Component | Role |
+| --- | --- |
+| **Id** | The **primitive, instinctive** part |
+| **Ego** | **Mediates** between the unrealistic id and the outside world |
+| **Superego** | Holds **society's values and morals**, which "convince the ego to act **morally**" |
+
+- **Personality disorders** can arise when the superego can't control the id or ego. Over-the-top emotional displays can be **defence mechanisms**.
+- **The iceberg** ("very, very powerful"): the conscious ego is the small part above water; most of the mind is **unconscious**. (Schein uses the same image for culture.)
+
+## Socio-cultural theories (Graham's favourite)
+
+- Personality is built through **social experience, communities of practice and relationships**, and we have "a considerable amount of **agency**" to shape it.
+- **The social cognitive approach (social learning):** we develop by interacting with our social environment. E.g. being in a diverse organisation opens our minds.
+    - **Rotter:** behaviour depends on our **expectations** and the **value we place on the outcome** (a high enough value can override deep fears).
+    - A strong **internal locus of control** (believing you control outcomes) is linked to **workplace success**.
+- **The phenomenological approach:** Graham puts **Maslow** here ("one of my all-time favourites"): physiological → safety → belonging → esteem → self-actualisation. "Very powerful, very simplistic", and we **move up and down** the hierarchy.
+- **Graham's caution:** the role of **early childhood development** "is often overlooked".
+
+## Identity
+
+- **Traits label us**; **identity** is how we show the world who we are (e.g. "I'm a student at Trinity and a part-time worker at a supermarket").
+- **Self-identity** is built through our **social relations and the discourses** around us. **Social identity** is about **belonging**: wanting to be the same as those around us.
+- **The risk:** if organisations value one identity, they become "**vanilla**", all the same, which leads to **groupthink**.
+- **Intersectionality:** "the organisation is the **perfect place**" for different identities (national, gender…) to **intersect**, but it's a difficult space.
+
+## Holland's personality–job fit ("really important for our assignment")
+
+- **Idea:** match people's personality to **congruent** jobs. Six types (**RIASEC**):
+
+| Type | Personality | Prefers | Example jobs |
 | --- | --- | --- | --- |
-| **Realistic** | Practical, shy, persistent, stable | Physical, skill and coordination | Engineers, farmers |
-| **Investigative** | Analytical, creative, independent | Thinking, analysing | Systems analysts, biologists, mathematicians |
-| **Social** | Friendly, outgoing, cooperative | **Helping and developing others** | Social workers, teachers, nurses |
-| **Conventional** | Self-disciplined, **orderly**, dependable | **Unambiguous, rule-regulated** | Accountants, **bankers** (Irish crisis) |
-| **Enterprising** | **Confident, ambitious, assertive, energetic** | **Leading others**, verbal, coaching (often **transformational**) | Lawyers, entrepreneurs, sales, consultancy |
-| **Artistic** | Creative, disorderly, impulsive | **Ambiguous, unstructured** | Musicians, architects, designers |
+| **Realistic** | Practical, persistent, stable | Physical work needing skill and coordination | Engineers, farmers |
+| **Investigative** | Analytical, independent | Thinking and analysing | Biologists, mathematicians, systems analysts |
+| **Social** | Friendly, outgoing, cooperative | **Helping and developing others** | Teachers, social workers, nurses |
+| **Conventional** | Orderly, self-disciplined, dependable | **Unambiguous, rule-regulated** work | Accountants, **bankers** (Graham: tight rules in banking contributed to Ireland's crisis) |
+| **Enterprising** | **Confident, ambitious, assertive, energetic** | **Leading others**, persuading, coaching (often transformational leaders) | Lawyers, entrepreneurs, sales, consultancy |
+| **Artistic** | Creative, disorderly, impulsive | **Ambiguous, unstructured** work | Musicians, architects, designers |
 
-- Holland → **knowledge workers** = "**the new human capital**", skills and knowledge as **power**.
+- Graham: fit is "**great in theory, but maybe not so much in reality**".
+- Holland started a move towards **knowledge workers**, "**the new human capital**", whose skills and knowledge are a form of **power**.
 
-## ≠
+## Don't mix these up
 
-- Trait (stable) ≠ psychodynamic (unconscious) ≠ socio-cultural (agency). Phenomenological (Maslow) = socio-cultural.
-- Central (from childhood) ≠ secondary (fall away). Ego (mediator) ≠ superego (morals) ≠ id (instinct).
-- Self-identity (relations, discourse) ≠ social identity (belonging). Conventional (rules) ≠ enterprising (leading).
+- **Trait** (stable characteristics) vs **psychodynamic** (unconscious processes) vs **socio-cultural** (social learning, agency).
+- **Maslow's phenomenological approach is socio-cultural**, not psychodynamic.
+- **Central** traits (from childhood) vs **secondary** traits (fall away).
+- **Id** (instinct) vs **ego** (mediator) vs **superego** (morals).
+- **Nomothetic** (many people, personality) vs **idiographic** (one person, self-concept).
+- **Self-identity** (built through relations and discourse) vs **social identity** (belonging).
+- **Conventional** (rules) vs **enterprising** (leading) vs **social** (helping).

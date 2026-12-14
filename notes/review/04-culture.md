@@ -1,75 +1,159 @@
-*90% likely · L6, Ch. 13. Culture "sits at the core" and Graham comes back to it "again and again and again".*
+*90% likely · L6, Ch. 13. Culture "sits at the core" of organisation studies, and Graham comes back to it "again and again and again". Two levels: **national** culture (how countries differ: Hofstede, GLOBE) and **organisational** culture (what a company's culture is made of: Schein; types of culture; and whether it can be managed).*
 
 ## What culture is
 
-- Culture = **beliefs and values**; how ways of being become **norms** and "all-pervading **attitudes**"; shaped by the **past**. Discipline: **anthropology**.
-- **Three dimensions:** **cognitive** (inner patterns of thought) · **spoken** (verbalisation) · **relational** (visible behaviour). Culture results from the **interaction of symbols, values and behaviours**.
+- Culture is the **beliefs and values** of a group: how ways of being become **norms**, and norms become "all-pervading **attitudes**". It's shaped by the group's **past**, and you can often **sense it as soon as you walk in** (is a place male-dominated? inclusive?). The discipline behind it is **anthropology**.
+- **Three dimensions of culture:**
+    - **cognitive** (inner patterns of thought and perception);
+    - **spoken** (how we use language);
+    - **relational** (visible patterns of behaviour).
+- Culture results from the **interaction of symbols, values and behaviours** that members learn and show.
 
 ## National culture
 
-- **Definitions:** (1) "the **knowledge, language, values, customs and material objects** passed… from one generation to the next" · (2) "a **system of values, norms** shaped and shared among a group… that constitute **a design for living**". Material symbols: churches, shrines, sacred landscapes.
-- **Hofstede** (died 2020): **IBM** employee value scores, **1970s**, **70+ countries**; **five dimensions**.
+**Two definitions (L6):**
 
-| Dimension | Meaning |
+1. "The **knowledge, the language, the values, customs and material objects** that are passed from person to person, **one generation to the next**."
+2. "A **system of values, norms** that are shaped and shared among a group of people that, taken together, constitute **a design for living**." Material symbols include churches, shrines and sacred natural landscapes.
+
+### Hofstede: five cultural dimensions
+
+- **The study:** Geert **Hofstede** (died 2020) analysed **IBM** employees' value scores from the **1970s**, covering **more than 70 countries**. He grouped national culture into **five dimensions**:
+
+| Dimension | What it measures | Notes |
+| --- | --- | --- |
+| **Power distance** | How far the **less powerful accept** that power is **distributed unequally** | China is very high |
+| **Individualism vs collectivism** | How far people are **integrated into groups and communities** | Collectivist cultures: tight extended families and work groups that protect members in exchange for loyalty. Graham: collectivism matters for **creativity** |
+| **Masculinity vs femininity** | Acceptance of sex-based values and a **sexual division of labour** | Graham finds it "unnerving and troubling" that gendered divisions persist despite the law |
+| **Uncertainty avoidance** | A society's **tolerance for ambiguity and uncertainty**, and how far it searches for absolute truth | Governments try to reduce ambiguity through **laws and policy** |
+| **Long- vs short-term orientation** | Whether a society plans for the long or the short term | **Added later** (not one of the original four). China high, Ireland lower |
+
+- **Graham's view:** "really important to use it as **a framework**": a way of thinking about whether a place is individualist or collectivist, masculine or feminine, or a blend.
+- **Criticisms:**
+    - It **assumes each country has a single culture**, which leads to "the dangerous ground of **stereotyping**".
+    - It relies on **statistical averaging within one company** (IBM).
+    - It ignores the **micro-cultures** that migrants and minorities form within a country.
+    - It simplifies something much richer.
+    - **McSweeney (2002):** averaging individuals' values into a national score is about as meaningful as **averaging personal income**.
+- **In its favour:** Hofstede's and GLOBE's values have **stayed consistent over time**, which suggests the dimensions are relevant. Bratton still accepts deep cultural undercurrents shape behaviour.
+
+### The GLOBE project
+
+- Run by **Robert House** since the early 1990s, with researchers worldwide. **Ireland's coordinator is shared by TCD and UCD.**
+- **Data:** about **17,000 middle managers in 62 countries**.
+- **Aim:** explain culture's impact on **behaviour, organisations and leadership**.
+- **Builds on Hofstede**, adding or adjusting dimensions:
+
+| GLOBE dimension | What it captures |
 | --- | --- |
-| **Power distance** | How far the less powerful **accept unequal power** |
-| **Individualism–collectivism** | How far members are **integrated into communities**; collectivism matters for **creativity** |
-| **Masculinity–femininity** | Sex-based values; **sexual division of labour** ("unnerving and troubling" that it persists) |
-| **Uncertainty avoidance** | **Tolerance for ambiguity**; search for absolute truth (laws, policy) |
-| **Long-term orientation** | Long vs short term (**added later**; China high, Ireland lower) |
+| **Power distance** | Are followers expected to **obey** their leaders? |
+| **Uncertainty avoidance** | Do people seek structure? What do they expect of leaders? |
+| **Humane orientation** (new) | Does the society value **diversity and inclusion**? Is it kind, generous, caring, and **tolerant of errors**? |
+| **Institutional collectivism** | Do society's institutions encourage and reward **collective** action? |
+| **In-group collectivism** | How far people show **pride, loyalty and cohesiveness** in their organisations or families |
+| **Assertiveness** | How comfortable people are with **confrontation and conflict** |
+| **Gender egalitarianism** | Equality between genders (e.g. in education) |
+| **Future orientation** | How far a society **plans for the future**. Graham's example: how the **Irish peace process** shapes Ireland's future |
+| **Performance orientation** | Whether a society **rewards performance improvement** and excellence |
 
-- Graham: "really important to use it as **a framework**". **Critiques:** assumes a **singular national culture** → **stereotyping**; **statistical averaging within one company** (IBM); ignores **micro-cultures** within the macro; simplifies. **McSweeney (2002):** like **averaging personal income**. **Support:** Hofstede and GLOBE values have **stayed consistent over time**.
-- **GLOBE (Robert House,** since early 1990s; **17,000 middle managers, 62 countries**; Ireland's coordinator = **TCD/UCD**): builds on Hofstede; culture's impact on **behaviour and leadership**.
+### China vs Ireland
 
-| GLOBE dimension | Captures |
-| --- | --- |
-| Power distance | Are followers expected to **obey** leaders? |
-| Uncertainty avoidance | Do people seek structure? |
-| **Humane orientation** | Values **diversity and inclusion**; kind, generous, **tolerant of errors** |
-| **Institutional** and **in-group collectivism** | Institutions rewarding collective action; **pride, loyalty, cohesiveness** in organisations/families |
-| **Assertiveness** | Comfort with **confrontation** and conflict |
-| **Gender egalitarianism** | Equality across genders |
-| **Future orientation** | Planning ahead (Ireland: the **peace process**) |
-| **Performance orientation** | **Rewards performance improvement** and excellence |
+| Dimension | China | Ireland |
+| --- | --- | --- |
+| Power distance | **Very high** | Low |
+| Individualism | **Lower** | Higher |
+| Masculinity vs femininity | Roughly level | Roughly level |
+| Uncertainty avoidance | Roughly level | Roughly level |
+| Long-term orientation | **High** | Lower |
 
-- **China vs Ireland:** power distance **very high vs low**; individualism **lower vs higher**; masculinity and uncertainty avoidance **roughly level**; long-term orientation **high vs lower**.
-- **Confucianism:** **social order and harmony** by **defining relationships**; **hierarchical**; humans teachable and morally good. **Ren** (benevolence) · **yi** (righteousness) · **zhi** (wisdom) · **xin** (honesty, trust).
-- **HRM and national culture:** recruitment (individuals or collective?), training, pay (certainty, legislation), task distribution.
+- **Why China scores this way: Confucian philosophy (Confucianism).** It seeks **social order and harmony** by **defining what different relationships should be**, so it accepts a **hierarchical** society. It assumes people are teachable and morally good.
+- **Four Confucian terms:**
+    - **ren** = goodness, benevolence, caring for others;
+    - **yi** = righteousness;
+    - **zhi** = wisdom;
+    - **xin** = honesty and trustworthiness.
+- **HRM must fit national culture:**
+    - **recruitment** (do we want individuals, or people who value the collective?);
+    - **training**;
+    - **pay** (people expect certainty; law shapes pay);
+    - **how tasks are distributed**.
 
 ## Organisational culture
 
-- **Definition (L6):** "that **basic pattern of shared assumptions, values, beliefs** that govern the way employees… think about and act on **problems… and opportunities**". Picked up in **1980s North American** management literature as a route to **competitive advantage**.
-- "**The way things are done around here**" = "a very **gross simplification**", "troubling", because it **accepts groupthink**, stereotyping, lack of diversity.
-- **Schein** (iceberg; links to **Freud**): **artefacts** (visible: mission statements, decision styles, jargon, meetings, layout, dress, door titles) → **espoused values** (partly visible; hidden values, e.g. the group member left to do all the work) → **basic assumptions** (**invisible, unconscious, taken for granted, resistant to change**). **Espoused ≠ lived** values. **Climate is not a level.**
-- **Culture vs climate research:** qualitative, sociological vs **quantitative, psychological** (perceptions of policies, procedures, practices). Espoused vs **enacted** values (Zohar & Hofmann).
-- **Corporate** culture = **devised and transmitted down by top management** (culture-**takers**) · **organisational** culture = shared (culture-**makers**). **Subcultures**; **countercultures** actively oppose.
-- **Selection for fit** reinforces culture → organisations "very much the same", **diversity lost** ("a little bit troubling").
+- **Definition (L6):** "that **basic pattern of shared assumptions, values, beliefs** that govern the way employees in an organisation **think about and act on problems… and opportunities**".
+- Culture studies are fairly new in management: picked up in **1980s North American** literature as a route to **competitive advantage**.
+- **"The way things are done around here"** is a popular definition, but Graham calls it "a very **gross simplification**… a rather troubling idea", because it means **accepting groupthink**, stereotyping and lack of diversity. Scholars should seek to understand and change culture, not accept it.
 
-| Perspective | View |
-| --- | --- |
-| **Managerialist** (mainstream, functionalist) | The organisation **has** a culture that can be **engineered**; **excellence and innovation** ("99.9%" error-free); one strong culture, **subcultures downplayed** (Smircich, 1983; Durkheim's **integration** view) |
-| **Critical** | The organisation **is** a culture: **symbolic interactionist** (culture = members interacting, shared meaning); **conflict** view (**Marx and Weber**: management–staff tension); **subcultures and countercultures**; **merger clashes**; feminist: reproduces inequality |
+### Schein's three levels (the iceberg)
 
-- Critical: a **strong culture = implicit control**, a substitute for formal structure, **tenuous link to performance** (Alvesson).
-- **Managing culture through HRM:** recruitment and selection · **induction** · training · pay and rewards · terms and conditions · structure · counselling · redundancy · social activities. Culture = a "**soft**" practice (vague, invisible).
-- **Lewin:** **unfreeze, move, refreeze** culture (ongoing). Culture is "**at the heart**" of resistance to change.
-
-## Typologies
-
-- **Goffee & Jones:** **sociability** (friendly, collegial) × **solidarity** (task focus, shared mission).
-
-|   | Low solidarity | High solidarity |
+| Level | Visibility | Examples |
 | --- | --- | --- |
-| **High sociability** | **Networked:** friends who help each other; **little commitment to goals** | **Communal:** **inspirational, charismatic** leaders, shared leadership; **friendship and performance together** (what organisations aspire to) |
-| **Low sociability** | **Fragmented:** own business; judged on **productivity**; **fixed job descriptions** | **Mercenary** (individualist): goals, **competition**, high-performance rewards, low performance not tolerated |
+| **1. Artefacts** | **Visible**, tangible | Mission statements "inside the front door" (which aren't necessarily lived), decision-making styles, jargon, how meetings run, office layout, dress, titles on doors |
+| **2. Espoused values** | Partly visible | What people **say** they value. Hidden values show through: e.g. everyone says they value teamwork, but **one person is left to do all the work** |
+| **3. Basic assumptions** | **Invisible**, the deepest | Unconscious, **taken for granted**, very **resistant to change**: "the essence" of culture. They shape the values and norms that eventually show as artefacts |
 
-- **Handy:** **power** (single source; family firm) · **role** (rules; utilities) · **task** (projects; consultancies) · **person** (**loosely attached stars**; barristers, surgeons).
-- **Deal & Kennedy:** **macho** (fast decisions, high risk, **fast feedback**; trading floor) · **work hard/play hard** (fun, customers) · **bet-your-company** (high stakes, **slow feedback**; NASA) · **process** (procedures).
+- **Link to Freud (L2):** both use the iceberg. Freud's ego and Schein's artefacts are the small visible part.
+- **Espoused values ≠ lived values.** Bratton calls lived values **enacted** values. The gap between them shapes the organisation's **climate** (Zohar & Hofmann).
+- **Climate is not one of Schein's levels.** Culture creates climate.
+- **Culture research** is **qualitative** (sociological, anthropological). **Climate research** is **quantitative** (psychological): it measures staff **perceptions of policies, procedures and practices**.
+- **Corporate culture** is **devised and transmitted down by top management** as part of business strategy, so employees are **culture-takers**. **Organisational culture** is **shared** and built by members, who are **culture-makers**.
+- **Subcultures** are groups with their own values. **Countercultures** **actively oppose** the dominant values.
+- **Selecting for "fit"** reinforces the culture, but leaves organisations "very much the same" and **loses diversity**. Graham finds this "a little bit troubling", and suggests intersectionality as the antidote.
+
+### Two perspectives on culture ("really important")
+
+| | **Managerialist** (mainstream, functionalist) | **Critical** |
+| --- | --- | --- |
+| Culture is… | Something the organisation **has**, which managers can **engineer** (Smircich, 1983; Durkheim's **integration** view) | What the organisation **is** |
+| Focus | **Excellence and innovation**, e.g. removing errors to be "99.9%" error-free; one strong culture | **Symbols, meaning and conflict** |
+| Subcultures | **Downplayed** | **Subcultures and countercultures** emerge; **culture clashes**, e.g. in **mergers** |
+| Theory | | **Symbolic interactionist** (culture = the sum of members' interactions and shared meaning); **conflict** view (**Marx and Weber**: constant tension between management and staff); feminist (culture **reproduces inequality**) |
+
+- **The critical point:** a **strong culture** is really a form of **implicit control** (a substitute for formal rules), and its link to performance is **tenuous** (Alvesson). An imposed "one culture" may be resisted.
+
+### Managing culture through HRM
+
+- **HRM levers:** recruitment and selection · **induction** · training and development · pay and rewards · terms and conditions · structure · counselling · redundancy (how people exit; e.g. an inspiring leader leaving can collapse a culture) · **social activities** (tricky, because not everyone wants work in their social life).
+- Culture is a "**soft**" management practice: vague, invisible and diffuse, but it can create common purpose.
+- **Lewin (previewed for L8):** to change culture you **unfreeze** it, **move** it, then **refreeze** it, and the process is ongoing. Culture is "**at the heart**" of organisational **resistance to change**.
+
+## Culture typologies
+
+### Goffee & Jones
+
+- **Two dimensions:**
+    - **sociability**: friendliness, empathy, collegiality;
+    - **solidarity**: focus on tasks and a **shared mission**.
+
+|   | **Low solidarity** | **High solidarity** |
+| --- | --- | --- |
+| **High sociability** | **Networked:** members are **friends** who help each other and share openly, but there's **little commitment to shared goals** | **Communal:** high on both. Leaders are "**inspirational and charismatic**", often with shared leadership. **Friendship and performance go hand in hand**. What organisations aspire to |
+| **Low sociability** | **Fragmented:** low on both. Individuals get on with their own work, are **judged on productivity and quality**, and have **fixed job descriptions** | **Mercenary** (also called individualist): **goal-focused, competitive**, rewards high performance, doesn't tolerate low performance; people may be focused on their own careers |
+
+### Handy and Deal & Kennedy
+
+| Handy's types | What they're like |
+| --- | --- |
+| **Power** | One central source of power (e.g. a **family-owned** firm) |
+| **Role** | Rule-bound and hierarchical (e.g. **utilities**) |
+| **Task** | Organic, **project teams** (e.g. **consultancies**) |
+| **Person** | Built around **"star" individuals loosely attached** to the organisation (e.g. **barristers, surgeons, architects**) |
+
+| Deal & Kennedy's types | What they're like |
+| --- | --- |
+| **Macho (tough-guy)** | **Fast decisions, high risk, immediate feedback** (e.g. a **trading floor**) |
+| **Work hard / play hard** | Fun, customer-focused (e.g. Google) |
+| **Bet-your-company** | **High stakes, slow feedback** (e.g. **NASA**) |
+| **Process** | Procedures and uniformity (e.g. universities) |
+
 - Graham: "**we don't want to become fixed on any one ideal type**".
 
-## ≠
+## Don't mix these up
 
-- Power distance ≠ collectivism. Uncertainty avoidance ≠ long-term orientation.
-- Hofstede (IBM, 5 dimensions) ≠ GLOBE (17,000 managers, adds humane orientation, gender egalitarianism, assertiveness…).
-- Artefacts (visible) ≠ basic assumptions (invisible). "Has" (managerialist) ≠ "is" (critical).
-- Networked ≠ communal (shared goals). Fragmented ≠ mercenary. Macho ≠ bet-your-company.
+- **Power distance** (accepting unequal power) vs **collectivism** (being tied into groups).
+- **Uncertainty avoidance** (tolerating ambiguity) vs **long-term orientation** (planning horizon, added later).
+- **Hofstede** = IBM, 1970s, 70+ countries, five dimensions. **GLOBE** = 17,000 managers, 62 countries; adds humane orientation, gender egalitarianism, assertiveness and more.
+- **Artefacts** are visible; **basic assumptions** are invisible. **Climate** isn't a Schein level.
+- **Managerialist**: culture is something the organisation **has**. **Critical**: culture is what the organisation **is**.
+- **Networked** vs **communal**: both friendly, but only communal shares goals. **Fragmented** vs **mercenary**: both unfriendly, but only mercenary is goal-driven.
+- **Macho** (fast feedback) vs **bet-your-company** (slow feedback): both high risk.
