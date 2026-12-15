@@ -184,6 +184,7 @@ export const REVIEW = {
     { id: 'review-personality', file: 'notes/review/08-personality.md', kind: '75% likely', ref: 'Section 8', title: 'Personality and identity' },
     { id: 'review-perception', file: 'notes/review/09-perception.md', kind: '70% likely', ref: 'Section 9', title: 'Perception, emotions and justice' },
     { id: 'review-teams', file: 'notes/review/10-teams-equality.md', kind: '40–60% likely', ref: 'Section 10', title: 'Teams, communication, equality' },
+    { id: 'review-who', file: 'notes/review/11-who-said-what.md', kind: 'Quick sheet', ref: 'Who said what', title: 'Every theorist and what they said' },
   ],
 };
 
